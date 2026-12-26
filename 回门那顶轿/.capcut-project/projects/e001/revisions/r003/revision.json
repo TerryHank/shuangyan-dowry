@@ -1,0 +1,30 @@
+{
+  "schema_version": "codeact.revision.v2",
+  "id": "r003",
+  "parent": "r002",
+  "review_stage": "final",
+  "early_revision_reason": null,
+  "review_followups": {
+    "followup:r002:requirement:cast": {
+      "text": "按新增写实要求重做第11、21、25、26镜。清除巷口横栏，改老式油碟灯，轿头改用错开的收敛表演，轿杠分开。保留角色，控制运镜。",
+      "origin_revision": "r002",
+      "origin_subject": "requirement:cast",
+      "origin_ranges": [],
+      "source_stage": "final",
+      "repair_revision": "r003"
+    }
+  },
+  "plan": "p001",
+  "intent_digest": "15e82d995a637c1337e9a3e03bf69031d27ba60d66840466c09478c958514849",
+  "draft_digest": "ac48d74a30974b9dddf3eb0c7c13df7fd5dcbcc6eb905b108dc8f01bc5a6c2af",
+  "timeline_digest": "40d03eb7ae57dcdbc96825836a31904eea645185fbe832037275dd4b5c75fb02",
+  "requirements_digest": "480c4f3f17bd1b8e64a6699478843146ead2f1fc272de074a77675a9feaf87eb",
+  "source_manifest_digest": "5420c398f1d42f233c92b8faeb0061a676ba0e11b25fb5c34e588fadec5cee55",
+  "render_target": "sg-codeact",
+  "cloud_base": {
+    "session_id": "0e7a902c-7b0c-4249-bab9-0ea985b6d969",
+    "package_id": "7723723725148783110",
+    "draft_digest": "dbebde80c0122eef025361908e1a4cb2562c0e3543f0028b8ccd3cdd1673ddcf",
+    "baseline_path": "../r002/baseline.json"
+  }
+}

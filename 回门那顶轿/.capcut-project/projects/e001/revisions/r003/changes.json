@@ -1,0 +1,939 @@
+{
+  "base_revision": "r002",
+  "input_draft_digest": "5af566b7ed4e450ee01b9f450921d3e6d42bff5701b9efa2d42afc3d2075522b",
+  "operations": [
+    {
+      "operation": "replace_clip",
+      "clip_id": "video:000059000:e9fb0cbd77964f4db1f7686dd6f63c87",
+      "timing": "slot",
+      "ripple": "none"
+    },
+    {
+      "operation": "replace_clip",
+      "clip_id": "video:000123000:2c7ad9719aab4870a4180128ab4031cd",
+      "timing": "slot",
+      "ripple": "none"
+    },
+    {
+      "operation": "replace_clip",
+      "clip_id": "video:000140000:17cc09adcafc4e898a0515f90bdcdf35",
+      "timing": "slot",
+      "ripple": "none"
+    },
+    {
+      "operation": "replace_clip",
+      "clip_id": "video:000145000:247e64c753ed4d2fb21f6eee0fbb6326",
+      "timing": "slot",
+      "ripple": "none"
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000000000:0461a27e5f15438a927cab23b7c682ed"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000000000:0461a27e5f15438a927cab23b7c682ed"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000000000:0461a27e5f15438a927cab23b7c682ed"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000000000:0461a27e5f15438a927cab23b7c682ed"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000006000:9e6aa462bbc5419ab0647b8d81dc64db"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000006000:9e6aa462bbc5419ab0647b8d81dc64db"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000006000:9e6aa462bbc5419ab0647b8d81dc64db"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000006000:9e6aa462bbc5419ab0647b8d81dc64db"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000010000:a678c9ce44844870b2450253d698a53c"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000010000:a678c9ce44844870b2450253d698a53c"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000010000:a678c9ce44844870b2450253d698a53c"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000010000:a678c9ce44844870b2450253d698a53c"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000016000:7ef8d29615bc4fd0bcccd3df3b9f5875"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000016000:7ef8d29615bc4fd0bcccd3df3b9f5875"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000016000:7ef8d29615bc4fd0bcccd3df3b9f5875"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000016000:7ef8d29615bc4fd0bcccd3df3b9f5875"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000022000:cf4ed439b5754e6383c95ad87421873d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000022000:cf4ed439b5754e6383c95ad87421873d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000022000:cf4ed439b5754e6383c95ad87421873d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000022000:cf4ed439b5754e6383c95ad87421873d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000031000:5386394d5b3b4d62a50b3272a88a5809"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000031000:5386394d5b3b4d62a50b3272a88a5809"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000031000:5386394d5b3b4d62a50b3272a88a5809"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000031000:5386394d5b3b4d62a50b3272a88a5809"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000040000:5d6187b82b434149975dde4709d52add"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000040000:5d6187b82b434149975dde4709d52add"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000040000:5d6187b82b434149975dde4709d52add"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000040000:5d6187b82b434149975dde4709d52add"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000050000:d203d7e65efb40888f7e8b017ca38829"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000050000:d203d7e65efb40888f7e8b017ca38829"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000050000:d203d7e65efb40888f7e8b017ca38829"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000050000:d203d7e65efb40888f7e8b017ca38829"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000059000:e9fb0cbd77964f4db1f7686dd6f63c87"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000059000:e9fb0cbd77964f4db1f7686dd6f63c87"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000059000:e9fb0cbd77964f4db1f7686dd6f63c87"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000059000:e9fb0cbd77964f4db1f7686dd6f63c87"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000069000:9f2f8afcecff4726a3ebac6179ad8f32"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000069000:9f2f8afcecff4726a3ebac6179ad8f32"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000069000:9f2f8afcecff4726a3ebac6179ad8f32"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000069000:9f2f8afcecff4726a3ebac6179ad8f32"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000078000:9d0bc693551a4f9496202fdb54184a38"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000078000:9d0bc693551a4f9496202fdb54184a38"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000078000:9d0bc693551a4f9496202fdb54184a38"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000078000:9d0bc693551a4f9496202fdb54184a38"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000087000:7fc0c482abd946a9b39b2047d2abda6d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000087000:7fc0c482abd946a9b39b2047d2abda6d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000087000:7fc0c482abd946a9b39b2047d2abda6d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000087000:7fc0c482abd946a9b39b2047d2abda6d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000095000:2fe9c2062a0548a3ae9a2ae4d6c70a7e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000095000:2fe9c2062a0548a3ae9a2ae4d6c70a7e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000095000:2fe9c2062a0548a3ae9a2ae4d6c70a7e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000095000:2fe9c2062a0548a3ae9a2ae4d6c70a7e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000107000:f6185308f9cf478d9de77ff970b704c9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000107000:f6185308f9cf478d9de77ff970b704c9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000107000:f6185308f9cf478d9de77ff970b704c9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000107000:f6185308f9cf478d9de77ff970b704c9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000118000:7feda91ba0ad4337bbe1ff70c964babc"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000118000:7feda91ba0ad4337bbe1ff70c964babc"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000118000:7feda91ba0ad4337bbe1ff70c964babc"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000118000:7feda91ba0ad4337bbe1ff70c964babc"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000123000:2c7ad9719aab4870a4180128ab4031cd"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000123000:2c7ad9719aab4870a4180128ab4031cd"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000123000:2c7ad9719aab4870a4180128ab4031cd"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000123000:2c7ad9719aab4870a4180128ab4031cd"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000127000:c3bbda15121342a4923bd7be8e286075"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000127000:c3bbda15121342a4923bd7be8e286075"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000127000:c3bbda15121342a4923bd7be8e286075"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000127000:c3bbda15121342a4923bd7be8e286075"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000133000:465e65dcc3fe42cfae9d96cdb76535a3"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000133000:465e65dcc3fe42cfae9d96cdb76535a3"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000133000:465e65dcc3fe42cfae9d96cdb76535a3"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000133000:465e65dcc3fe42cfae9d96cdb76535a3"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000140000:17cc09adcafc4e898a0515f90bdcdf35"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000140000:17cc09adcafc4e898a0515f90bdcdf35"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000140000:17cc09adcafc4e898a0515f90bdcdf35"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000140000:17cc09adcafc4e898a0515f90bdcdf35"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000145000:247e64c753ed4d2fb21f6eee0fbb6326"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000145000:247e64c753ed4d2fb21f6eee0fbb6326"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000145000:247e64c753ed4d2fb21f6eee0fbb6326"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000145000:247e64c753ed4d2fb21f6eee0fbb6326"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000153000:e337fe8bb21b44e0b70399cedb5d018e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000153000:e337fe8bb21b44e0b70399cedb5d018e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000153000:e337fe8bb21b44e0b70399cedb5d018e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000153000:e337fe8bb21b44e0b70399cedb5d018e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000164000:40cc427a69fe49cb918305dd727f362d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000164000:40cc427a69fe49cb918305dd727f362d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000164000:40cc427a69fe49cb918305dd727f362d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000164000:40cc427a69fe49cb918305dd727f362d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000167000:6b927dda41674cadbf0d620473226799"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000167000:6b927dda41674cadbf0d620473226799"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000167000:6b927dda41674cadbf0d620473226799"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000167000:6b927dda41674cadbf0d620473226799"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000173000:705824bc583b4127aa12591d443ea6cb"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000173000:705824bc583b4127aa12591d443ea6cb"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000173000:705824bc583b4127aa12591d443ea6cb"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000173000:705824bc583b4127aa12591d443ea6cb"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000177000:29ab52d42175479ebc5fd99a0926695d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000177000:29ab52d42175479ebc5fd99a0926695d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000177000:29ab52d42175479ebc5fd99a0926695d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000177000:29ab52d42175479ebc5fd99a0926695d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000180000:7be19b59bb0b4ae4ab90fe048d278fce"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000180000:7be19b59bb0b4ae4ab90fe048d278fce"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000180000:7be19b59bb0b4ae4ab90fe048d278fce"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000180000:7be19b59bb0b4ae4ab90fe048d278fce"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000193000:c6371812dd534646ba964790658ae9f2"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000193000:c6371812dd534646ba964790658ae9f2"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000193000:c6371812dd534646ba964790658ae9f2"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000193000:c6371812dd534646ba964790658ae9f2"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000202000:f9fcfe443bb84a1eac44c82eec692524"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000202000:f9fcfe443bb84a1eac44c82eec692524"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000202000:f9fcfe443bb84a1eac44c82eec692524"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000202000:f9fcfe443bb84a1eac44c82eec692524"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000205000:c58a76472bbb4eb98dab9ffb488e748e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000205000:c58a76472bbb4eb98dab9ffb488e748e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000205000:c58a76472bbb4eb98dab9ffb488e748e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000205000:c58a76472bbb4eb98dab9ffb488e748e"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000213000:b4c0ca6946d74e2296c2a9ffcbeed3f6"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000213000:b4c0ca6946d74e2296c2a9ffcbeed3f6"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000213000:b4c0ca6946d74e2296c2a9ffcbeed3f6"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000213000:b4c0ca6946d74e2296c2a9ffcbeed3f6"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000215000:2cfd91eaa2ff49f4a275c9d43ee49734"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000215000:2cfd91eaa2ff49f4a275c9d43ee49734"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000215000:2cfd91eaa2ff49f4a275c9d43ee49734"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000215000:2cfd91eaa2ff49f4a275c9d43ee49734"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000220000:51429488ea8e4af580b2ddfc921618cb"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000220000:51429488ea8e4af580b2ddfc921618cb"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000220000:51429488ea8e4af580b2ddfc921618cb"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000220000:51429488ea8e4af580b2ddfc921618cb"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000225000:d84b7394caf74e3d800a0fbc645743d9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000225000:d84b7394caf74e3d800a0fbc645743d9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000225000:d84b7394caf74e3d800a0fbc645743d9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000225000:d84b7394caf74e3d800a0fbc645743d9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000231000:02e549f479a24691ab448dd720459ac6"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000231000:02e549f479a24691ab448dd720459ac6"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000231000:02e549f479a24691ab448dd720459ac6"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000231000:02e549f479a24691ab448dd720459ac6"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+      ]
+    }
+  ],
+  "time_maps": [
+    {
+      "occurrence": "video:000059000:e9fb0cbd77964f4db1f7686dd6f63c87",
+      "old_start_ms": 59000,
+      "old_end_ms": 69000,
+      "new_duration_ms": 10000,
+      "ripple": "none"
+    },
+    {
+      "occurrence": "video:000123000:2c7ad9719aab4870a4180128ab4031cd",
+      "old_start_ms": 123000,
+      "old_end_ms": 127000,
+      "new_duration_ms": 4000,
+      "ripple": "none"
+    },
+    {
+      "occurrence": "video:000140000:17cc09adcafc4e898a0515f90bdcdf35",
+      "old_start_ms": 140000,
+      "old_end_ms": 145000,
+      "new_duration_ms": 5000,
+      "ripple": "none"
+    },
+    {
+      "occurrence": "video:000145000:247e64c753ed4d2fb21f6eee0fbb6326",
+      "old_start_ms": 145000,
+      "old_end_ms": 151000,
+      "new_duration_ms": 6000,
+      "ripple": "none"
+    }
+  ],
+  "affected_occurrences": [
+    "video:000000000:0461a27e5f15438a927cab23b7c682ed",
+    "video:000006000:9e6aa462bbc5419ab0647b8d81dc64db",
+    "video:000010000:a678c9ce44844870b2450253d698a53c",
+    "video:000016000:7ef8d29615bc4fd0bcccd3df3b9f5875",
+    "video:000022000:cf4ed439b5754e6383c95ad87421873d",
+    "video:000031000:5386394d5b3b4d62a50b3272a88a5809",
+    "video:000040000:5d6187b82b434149975dde4709d52add",
+    "video:000050000:d203d7e65efb40888f7e8b017ca38829",
+    "video:000059000:e9fb0cbd77964f4db1f7686dd6f63c87",
+    "video:000069000:9f2f8afcecff4726a3ebac6179ad8f32",
+    "video:000078000:9d0bc693551a4f9496202fdb54184a38",
+    "video:000087000:7fc0c482abd946a9b39b2047d2abda6d",
+    "video:000095000:2fe9c2062a0548a3ae9a2ae4d6c70a7e",
+    "video:000107000:f6185308f9cf478d9de77ff970b704c9",
+    "video:000118000:7feda91ba0ad4337bbe1ff70c964babc",
+    "video:000123000:2c7ad9719aab4870a4180128ab4031cd",
+    "video:000127000:c3bbda15121342a4923bd7be8e286075",
+    "video:000133000:465e65dcc3fe42cfae9d96cdb76535a3",
+    "video:000140000:17cc09adcafc4e898a0515f90bdcdf35",
+    "video:000145000:247e64c753ed4d2fb21f6eee0fbb6326",
+    "video:000153000:e337fe8bb21b44e0b70399cedb5d018e",
+    "video:000164000:40cc427a69fe49cb918305dd727f362d",
+    "video:000167000:6b927dda41674cadbf0d620473226799",
+    "video:000173000:705824bc583b4127aa12591d443ea6cb",
+    "video:000177000:29ab52d42175479ebc5fd99a0926695d",
+    "video:000180000:7be19b59bb0b4ae4ab90fe048d278fce",
+    "video:000193000:c6371812dd534646ba964790658ae9f2",
+    "video:000202000:f9fcfe443bb84a1eac44c82eec692524",
+    "video:000205000:c58a76472bbb4eb98dab9ffb488e748e",
+    "video:000213000:b4c0ca6946d74e2296c2a9ffcbeed3f6",
+    "video:000215000:2cfd91eaa2ff49f4a275c9d43ee49734",
+    "video:000220000:51429488ea8e4af580b2ddfc921618cb",
+    "video:000225000:d84b7394caf74e3d800a0fbc645743d9",
+    "video:000231000:02e549f479a24691ab448dd720459ac6",
+    "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+  ],
+  "invalidated_occurrences": [],
+  "warnings": []
+}

@@ -1,0 +1,2648 @@
+{
+  "schema_version": "codeact.review.v2",
+  "revision": "r003",
+  "status": "accepted",
+  "review_complete": true,
+  "next_action": "save_cloud_project_then_display_video_card",
+  "review_stage": "final",
+  "review_stages": {
+    "preview": {
+      "review_complete": false,
+      "subjects": {},
+      "remaining": {
+        "pending_checks": 0,
+        "uninspected_frames": 0,
+        "unresolved_subjects": []
+      },
+      "pending": [],
+      "change_required": false
+    },
+    "final": {
+      "review_complete": true,
+      "subjects": {
+        "requirement:duration": {
+          "text": "48镜按原顺序，时长240秒",
+          "state": "needs_judgment",
+          "decision_statuses": [
+            "accepted",
+            "change_required",
+            "needs_evidence",
+            "not_checked"
+          ]
+        },
+        "requirement:cast": {
+          "text": "主角造型保持一致",
+          "state": "needs_judgment",
+          "decision_statuses": [
+            "accepted",
+            "change_required",
+            "needs_evidence",
+            "not_checked"
+          ]
+        },
+        "requirement:voice": {
+          "text": "中文对白及字幕",
+          "state": "needs_judgment",
+          "decision_statuses": [
+            "accepted",
+            "change_required",
+            "needs_evidence",
+            "not_checked"
+          ]
+        },
+        "followup:r002:requirement:cast": {
+          "text": "按新增写实要求重做第11、21、25、26镜。清除巷口横栏，改老式油碟灯，轿头改用错开的收敛表演，轿杠分开。保留角色，控制运镜。",
+          "origin_revision": "r002",
+          "origin_subject": "requirement:cast",
+          "origin_ranges": [],
+          "source_stage": "final",
+          "repair_revision": "r003",
+          "state": "accepted",
+          "decision_statuses": [
+            "accepted",
+            "change_required",
+            "needs_evidence",
+            "not_checked"
+          ]
+        },
+        "job:j-cb0ceb25443545ba": {
+          "state": "needs_judgment",
+          "ranges": [
+            {
+              "basis": "rendered_pts",
+              "start_ms": 14850.0,
+              "end_ms": 14950.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 592.0,
+              "end_ms": 692.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 7976.0,
+              "end_ms": 8076.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 13650,
+              "end_ms": 13750
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 28850,
+              "end_ms": 28950
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 28450.0,
+              "end_ms": 28550.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 32080,
+              "end_ms": 32180
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 39756.0,
+              "end_ms": 39856.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 44558,
+              "end_ms": 44658
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 50350.0,
+              "end_ms": 50450.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 71580,
+              "end_ms": 71680
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 73474.0,
+              "end_ms": 73574.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 73450,
+              "end_ms": 73550
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 73472.0,
+              "end_ms": 73572.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 77912.0,
+              "end_ms": 78012.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 82970,
+              "end_ms": 83070
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 87192.0,
+              "end_ms": 87292.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 88972.0,
+              "end_ms": 89072.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 93270,
+              "end_ms": 93370
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 93296.0,
+              "end_ms": 93396.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 102576.0,
+              "end_ms": 102676.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 107472.0,
+              "end_ms": 107572.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 113650,
+              "end_ms": 113750
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 113676.0,
+              "end_ms": 113776.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 125100,
+              "end_ms": 125200
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 121950.0,
+              "end_ms": 122050.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 132950.0,
+              "end_ms": 133050.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 122476.0,
+              "end_ms": 122576.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 126500,
+              "end_ms": 126600
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 131923.0,
+              "end_ms": 132023.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 136070,
+              "end_ms": 136170
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 136240,
+              "end_ms": 136340
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 137470,
+              "end_ms": 137570
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 137496.0,
+              "end_ms": 137596.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 139450,
+              "end_ms": 139550
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 151450,
+              "end_ms": 151550
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 139950,
+              "end_ms": 140050
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 152982,
+              "end_ms": 153082
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 150892.0,
+              "end_ms": 150992.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 153230,
+              "end_ms": 153330
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 158372.0,
+              "end_ms": 158472.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 161250.0,
+              "end_ms": 161350.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 162950.0,
+              "end_ms": 163050.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 163980,
+              "end_ms": 164080
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 174510,
+              "end_ms": 174610
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 175410,
+              "end_ms": 175510
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 174536.0,
+              "end_ms": 174636.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 177300.0,
+              "end_ms": 177400.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 176960,
+              "end_ms": 177060
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 176986.0,
+              "end_ms": 177086.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 179952.0,
+              "end_ms": 180052.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 182976.0,
+              "end_ms": 183076.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 188950,
+              "end_ms": 189050
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 189810,
+              "end_ms": 189910
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 192950,
+              "end_ms": 193050
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 192972.0,
+              "end_ms": 193072.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 202030,
+              "end_ms": 202130
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 203030,
+              "end_ms": 203130
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 202056.0,
+              "end_ms": 202156.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 204862.0,
+              "end_ms": 204962.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 211306.0,
+              "end_ms": 211406.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 213070,
+              "end_ms": 213170
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 214720,
+              "end_ms": 214820
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 213096.0,
+              "end_ms": 213196.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 213336.0,
+              "end_ms": 213436.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 215222.0,
+              "end_ms": 215322.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 216370,
+              "end_ms": 216470
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 216344.0,
+              "end_ms": 216444.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 227450,
+              "end_ms": 227550
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 216350,
+              "end_ms": 216450
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 231122.0,
+              "end_ms": 231222.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 234580,
+              "end_ms": 234680
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 239940,
+              "end_ms": 240000
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 238940.0,
+              "end_ms": 239040.0
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 236600,
+              "end_ms": 236700
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 239890,
+              "end_ms": 239990
+            }
+          ],
+          "decision_statuses": [
+            "accepted",
+            "change_required",
+            "needs_evidence",
+            "not_checked"
+          ],
+          "evidence_refs": [
+            "a-j-56d1ba83d3a343d3-1",
+            "a-j-cb0ceb25443545ba-1",
+            "a-j-e75f3f07f59048cf-1",
+            "a-j-f29bd65578b447d9-1",
+            "a-j-fadb8dd91e9242b0-1"
+          ]
+        },
+        "job:j-f29bd65578b447d9": {
+          "state": "needs_judgment",
+          "ranges": [
+            {
+              "basis": "rendered_pts",
+              "start_ms": 239708,
+              "end_ms": 239958
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 0,
+              "end_ms": 603
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 1490,
+              "end_ms": 1864
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 2312,
+              "end_ms": 2501
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 3464,
+              "end_ms": 3903
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 5451,
+              "end_ms": 5692
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 5965,
+              "end_ms": 8050
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 8229,
+              "end_ms": 9476
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 32631,
+              "end_ms": 34148
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 40367,
+              "end_ms": 40957
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 41690,
+              "end_ms": 43104
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 44369,
+              "end_ms": 44682
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 44786,
+              "end_ms": 46628
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 47170,
+              "end_ms": 47506
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 48385,
+              "end_ms": 49254
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 72151,
+              "end_ms": 72573
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 73006,
+              "end_ms": 73535
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 75277,
+              "end_ms": 75624
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 76998,
+              "end_ms": 78042
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 83057,
+              "end_ms": 83661
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 84305,
+              "end_ms": 84783
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 86496,
+              "end_ms": 87319
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 88256,
+              "end_ms": 89123
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 89738,
+              "end_ms": 90056
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 91415,
+              "end_ms": 93348
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 93724,
+              "end_ms": 94132
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 94359,
+              "end_ms": 95398
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 98506,
+              "end_ms": 99757
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 100343,
+              "end_ms": 101695
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 106216,
+              "end_ms": 107597
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 111550,
+              "end_ms": 113841
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 125368,
+              "end_ms": 125638
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 125811,
+              "end_ms": 126076
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 131511,
+              "end_ms": 131770
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 131964,
+              "end_ms": 132215
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 132399,
+              "end_ms": 132703
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 136174,
+              "end_ms": 137079
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 137140,
+              "end_ms": 137586
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 139184,
+              "end_ms": 139717
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 151579,
+              "end_ms": 151878
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 152851,
+              "end_ms": 153212
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 157368,
+              "end_ms": 158492
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 160574,
+              "end_ms": 160931
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 161059,
+              "end_ms": 161238
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 161378,
+              "end_ms": 161619
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 161723,
+              "end_ms": 161955
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 162075,
+              "end_ms": 162282
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 173355,
+              "end_ms": 174595
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 175336,
+              "end_ms": 177035
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 177173,
+              "end_ms": 177376
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 178243,
+              "end_ms": 180052
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 183996,
+              "end_ms": 184743
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 185619,
+              "end_ms": 186080
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 186892,
+              "end_ms": 187132
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 187272,
+              "end_ms": 187431
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 187569,
+              "end_ms": 187846
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 187850,
+              "end_ms": 188303
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 192067,
+              "end_ms": 193270
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 198874,
+              "end_ms": 199589
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 199709,
+              "end_ms": 200927
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 201379,
+              "end_ms": 202109
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 204184,
+              "end_ms": 204988
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 205747,
+              "end_ms": 206082
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 207655,
+              "end_ms": 208052
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 209294,
+              "end_ms": 209713
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 210769,
+              "end_ms": 211484
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 211828,
+              "end_ms": 213252
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 213571,
+              "end_ms": 215343
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 219565,
+              "end_ms": 220406
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 227485,
+              "end_ms": 231249
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 234232,
+              "end_ms": 234965
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 10000,
+              "end_ms": 10875
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 10875,
+              "end_ms": 11542
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 11792,
+              "end_ms": 12500
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 12500,
+              "end_ms": 13375
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 13375,
+              "end_ms": 14042
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 15292,
+              "end_ms": 16000
+            },
+            {
+              "basis": "rendered_pts",
+              "start_ms": 93000,
+              "end_ms": 95000
+            }
+          ],
+          "decision_statuses": [
+            "accepted",
+            "change_required",
+            "needs_evidence",
+            "not_checked"
+          ],
+          "evidence_refs": [
+            "a-j-56d1ba83d3a343d3-1",
+            "a-j-cb0ceb25443545ba-1",
+            "a-j-e75f3f07f59048cf-1",
+            "a-j-f29bd65578b447d9-1",
+            "a-j-fadb8dd91e9242b0-1"
+          ]
+        },
+        "pass:final": {
+          "state": "accepted",
+          "rationale": "",
+          "source_stage": "final",
+          "decision_statuses": [
+            "accepted",
+            "change_required",
+            "needs_evidence",
+            "not_checked"
+          ]
+        }
+      },
+      "remaining": {
+        "pending_checks": 0,
+        "uninspected_frames": 0,
+        "unresolved_subjects": [
+          "requirement:duration",
+          "requirement:cast",
+          "requirement:voice",
+          "followup:r002:requirement:cast",
+          "job:j-cb0ceb25443545ba",
+          "job:j-f29bd65578b447d9"
+        ]
+      },
+      "pending": [],
+      "change_required": false
+    }
+  },
+  "not_checked": [],
+  "correction_todo": [
+    {
+      "subject_id": "followup:r002:requirement:cast",
+      "text": "按新增写实要求重做第11、21、25、26镜。清除巷口横栏，改老式油碟灯，轿头改用错开的收敛表演，轿杠分开。保留角色，控制运镜。",
+      "origin_revision": "r002",
+      "origin_subject": "requirement:cast",
+      "origin_ranges": [],
+      "source_stage": "final",
+      "repair_revision": "r003",
+      "state": "accepted",
+      "decision_statuses": [
+        "accepted",
+        "change_required",
+        "needs_evidence",
+        "not_checked"
+      ],
+      "repair_state": "verified"
+    }
+  ],
+  "review_remaining": {
+    "pending_checks": 0,
+    "uninspected_frames": 0,
+    "unresolved_subjects": [
+      "requirement:duration",
+      "requirement:cast",
+      "requirement:voice",
+      "followup:r002:requirement:cast",
+      "job:j-cb0ceb25443545ba",
+      "job:j-f29bd65578b447d9"
+    ]
+  },
+  "inspection": {
+    "revision": "r003",
+    "intent_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\revisions\\r003\\intent.json",
+    "plan_summary": "回门那顶轿，四分钟，48个原分镜，六段中文电影叙事。",
+    "requirements": [
+      {
+        "subject_id": "requirement:duration",
+        "text": "48镜按原顺序，时长240秒",
+        "state": "needs_judgment",
+        "decision_statuses": [
+          "accepted",
+          "change_required",
+          "needs_evidence",
+          "not_checked"
+        ]
+      },
+      {
+        "subject_id": "requirement:cast",
+        "text": "主角造型保持一致",
+        "state": "needs_judgment",
+        "decision_statuses": [
+          "accepted",
+          "change_required",
+          "needs_evidence",
+          "not_checked"
+        ]
+      },
+      {
+        "subject_id": "requirement:voice",
+        "text": "中文对白及字幕",
+        "state": "needs_judgment",
+        "decision_statuses": [
+          "accepted",
+          "change_required",
+          "needs_evidence",
+          "not_checked"
+        ]
+      }
+    ],
+    "corrections": [
+      {
+        "subject_id": "followup:r002:requirement:cast",
+        "text": "按新增写实要求重做第11、21、25、26镜。清除巷口横栏，改老式油碟灯，轿头改用错开的收敛表演，轿杠分开。保留角色，控制运镜。",
+        "origin_revision": "r002",
+        "origin_subject": "requirement:cast",
+        "origin_ranges": [],
+        "source_stage": "final",
+        "repair_revision": "r003",
+        "state": "needs_judgment",
+        "decision_statuses": [
+          "accepted",
+          "change_required",
+          "needs_evidence",
+          "not_checked"
+        ]
+      }
+    ],
+    "playback": [],
+    "ready_frame_count": 21,
+    "coverage": "available_evidence_only",
+    "frames": [
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:0",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-2583333.jpg",
+        "at_ms": 2583.333,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": []
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:1",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-7250000.jpg",
+        "at_ms": 7250.0,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": [
+          "job:j-f29bd65578b447d9"
+        ]
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:2",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-17833333.jpg",
+        "at_ms": 17833.333,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": []
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:3",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-36166667.jpg",
+        "at_ms": 36166.667,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": []
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:4",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-64166667.jpg",
+        "at_ms": 64166.667,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": []
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:5",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-91291667.jpg",
+        "at_ms": 91291.667,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": []
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:6",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-94916667.jpg",
+        "at_ms": 94916.667,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": [
+          "job:j-f29bd65578b447d9"
+        ]
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:7",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-112583333.jpg",
+        "at_ms": 112583.333,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": [
+          "job:j-f29bd65578b447d9"
+        ]
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:8",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-124625000.jpg",
+        "at_ms": 124625.0,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": []
+      },
+      {
+        "id": "a-j-56d1ba83d3a343d3-1:9",
+        "evidence_ref": "a-j-56d1ba83d3a343d3-1",
+        "job_id": "j-56d1ba83d3a343d3",
+        "path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\frames\\pts-129083333.jpg",
+        "at_ms": 129083.333,
+        "origin": "rendered",
+        "inspected": true,
+        "subjects": []
+      }
+    ],
+    "next_frame_offset": 10,
+    "uninspected_frame_count": 0,
+    "page_count": 0,
+    "pages": [],
+    "next_page_offset": null
+  },
+  "requirements_digest": "480c4f3f17bd1b8e64a6699478843146ead2f1fc272de074a77675a9feaf87eb",
+  "subjects": {
+    "requirement:duration": {
+      "text": "48镜按原顺序，时长240秒",
+      "state": "needs_judgment",
+      "decision_statuses": [
+        "accepted",
+        "change_required",
+        "needs_evidence",
+        "not_checked"
+      ]
+    },
+    "requirement:cast": {
+      "text": "主角造型保持一致",
+      "state": "needs_judgment",
+      "decision_statuses": [
+        "accepted",
+        "change_required",
+        "needs_evidence",
+        "not_checked"
+      ]
+    },
+    "requirement:voice": {
+      "text": "中文对白及字幕",
+      "state": "needs_judgment",
+      "decision_statuses": [
+        "accepted",
+        "change_required",
+        "needs_evidence",
+        "not_checked"
+      ]
+    },
+    "followup:r002:requirement:cast": {
+      "text": "按新增写实要求重做第11、21、25、26镜。清除巷口横栏，改老式油碟灯，轿头改用错开的收敛表演，轿杠分开。保留角色，控制运镜。",
+      "origin_revision": "r002",
+      "origin_subject": "requirement:cast",
+      "origin_ranges": [],
+      "source_stage": "final",
+      "repair_revision": "r003",
+      "state": "accepted",
+      "decision_statuses": [
+        "accepted",
+        "change_required",
+        "needs_evidence",
+        "not_checked"
+      ]
+    },
+    "job:j-cb0ceb25443545ba": {
+      "state": "needs_judgment",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 14850.0,
+          "end_ms": 14950.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 592.0,
+          "end_ms": 692.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 7976.0,
+          "end_ms": 8076.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 13650,
+          "end_ms": 13750
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 28850,
+          "end_ms": 28950
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 28450.0,
+          "end_ms": 28550.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 32080,
+          "end_ms": 32180
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 39756.0,
+          "end_ms": 39856.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 44558,
+          "end_ms": 44658
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 50350.0,
+          "end_ms": 50450.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 71580,
+          "end_ms": 71680
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 73474.0,
+          "end_ms": 73574.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 73450,
+          "end_ms": 73550
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 73472.0,
+          "end_ms": 73572.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 77912.0,
+          "end_ms": 78012.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 82970,
+          "end_ms": 83070
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 87192.0,
+          "end_ms": 87292.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 88972.0,
+          "end_ms": 89072.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 93270,
+          "end_ms": 93370
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 93296.0,
+          "end_ms": 93396.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 102576.0,
+          "end_ms": 102676.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 107472.0,
+          "end_ms": 107572.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 113650,
+          "end_ms": 113750
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 113676.0,
+          "end_ms": 113776.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 125100,
+          "end_ms": 125200
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 121950.0,
+          "end_ms": 122050.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 132950.0,
+          "end_ms": 133050.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 122476.0,
+          "end_ms": 122576.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 126500,
+          "end_ms": 126600
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 131923.0,
+          "end_ms": 132023.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 136070,
+          "end_ms": 136170
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 136240,
+          "end_ms": 136340
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 137470,
+          "end_ms": 137570
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 137496.0,
+          "end_ms": 137596.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 139450,
+          "end_ms": 139550
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 151450,
+          "end_ms": 151550
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 139950,
+          "end_ms": 140050
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 152982,
+          "end_ms": 153082
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 150892.0,
+          "end_ms": 150992.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 153230,
+          "end_ms": 153330
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 158372.0,
+          "end_ms": 158472.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 161250.0,
+          "end_ms": 161350.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 162950.0,
+          "end_ms": 163050.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 163980,
+          "end_ms": 164080
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 174510,
+          "end_ms": 174610
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 175410,
+          "end_ms": 175510
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 174536.0,
+          "end_ms": 174636.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 177300.0,
+          "end_ms": 177400.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 176960,
+          "end_ms": 177060
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 176986.0,
+          "end_ms": 177086.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 179952.0,
+          "end_ms": 180052.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 182976.0,
+          "end_ms": 183076.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 188950,
+          "end_ms": 189050
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 189810,
+          "end_ms": 189910
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 192950,
+          "end_ms": 193050
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 192972.0,
+          "end_ms": 193072.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 202030,
+          "end_ms": 202130
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 203030,
+          "end_ms": 203130
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 202056.0,
+          "end_ms": 202156.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 204862.0,
+          "end_ms": 204962.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 211306.0,
+          "end_ms": 211406.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 213070,
+          "end_ms": 213170
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 214720,
+          "end_ms": 214820
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 213096.0,
+          "end_ms": 213196.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 213336.0,
+          "end_ms": 213436.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 215222.0,
+          "end_ms": 215322.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 216370,
+          "end_ms": 216470
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 216344.0,
+          "end_ms": 216444.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 227450,
+          "end_ms": 227550
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 216350,
+          "end_ms": 216450
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 231122.0,
+          "end_ms": 231222.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 234580,
+          "end_ms": 234680
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 239940,
+          "end_ms": 240000
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 238940.0,
+          "end_ms": 239040.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 236600,
+          "end_ms": 236700
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 239890,
+          "end_ms": 239990
+        }
+      ],
+      "decision_statuses": [
+        "accepted",
+        "change_required",
+        "needs_evidence",
+        "not_checked"
+      ],
+      "evidence_refs": [
+        "a-j-56d1ba83d3a343d3-1",
+        "a-j-cb0ceb25443545ba-1",
+        "a-j-e75f3f07f59048cf-1",
+        "a-j-f29bd65578b447d9-1",
+        "a-j-fadb8dd91e9242b0-1"
+      ]
+    },
+    "job:j-f29bd65578b447d9": {
+      "state": "needs_judgment",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 239708,
+          "end_ms": 239958
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 0,
+          "end_ms": 603
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 1490,
+          "end_ms": 1864
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 2312,
+          "end_ms": 2501
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 3464,
+          "end_ms": 3903
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 5451,
+          "end_ms": 5692
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 5965,
+          "end_ms": 8050
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 8229,
+          "end_ms": 9476
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 32631,
+          "end_ms": 34148
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 40367,
+          "end_ms": 40957
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 41690,
+          "end_ms": 43104
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 44369,
+          "end_ms": 44682
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 44786,
+          "end_ms": 46628
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 47170,
+          "end_ms": 47506
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 48385,
+          "end_ms": 49254
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 72151,
+          "end_ms": 72573
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 73006,
+          "end_ms": 73535
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 75277,
+          "end_ms": 75624
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 76998,
+          "end_ms": 78042
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 83057,
+          "end_ms": 83661
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 84305,
+          "end_ms": 84783
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 86496,
+          "end_ms": 87319
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 88256,
+          "end_ms": 89123
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 89738,
+          "end_ms": 90056
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 91415,
+          "end_ms": 93348
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 93724,
+          "end_ms": 94132
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 94359,
+          "end_ms": 95398
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 98506,
+          "end_ms": 99757
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 100343,
+          "end_ms": 101695
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 106216,
+          "end_ms": 107597
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 111550,
+          "end_ms": 113841
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 125368,
+          "end_ms": 125638
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 125811,
+          "end_ms": 126076
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 131511,
+          "end_ms": 131770
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 131964,
+          "end_ms": 132215
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 132399,
+          "end_ms": 132703
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 136174,
+          "end_ms": 137079
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 137140,
+          "end_ms": 137586
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 139184,
+          "end_ms": 139717
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 151579,
+          "end_ms": 151878
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 152851,
+          "end_ms": 153212
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 157368,
+          "end_ms": 158492
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 160574,
+          "end_ms": 160931
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 161059,
+          "end_ms": 161238
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 161378,
+          "end_ms": 161619
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 161723,
+          "end_ms": 161955
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 162075,
+          "end_ms": 162282
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 173355,
+          "end_ms": 174595
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 175336,
+          "end_ms": 177035
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 177173,
+          "end_ms": 177376
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 178243,
+          "end_ms": 180052
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 183996,
+          "end_ms": 184743
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 185619,
+          "end_ms": 186080
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 186892,
+          "end_ms": 187132
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 187272,
+          "end_ms": 187431
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 187569,
+          "end_ms": 187846
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 187850,
+          "end_ms": 188303
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 192067,
+          "end_ms": 193270
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 198874,
+          "end_ms": 199589
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 199709,
+          "end_ms": 200927
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 201379,
+          "end_ms": 202109
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 204184,
+          "end_ms": 204988
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 205747,
+          "end_ms": 206082
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 207655,
+          "end_ms": 208052
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 209294,
+          "end_ms": 209713
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 210769,
+          "end_ms": 211484
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 211828,
+          "end_ms": 213252
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 213571,
+          "end_ms": 215343
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 219565,
+          "end_ms": 220406
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 227485,
+          "end_ms": 231249
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 234232,
+          "end_ms": 234965
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 10000,
+          "end_ms": 10875
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 10875,
+          "end_ms": 11542
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 11792,
+          "end_ms": 12500
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 12500,
+          "end_ms": 13375
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 13375,
+          "end_ms": 14042
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 15292,
+          "end_ms": 16000
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 93000,
+          "end_ms": 95000
+        }
+      ],
+      "decision_statuses": [
+        "accepted",
+        "change_required",
+        "needs_evidence",
+        "not_checked"
+      ],
+      "evidence_refs": [
+        "a-j-56d1ba83d3a343d3-1",
+        "a-j-cb0ceb25443545ba-1",
+        "a-j-e75f3f07f59048cf-1",
+        "a-j-f29bd65578b447d9-1",
+        "a-j-fadb8dd91e9242b0-1"
+      ]
+    },
+    "pass:final": {
+      "state": "accepted",
+      "rationale": "",
+      "source_stage": "final",
+      "decision_statuses": [
+        "accepted",
+        "change_required",
+        "needs_evidence",
+        "not_checked"
+      ]
+    }
+  },
+  "checks": {
+    "j-09daff1451464b31": {
+      "operation": "draft.validate",
+      "artifact": "a-j-09daff1451464b31-1",
+      "target": "ac48d74a30974b9dddf3eb0c7c13df7fd5dcbcc6eb905b108dc8f01bc5a6c2af",
+      "applicability": "applicable",
+      "findings": 0,
+      "finding_types": {},
+      "facts": {
+        "valid": true,
+        "texts": {
+          "count": 84,
+          "field": "/facts/texts"
+        }
+      },
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-09daff1451464b31-1\\data\\result.json"
+    },
+    "j-cb0ceb25443545ba": {
+      "operation": "audio.compare",
+      "artifact": "a-j-cb0ceb25443545ba-1",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "applicability": "applicable",
+      "findings": 76,
+      "finding_types": {
+        "abrupt_level_change": 76
+      },
+      "facts": {
+        "events": {
+          "count": 594,
+          "field": "/facts/events"
+        },
+        "jump_screen_db": 10,
+        "reference_mix_sha256": null,
+        "reference_comparison": {
+          "status": "not_requested",
+          "checked_ms": 0,
+          "issues": []
+        },
+        "limitations": [
+          "Boundary and content signals identify review ranges; they do not establish listening quality"
+        ]
+      },
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-cb0ceb25443545ba-1\\data\\result.json"
+    },
+    "j-e75f3f07f59048cf": {
+      "operation": "audio.measure",
+      "artifact": "a-j-e75f3f07f59048cf-1",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "applicability": "applicable",
+      "findings": 0,
+      "finding_types": {},
+      "facts": {
+        "applicability": "applicable",
+        "video_sha256": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+        "sample_rate": 48000,
+        "audio_origin_ms": 0.0,
+        "decoded_samples": 11520070,
+        "peak_measurement_channels": 2,
+        "loudness": {
+          "integrated_lufs": -20.0,
+          "true_peak_dbfs": -4.8,
+          "range_lu": 8.3,
+          "start_ms": 0,
+          "duration_ms": null
+        },
+        "audio_identity": {
+          "pcm_sha256": "60c8dc725de6f367e6d20d930716c0327fc604428784d6d6d35e3cf648f11d11",
+          "sample_rate": 48000,
+          "channels": 2,
+          "samples": 11520070,
+          "origin_ms": 0.0
+        },
+        "clipping_windows": [],
+        "pcm": "mono.f32",
+        "window_ms": 10
+      },
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-e75f3f07f59048cf-1\\data\\result.json"
+    },
+    "j-f29bd65578b447d9": {
+      "operation": "picture.scan",
+      "artifact": "a-j-f29bd65578b447d9-1",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "applicability": "applicable",
+      "findings": 78,
+      "finding_types": {
+        "black_intervals_ms": 1,
+        "silent_intervals_ms": 70,
+        "freeze_intervals_ms": 7
+      },
+      "facts": {
+        "video_sha256": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+        "duration_ms": 240000,
+        "canvas": [
+          1920,
+          1080
+        ],
+        "fps": "24",
+        "has_audio": true,
+        "frame_count": 5760,
+        "nominal_fps": "24/1",
+        "time_base": "1/1000000",
+        "signals": {
+          "black_intervals_ms": {
+            "count": 1,
+            "field": "/facts/signals/black_intervals_ms"
+          },
+          "silent_intervals_ms": {
+            "count": 70,
+            "field": "/facts/signals/silent_intervals_ms"
+          },
+          "freeze_intervals_ms": {
+            "count": 7,
+            "field": "/facts/signals/freeze_intervals_ms"
+          },
+          "flicker_intervals_ms": []
+        },
+        "frame_clock": "frame-clock.json",
+        "coverage": {
+          "basis": "rendered_pts",
+          "range_ms": [
+            0,
+            240000
+          ]
+        }
+      },
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-f29bd65578b447d9-1\\data\\result.json"
+    },
+    "j-fadb8dd91e9242b0": {
+      "operation": "picture.compare",
+      "artifact": "a-j-fadb8dd91e9242b0-1",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "applicability": "applicable",
+      "findings": 0,
+      "finding_types": {},
+      "facts": {
+        "issues": [],
+        "duration_tolerance_ms": 1000,
+        "requested_duration_tolerance_ms": 1000,
+        "expected_duration_ms": 240000
+      },
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-fadb8dd91e9242b0-1\\data\\result.json"
+    }
+  },
+  "decision_statuses": [
+    "accepted",
+    "change_required",
+    "needs_evidence",
+    "not_checked"
+  ],
+  "review_groups": {
+    "change_required": [],
+    "needs_judgment": [
+      "requirement:duration",
+      "requirement:cast",
+      "requirement:voice",
+      "job:j-cb0ceb25443545ba",
+      "job:j-f29bd65578b447d9"
+    ],
+    "needs_evidence": []
+  },
+  "pending": [],
+  "finding_count": 154,
+  "findings": [
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 14850.0,
+          "end_ms": 14950.0
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000000000:3f148fca0ee2434ab8acdf338a60352b",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 14900.0,
+          "before_dbfs": -24.46883582628103,
+          "after_dbfs": -38.198690575557606,
+          "jump_db": -13.729854749276576,
+          "maximum_sample_step": 0.004577428102493286,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:0",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 592.0,
+          "end_ms": 692.0
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000000620:95b05b0960294b1ab64d04b3eb91459d",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 642.0,
+          "before_dbfs": -53.236354156789865,
+          "after_dbfs": -67.22701912140879,
+          "jump_db": -13.990664964618922,
+          "maximum_sample_step": 0.000652594564598985,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:1",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 7976.0,
+          "end_ms": 8076.0
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000008000:e8b20ad767db4fd1897c21d5acfac7ed",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 8026.0,
+          "before_dbfs": -71.3431036621415,
+          "after_dbfs": -38.75327621601853,
+          "jump_db": 32.589827446122975,
+          "maximum_sample_step": 0.0003522516926750541,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:2",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 13650,
+          "end_ms": 13750
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000013700:7280f93158484f498a890e78aeb36034",
+          "role": "audio",
+          "kind": "start",
+          "at_ms": 13700,
+          "before_dbfs": -34.696017251250204,
+          "after_dbfs": -17.322499836662107,
+          "jump_db": 17.373517414588097,
+          "maximum_sample_step": 0.009076130809262395,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        },
+        {
+          "segment_id": "audio:000013700:7280f93158484f498a890e78aeb36034",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 13700,
+          "before_dbfs": -34.696017251250204,
+          "after_dbfs": -17.322499836662107,
+          "jump_db": 17.373517414588097,
+          "maximum_sample_step": 0.009076130809262395,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:3",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 28850,
+          "end_ms": 28950
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000026200:d2877ec04e624e9ebc3793d2391849b0",
+          "role": "audio",
+          "kind": "end",
+          "at_ms": 28900,
+          "before_dbfs": -40.95961954610363,
+          "after_dbfs": -20.30019600904575,
+          "jump_db": 20.659423537057883,
+          "maximum_sample_step": 0.019809186458587646,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        },
+        {
+          "segment_id": "audio:000026200:d2877ec04e624e9ebc3793d2391849b0",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 28900,
+          "before_dbfs": -40.95961954610363,
+          "after_dbfs": -20.30019600904575,
+          "jump_db": 20.659423537057883,
+          "maximum_sample_step": 0.019809186458587646,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:4",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 28450.0,
+          "end_ms": 28550.0
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000026200:d2877ec04e624e9ebc3793d2391849b0",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 28500.0,
+          "before_dbfs": -24.9168321631751,
+          "after_dbfs": -39.51213546064585,
+          "jump_db": -14.59530329747075,
+          "maximum_sample_step": 0.0017922352999448776,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:5",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 32080,
+          "end_ms": 32180
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000030430:0d44d4a1f503432282893186bfa3afff",
+          "role": "audio",
+          "kind": "end",
+          "at_ms": 32130,
+          "before_dbfs": -30.840670949244377,
+          "after_dbfs": -17.8872075467873,
+          "jump_db": 12.953463402457075,
+          "maximum_sample_step": 0.016723268665373325,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        },
+        {
+          "segment_id": "audio:000030430:0d44d4a1f503432282893186bfa3afff",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 32130,
+          "before_dbfs": -30.840670949244377,
+          "after_dbfs": -17.8872075467873,
+          "jump_db": 12.953463402457075,
+          "maximum_sample_step": 0.016723268665373325,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:6",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 39756.0,
+          "end_ms": 39856.0
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000039780:419151ac878f487ea0be91080becb5ea",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 39806.0,
+          "before_dbfs": -21.74443079409886,
+          "after_dbfs": -38.0055539592673,
+          "jump_db": -16.261123165168442,
+          "maximum_sample_step": 0.025188103318214417,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:7",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 44558,
+          "end_ms": 44658
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000043000:2b8400eae5bb4cbda487f4b3c5f459d5",
+          "role": "audio",
+          "kind": "end",
+          "at_ms": 44608,
+          "before_dbfs": -86.46755008855823,
+          "after_dbfs": -74.73329718930111,
+          "jump_db": 11.734252899257115,
+          "maximum_sample_step": 0.00010950117575703189,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        },
+        {
+          "segment_id": "audio:000043000:2b8400eae5bb4cbda487f4b3c5f459d5",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 44608,
+          "before_dbfs": -86.46755008855823,
+          "after_dbfs": -74.73329718930111,
+          "jump_db": 11.734252899257115,
+          "maximum_sample_step": 0.00010950117575703189,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:8",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    },
+    {
+      "kind": "abrupt_level_change",
+      "evidence_kind": "audio",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 50350.0,
+          "end_ms": 50450.0
+        }
+      ],
+      "classification": "risk_candidate",
+      "events": [
+        {
+          "segment_id": "audio:000049000:7d63beb12e034668b6bef0cb29f48c5b",
+          "role": "audio",
+          "kind": "gain_change",
+          "at_ms": 50400.0,
+          "before_dbfs": -29.425612082554093,
+          "after_dbfs": -15.045045367368509,
+          "jump_db": 14.380566715185584,
+          "maximum_sample_step": 0.016384145244956017,
+          "issues": [
+            "abrupt_level_change"
+          ]
+        }
+      ],
+      "id": "j-cb0ceb25443545ba:9",
+      "subject_id": "job:j-cb0ceb25443545ba",
+      "artifact": "a-j-cb0ceb25443545ba-1"
+    }
+  ],
+  "next_offset": 10,
+  "evidence": {
+    "a-j-09daff1451464b31-1": {
+      "operation": "draft.validate",
+      "target": "ac48d74a30974b9dddf3eb0c7c13df7fd5dcbcc6eb905b108dc8f01bc5a6c2af",
+      "representation": null,
+      "job": "j-09daff1451464b31",
+      "review_stage": "final",
+      "ranges": [],
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-09daff1451464b31-1\\data\\result.json",
+      "files": {}
+    },
+    "a-j-4807358ca9d3416d-20": {
+      "operation": "cloud.render",
+      "target": "sg-codeact",
+      "representation": null,
+      "job": "j-4807358ca9d3416d",
+      "review_stage": "final",
+      "ranges": [],
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-4807358ca9d3416d-20\\data\\result.json",
+      "files": {}
+    },
+    "a-j-56d1ba83d3a343d3-1": {
+      "operation": "evidence.frames",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "representation": "frames",
+      "job": "j-56d1ba83d3a343d3",
+      "review_stage": "final",
+      "ranges": [],
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-56d1ba83d3a343d3-1\\data\\result.json",
+      "files": {}
+    },
+    "a-j-775eb2148b6c4565-1": {
+      "operation": "media.download",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "representation": "video",
+      "job": "j-775eb2148b6c4565",
+      "review_stage": "final",
+      "ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 0,
+          "end_ms": 240002
+        }
+      ],
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-775eb2148b6c4565-1\\data\\result.json",
+      "availability": "retired",
+      "next_action": "download_again_for_new_inspection",
+      "files": {}
+    },
+    "a-j-cb0ceb25443545ba-1": {
+      "operation": "audio.compare",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "representation": null,
+      "job": "j-cb0ceb25443545ba",
+      "review_stage": "final",
+      "ranges": [],
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-cb0ceb25443545ba-1\\data\\result.json",
+      "files": {}
+    },
+    "a-j-e75f3f07f59048cf-1": {
+      "operation": "audio.measure",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "representation": null,
+      "job": "j-e75f3f07f59048cf",
+      "review_stage": "final",
+      "ranges": [],
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-e75f3f07f59048cf-1\\data\\result.json",
+      "files": {
+        "measurement.json": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-e75f3f07f59048cf-1\\data\\measurement.json"
+      }
+    },
+    "a-j-f29bd65578b447d9-1": {
+      "operation": "picture.scan",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "representation": null,
+      "job": "j-f29bd65578b447d9",
+      "review_stage": "final",
+      "ranges": [],
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-f29bd65578b447d9-1\\data\\result.json",
+      "files": {
+        "frame-clock.json": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-f29bd65578b447d9-1\\data\\frame-clock.json"
+      }
+    },
+    "a-j-fadb8dd91e9242b0-1": {
+      "operation": "picture.compare",
+      "target": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "representation": null,
+      "job": "j-fadb8dd91e9242b0",
+      "review_stage": "final",
+      "ranges": [],
+      "result_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\artifacts\\a-j-fadb8dd91e9242b0-1\\data\\result.json",
+      "files": {}
+    }
+  },
+  "covered_preview_jobs": [],
+  "reviewed_visual_ranges_ms": [],
+  "accepted_evidence_refs": [
+    "a-j-09daff1451464b31-1",
+    "a-j-4807358ca9d3416d-20",
+    "a-j-56d1ba83d3a343d3-1",
+    "a-j-775eb2148b6c4565-1",
+    "a-j-cb0ceb25443545ba-1",
+    "a-j-e75f3f07f59048cf-1",
+    "a-j-f29bd65578b447d9-1",
+    "a-j-fadb8dd91e9242b0-1"
+  ],
+  "inactive_jobs": [],
+  "media_retirement": [
+    {
+      "artifact": "a-j-099edf5ec84f4032-1",
+      "state": "retired",
+      "file": "video.mp4",
+      "video_sha256": "5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78",
+      "removed_copies": [],
+      "next_action": "download_again_for_new_inspection"
+    },
+    {
+      "artifact": "a-j-2712a59677a04002-1",
+      "state": "retired",
+      "file": "video.mp4",
+      "video_sha256": "9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027",
+      "removed_copies": [],
+      "next_action": "download_again_for_new_inspection"
+    },
+    {
+      "artifact": "a-j-775eb2148b6c4565-1",
+      "state": "retired",
+      "file": "video.mp4",
+      "video_sha256": "811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c",
+      "removed_copies": [],
+      "next_action": "download_again_for_new_inspection"
+    }
+  ],
+  "delivery_complete": false,
+  "delivery_pending": {
+    "next_action": "save_cloud_project",
+    "snapshot": {
+      "project_id": "ed7ea678-9d9d-45d4-a080-ea8042ec95d6",
+      "plan": "p001",
+      "revision": "r003",
+      "draft_sha256": "ac48d74a30974b9dddf3eb0c7c13df7fd5dcbcc6eb905b108dc8f01bc5a6c2af",
+      "stdraft_path": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\deliveries\\r003\\cloud-stdraft.json",
+      "save_required": true,
+      "cloud_save": null,
+      "next_action": "save_cloud_project",
+      "session_id": "0e7a902c-7b0c-4249-bab9-0ea985b6d969",
+      "base_package_id": "7723723725148783110",
+      "save_call_file": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\deliveries\\r003\\cloud-save-0e7a902c-7b0c-4249-bab9-0ea985b6d969-7723723725148783110-call.json",
+      "save_call": {
+        "tool": "push_stdraft_snapshot",
+        "project_directory": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001",
+        "project_id": "ed7ea678-9d9d-45d4-a080-ea8042ec95d6",
+        "plan": "p001",
+        "revision": "r003",
+        "call_file": "C:\\Users\\TerryHank\\.codex\\visualizations\\2026\\12\\26\\01a2b3f5-0174-71b3-8e61-91f59a63aa30\\.capcut-project\\projects\\e001\\deliveries\\r003\\cloud-save-0e7a902c-7b0c-4249-bab9-0ea985b6d969-7723723725148783110-call.json"
+      }
+    }
+  }
+}

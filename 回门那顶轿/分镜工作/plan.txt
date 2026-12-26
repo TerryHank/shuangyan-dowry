@@ -1,0 +1,39 @@
+## Python imports
+```python
+import sys
+sys.path[:0] = ['C:\\Users\\TerryHank\\.codex\\plugins\\cache\\CapCut\\CapCut\\0.4.1\\skills\\video-editing-new\\scripts', 'C:\\Users\\TerryHank\\.codex\\plugins\\cache\\CapCut\\CapCut\\0.4.1\\skills\\capcut-stdraft-builder-v2\\scripts']
+from project import Project
+```
+
+### project:Project.plan
+```python
+plan(self, plan: dict) -> str
+```
+Save intent; return a plan ID such as p001.
+
+### project:Project.plan_card_request
+```python
+plan_card_request(self, *, actions: list[dict]=None, edit_placeholder: str='Edit the plan directly', as_call: bool=False, host: HostContext=None) -> dict
+```
+Return plan arguments; as_call=True retains a call_file while still embedding arguments.
+
+### project:Project.respond_to_plan
+```python
+respond_to_plan(self, response: dict) -> dict
+```
+Confirm a sent plan choice or its complete user-edited text without another card.
+
+### project:Project.confirm
+```python
+confirm(self, *, mode: str, instruction: str) -> None
+```
+Record the user's choice of the displayed plan, or their explicit request to skip planning.
+
+## Input and return shapes
+
+### media.handoff:HostContext
+```python
+class HostContext(TypedDict):
+    platform: Literal['web', 'desktop', 'mobile', 'app', 'unknown']
+    OSName: Literal['unknown', 'android', 'ios', 'mac', 'windows', 'linux']
+```

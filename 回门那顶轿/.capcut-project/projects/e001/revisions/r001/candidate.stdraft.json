@@ -1,0 +1,7827 @@
+{
+  "segments": [
+    {
+      "attributes": {
+        "height": 1080,
+        "ratio_type": "custom",
+        "width": 1920
+      },
+      "id": "draft",
+      "type": "DRAFT"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000000000:0461a27e5f15438a927cab23b7c682ed",
+      "layout": {
+        "alpha.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.18
+          },
+          {
+            "time.ms": 430,
+            "value": 1.0
+          }
+        ],
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.01
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.01
+          }
+        ],
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.12
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.12
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 0
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000006000:9e6aa462bbc5419ab0647b8d81dc64db",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.01,
+        "scale_x": 1.1,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.1
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.04
+          }
+        ],
+        "scale_y": 1.1,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.1
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.04
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 6000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000008000:8afb87bfc9104c949c0056061b187e7a",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 8000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000010000:a678c9ce44844870b2450253d698a53c",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.06,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.06
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.02
+          }
+        ],
+        "scale_y": 1.06,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.06
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.02
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 10000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000016000:7ef8d29615bc4fd0bcccd3df3b9f5875",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.09,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.09
+          },
+          {
+            "time.ms": 6000,
+            "value": -0.08
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.14,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.14
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.11
+          }
+        ],
+        "scale_y": 1.14,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.14
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.11
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 16000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 9000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000022000:cf4ed439b5754e6383c95ad87421873d",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 9000,
+            "value": -0.04
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 9000,
+            "value": 0.02
+          }
+        ],
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.16
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.16
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 9000,
+        "start.ms": 22000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 9000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000031000:5386394d5b3b4d62a50b3272a88a5809",
+      "layout": {
+        "layer": 0,
+        "position_x": -0.05,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.05
+          },
+          {
+            "time.ms": 9000,
+            "value": 0.0
+          }
+        ],
+        "position_y": 0.05,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.05
+          },
+          {
+            "time.ms": 9000,
+            "value": 0.0
+          }
+        ],
+        "scale_x": 1.1,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.1
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.02
+          }
+        ],
+        "scale_y": 1.1,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.1
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.02
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 9000,
+        "start.ms": 31000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000040000:5d6187b82b434149975dde4709d52add",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 3000,
+            "value": -0.02
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.14
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.14
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3000,
+        "start.ms": 40000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 7000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000043000:75dd56c1d1ee4724aa11664db16f5d71",
+      "layout": {
+        "layer": 0,
+        "position_x": -0.03,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.03
+          },
+          {
+            "time.ms": 7000,
+            "value": 0.0
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.09,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 7000,
+            "value": 1.03
+          }
+        ],
+        "scale_y": 1.09,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 7000,
+            "value": 1.03
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 7000,
+        "start.ms": 43000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 9000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000050000:d203d7e65efb40888f7e8b017ca38829",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.08,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.08
+          },
+          {
+            "time.ms": 9000,
+            "value": -0.07
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 9000,
+            "value": -0.03
+          }
+        ],
+        "scale_x": 1.12,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.1
+          }
+        ],
+        "scale_y": 1.12,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.1
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 9000,
+        "start.ms": 50000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 10000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000059000:e9fb0cbd77964f4db1f7686dd6f63c87",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.02,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.02
+          },
+          {
+            "time.ms": 10000,
+            "value": 1.15
+          }
+        ],
+        "scale_y": 1.02,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.02
+          },
+          {
+            "time.ms": 10000,
+            "value": 1.15
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 10000,
+        "start.ms": 59000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 9000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000069000:9f2f8afcecff4726a3ebac6179ad8f32",
+      "layout": {
+        "layer": 0,
+        "position_x": -0.04,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.04
+          },
+          {
+            "time.ms": 9000,
+            "value": 0.0
+          }
+        ],
+        "position_y": 0.01,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.01
+          },
+          {
+            "time.ms": 9000,
+            "value": 0.0
+          }
+        ],
+        "scale_x": 1.12,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.04
+          }
+        ],
+        "scale_y": 1.12,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.04
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 9000,
+        "start.ms": 69000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 9000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000078000:9d0bc693551a4f9496202fdb54184a38",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.08,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.08
+          },
+          {
+            "time.ms": 9000,
+            "value": -0.03
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.12,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.05
+          }
+        ],
+        "scale_y": 1.12,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 9000,
+            "value": 1.05
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 9000,
+        "start.ms": 78000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000087000:7fc0c482abd946a9b39b2047d2abda6d",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": -0.05
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.01
+          }
+        ],
+        "scale_x": 1.04,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.11
+          }
+        ],
+        "scale_y": 1.04,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.11
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 87000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000093000:65ec3590110d4a39b02f7c64b2285012",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.04,
+        "scale_y": 1.04
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 93000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000095000:2fe9c2062a0548a3ae9a2ae4d6c70a7e",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.01,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.01
+          },
+          {
+            "time.ms": 6000,
+            "value": -0.01
+          }
+        ],
+        "position_y": -0.05,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.05
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.0
+          }
+        ],
+        "scale_x": 1.1,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.1
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.04
+          }
+        ],
+        "scale_y": 1.1,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.1
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.04
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 95000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000101000:e56eeb382d8b4fc18ef1bb76a185978f",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.01
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.04
+          }
+        ],
+        "scale_x": 1.04,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.11
+          }
+        ],
+        "scale_y": 1.04,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.11
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 101000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 7000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000107000:f6185308f9cf478d9de77ff970b704c9",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.06,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.06
+          },
+          {
+            "time.ms": 7000,
+            "value": -0.07
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 7000,
+            "value": 0.03
+          }
+        ],
+        "scale_x": 1.1,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.1
+          },
+          {
+            "time.ms": 7000,
+            "value": 1.17
+          }
+        ],
+        "scale_y": 1.1,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.1
+          },
+          {
+            "time.ms": 7000,
+            "value": 1.17
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 7000,
+        "start.ms": 107000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000114000:6c7629f8555f4c03be1153184b7d0273",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 4000,
+            "value": 0.03
+          }
+        ],
+        "scale_x": 1.04,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.11
+          }
+        ],
+        "scale_y": 1.04,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.11
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4000,
+        "start.ms": 114000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000118000:7feda91ba0ad4337bbe1ff70c964babc",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.06,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.06
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.0
+          }
+        ],
+        "position_y": 0.05,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.05
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.0
+          }
+        ],
+        "scale_x": 1.16,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.16
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.04
+          }
+        ],
+        "scale_y": 1.16,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.16
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.04
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5000,
+        "start.ms": 118000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000123000:2c7ad9719aab4870a4180128ab4031cd",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 4000,
+            "value": 0.02
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.09
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.09
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4000,
+        "start.ms": 123000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000127000:c3bbda15121342a4923bd7be8e286075",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.01
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.12
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.12
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 127000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000133000:465e65dcc3fe42cfae9d96cdb76535a3",
+      "layout": {
+        "layer": 0,
+        "position_x": -0.03,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.03
+          },
+          {
+            "time.ms": 4000,
+            "value": 0.0
+          }
+        ],
+        "position_y": 0.02,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.02
+          },
+          {
+            "time.ms": 4000,
+            "value": 0.0
+          }
+        ],
+        "scale_x": 1.11,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.11
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.04
+          }
+        ],
+        "scale_y": 1.11,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.11
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.04
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4000,
+        "start.ms": 133000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000137000:ecc141bc060843c9a4772a6477025a54",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 3000,
+            "value": 0.03
+          }
+        ],
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.07
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.07
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3000,
+        "start.ms": 137000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000140000:17cc09adcafc4e898a0515f90bdcdf35",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.07,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.07
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.03
+          }
+        ],
+        "scale_y": 1.07,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.07
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.03
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5000,
+        "start.ms": 140000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000145000:247e64c753ed4d2fb21f6eee0fbb6326",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.06,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.06
+          },
+          {
+            "time.ms": 6000,
+            "value": -0.03
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.08,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.08
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.05
+          }
+        ],
+        "scale_y": 1.08,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.08
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.05
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 145000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000151000:3e420e3d1d6b49d6bbcf729b26a1d120",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.02,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.02
+          },
+          {
+            "time.ms": 2000,
+            "value": -0.01
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 2000,
+            "value": 0.01
+          }
+        ],
+        "scale_x": 1.06,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.06
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ],
+        "scale_y": 1.06,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.06
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 151000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000153000:e337fe8bb21b44e0b70399cedb5d018e",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.01
+          }
+        ],
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.14
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.14
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5000,
+        "start.ms": 153000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000158000:7e02ecbe48bb4fc380db753a4fc2d67d",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 4000,
+            "value": -0.01
+          }
+        ],
+        "position_y": 0.01,
+        "scale_x": 1.05,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.05
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.07
+          }
+        ],
+        "scale_y": 1.05,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.05
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.07
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4000,
+        "start.ms": 158000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000162000:e7498878ce5a4b84b49615c6991d5183",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 162000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000164000:40cc427a69fe49cb918305dd727f362d",
+      "layout": {
+        "layer": 0,
+        "position_x": -0.01,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.01
+          },
+          {
+            "time.ms": 3000,
+            "value": 0.0
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.11,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.11
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.02
+          }
+        ],
+        "scale_y": 1.11,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.11
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.02
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3000,
+        "start.ms": 164000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000167000:6b927dda41674cadbf0d620473226799",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.05,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.05
+          },
+          {
+            "time.ms": 6000,
+            "value": -0.06
+          }
+        ],
+        "position_y": 0.01,
+        "scale_x": 1.09,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.13
+          }
+        ],
+        "scale_y": 1.09,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.13
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 167000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000173000:705824bc583b4127aa12591d443ea6cb",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 4000,
+            "value": 0.02
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 4000,
+            "value": 0.01
+          }
+        ],
+        "scale_x": 1.04,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.1
+          }
+        ],
+        "scale_y": 1.04,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.1
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4000,
+        "start.ms": 173000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000177000:29ab52d42175479ebc5fd99a0926695d",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 3000,
+            "value": -0.02
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.12
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.12
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3000,
+        "start.ms": 177000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 8000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000180000:7be19b59bb0b4ae4ab90fe048d278fce",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 8000,
+            "value": -0.04
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 8000,
+            "value": -0.03
+          }
+        ],
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 8000,
+            "value": 1.14
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 8000,
+            "value": 1.14
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 8000,
+        "start.ms": 180000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000188000:f7f3a1840a8f458a82588b5b1d755076",
+      "layout": {
+        "layer": 0,
+        "position_x": -0.04,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.04
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.02
+          }
+        ],
+        "position_y": 0.01,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.01
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.02
+          }
+        ],
+        "scale_x": 1.09,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.06
+          }
+        ],
+        "scale_y": 1.09,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.06
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5000,
+        "start.ms": 188000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 7000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000193000:c6371812dd534646ba964790658ae9f2",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 7000,
+            "value": 1.08
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 7000,
+            "value": 1.08
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 7000,
+        "start.ms": 193000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000200000:6fd7f4fb89254e75abcf8c0399bebd2f",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.09,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.04
+          }
+        ],
+        "scale_y": 1.09,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.04
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 200000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000202000:f9fcfe443bb84a1eac44c82eec692524",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.07,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.07
+          },
+          {
+            "time.ms": 3000,
+            "value": -0.05
+          }
+        ],
+        "position_y": 0.02,
+        "scale_x": 1.12,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.08
+          }
+        ],
+        "scale_y": 1.12,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 3000,
+            "value": 1.08
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3000,
+        "start.ms": 202000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000205000:c58a76472bbb4eb98dab9ffb488e748e",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": -0.04
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.04,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.15
+          }
+        ],
+        "scale_y": 1.04,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.04
+          },
+          {
+            "time.ms": 6000,
+            "value": 1.15
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6000,
+        "start.ms": 205000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000211000:16a7bbb21a75401186c018f3d72f20ef",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 2000,
+            "value": -0.03
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.02,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.02
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ],
+        "scale_y": 1.02,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.02
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 211000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000213000:b4c0ca6946d74e2296c2a9ffcbeed3f6",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": -0.04,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.04
+          },
+          {
+            "time.ms": 2000,
+            "value": 0.0
+          }
+        ],
+        "scale_x": 1.08,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.08
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.03
+          }
+        ],
+        "scale_y": 1.08,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.08
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.03
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 213000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000215000:2cfd91eaa2ff49f4a275c9d43ee49734",
+      "layout": {
+        "layer": 0,
+        "position_x": -0.03,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": -0.03
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.0
+          }
+        ],
+        "position_y": 0.03,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.03
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.0
+          }
+        ],
+        "scale_x": 1.12,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.05
+          }
+        ],
+        "scale_y": 1.12,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.12
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.05
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5000,
+        "start.ms": 215000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000220000:51429488ea8e4af580b2ddfc921618cb",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.05,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.05
+          },
+          {
+            "time.ms": 5000,
+            "value": -0.05
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.02
+          }
+        ],
+        "scale_x": 1.09,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.12
+          }
+        ],
+        "scale_y": 1.09,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.09
+          },
+          {
+            "time.ms": 5000,
+            "value": 1.12
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5000,
+        "start.ms": 220000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000225000:d84b7394caf74e3d800a0fbc645743d9",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.04,
+        "scale_y": 1.04
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4000,
+        "start.ms": 225000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000229000:90425f9a0cc14d1382bf7d7ba42462a7",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 2000,
+            "value": -0.02
+          }
+        ],
+        "position_y": 0.0,
+        "position_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 2000,
+            "value": 0.01
+          }
+        ],
+        "scale_x": 1.05,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.05
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ],
+        "scale_y": 1.05,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.05
+          },
+          {
+            "time.ms": 2000,
+            "value": 1.09
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2000,
+        "start.ms": 229000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000231000:02e549f479a24691ab448dd720459ac6",
+      "layout": {
+        "layer": 0,
+        "position_x": 0.0,
+        "position_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 4000,
+            "value": 0.02
+          }
+        ],
+        "position_y": 0.0,
+        "scale_x": 1.03,
+        "scale_x.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.08
+          }
+        ],
+        "scale_y": 1.03,
+        "scale_y.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.03
+          },
+          {
+            "time.ms": 4000,
+            "value": 1.08
+          }
+        ]
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4000,
+        "start.ms": 231000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5000,
+        "meta_type": "photo",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "start.ms": 0,
+        "volume": 1
+      },
+      "id": "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d",
+      "layout": {
+        "alpha.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 1.0
+          },
+          {
+            "time.ms": 3650,
+            "value": 1.0
+          },
+          {
+            "time.ms": 4830,
+            "value": 0.0
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.0
+          }
+        ],
+        "layer": 0,
+        "position_x": 0.0,
+        "position_y": 0.0,
+        "scale_x": 1.04,
+        "scale_y": 1.04
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5000,
+        "start.ms": 235000
+      },
+      "type": "VIDEO"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2231,
+            "start.ms": 0,
+            "text": "祝掌柜，明儿来收嫁妆"
+          }
+        ],
+        "content": "祝掌柜，明儿来收嫁妆",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000000620:0000:audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2231,
+        "start.ms": 620
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2094,
+            "start.ms": 0,
+            "text": "能不能把我也抬走？"
+          }
+        ],
+        "content": "能不能把我也抬走？",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000002869:0001:audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2094,
+        "start.ms": 2869
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2067,
+            "start.ms": 0,
+            "text": "在杏渡，花四两八钱"
+          }
+        ],
+        "content": "在杏渡，花四两八钱",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000009700:0002:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2067,
+        "start.ms": 9700
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2587,
+            "start.ms": 0,
+            "text": "能租我双燕铺一堂嫁妆"
+          }
+        ],
+        "content": "能租我双燕铺一堂嫁妆",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000011785:0003:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2587,
+        "start.ms": 11785
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 877,
+            "start.ms": 0,
+            "text": "十六抬"
+          }
+        ],
+        "content": "十六抬",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000014390:0004:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 877,
+        "start.ms": 14390
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1336,
+            "start.ms": 0,
+            "text": "头一抬过了桥"
+          }
+        ],
+        "content": "头一抬过了桥",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000016500:0005:audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1336,
+        "start.ms": 16500
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2125,
+            "start.ms": 0,
+            "text": "末一抬还在娘家门口"
+          }
+        ],
+        "content": "末一抬还在娘家门口",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000017854:0006:audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2125,
+        "start.ms": 17854
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2274,
+            "start.ms": 0,
+            "text": "三朝回门，新人前脚走"
+          }
+        ],
+        "content": "三朝回门，新人前脚走",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000022000:0007:audio:000022000:4414255926c44cb29efd34979cc22835",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2274,
+        "start.ms": 22000
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2387,
+            "start.ms": 0,
+            "text": "我祝春好后脚就去拆"
+          }
+        ],
+        "content": "我祝春好后脚就去拆",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000024292:0008:audio:000022000:4414255926c44cb29efd34979cc22835",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2387,
+        "start.ms": 24292
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1784,
+            "start.ms": 0,
+            "text": "床围上那对胖娃娃"
+          }
+        ],
+        "content": "床围上那对胖娃娃",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000027000:0009:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1784,
+        "start.ms": 27000
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1784,
+            "start.ms": 0,
+            "text": "早起还在河东啃桃"
+          }
+        ],
+        "content": "早起还在河东啃桃",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000028802:0010:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1784,
+        "start.ms": 28802
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2347,
+            "start.ms": 0,
+            "text": "晚上，得赶到河西去抱鱼"
+          }
+        ],
+        "content": "晚上，得赶到河西去抱鱼",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000030604:0011:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2347,
+        "start.ms": 30604
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1852,
+            "start.ms": 0,
+            "text": "我跟姑妈干了十来年"
+          }
+        ],
+        "content": "我跟姑妈干了十来年",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000034050:0012:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1852,
+        "start.ms": 34050
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1436,
+            "start.ms": 0,
+            "text": "头一回有人问我"
+          }
+        ],
+        "content": "头一回有人问我",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000035920:0013:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1436,
+        "start.ms": 35920
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2795,
+            "start.ms": 0,
+            "text": "回去的路上，能不能捎个新娘子"
+          }
+        ],
+        "content": "回去的路上，能不能捎个新娘子",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000037374:0014:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2795,
+        "start.ms": 37374
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1103,
+            "start.ms": 0,
+            "text": "我加钱"
+          }
+        ],
+        "content": "我加钱",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000040850:0015:audio:000040850:26ef670a90934367af5d32065f005cdd",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1103,
+        "start.ms": 40850
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1703,
+            "start.ms": 0,
+            "text": "你家没备回门轿？"
+          }
+        ],
+        "content": "你家没备回门轿？",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000043000:0016:audio:000043000:09af57d07aa24894a6ee35a18495fec1",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1703,
+        "start.ms": 43000
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2183,
+            "start.ms": 0,
+            "text": "备了。我不坐那顶"
+          }
+        ],
+        "content": "备了。我不坐那顶",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000046500:0017:audio:000046500:7a15f00aabc94e7ca6262942f5452fce",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2183,
+        "start.ms": 46500
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2356,
+            "start.ms": 0,
+            "text": "冯家的轿，送她去西桑里"
+          }
+        ],
+        "content": "冯家的轿，送她去西桑里",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000050200:0018:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2356,
+        "start.ms": 50200
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 695,
+            "start.ms": 0,
+            "text": "她爹家"
+          }
+        ],
+        "content": "她爹家",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000052574:0019:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 695,
+        "start.ms": 52574
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2593,
+            "start.ms": 0,
+            "text": "她花二钱银子，也去西桑里"
+          }
+        ],
+        "content": "她花二钱银子，也去西桑里",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000053287:0020:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2593,
+        "start.ms": 53287
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1045,
+            "start.ms": 0,
+            "text": "去外婆家"
+          }
+        ],
+        "content": "去外婆家",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000055898:0021:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1045,
+        "start.ms": 55898
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1638,
+            "start.ms": 0,
+            "text": "就隔了片桑园子"
+          }
+        ],
+        "content": "就隔了片桑园子",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000058500:0022:audio:000058500:bbffdfa4a395430799a189373830b066",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1638,
+        "start.ms": 58500
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1751,
+            "start.ms": 0,
+            "text": "这几步路值二钱？"
+          }
+        ],
+        "content": "这几步路值二钱？",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000060156:0023:audio:000058500:bbffdfa4a395430799a189373830b066",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1751,
+        "start.ms": 60156
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2656,
+            "start.ms": 0,
+            "text": "她说，桥那头有三十七户人家"
+          }
+        ],
+        "content": "她说，桥那头有三十七户人家",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000062300:0024:audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2656,
+        "start.ms": 62300
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 3661,
+            "start.ms": 0,
+            "text": "得叫他们瞧见她是坐轿从正门出来的"
+          }
+        ],
+        "content": "得叫他们瞧见她是坐轿从正门出来的",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000064974:0025:audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3661,
+        "start.ms": 64974
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2082,
+            "start.ms": 0,
+            "text": "省得她爹说她偷了东西"
+          }
+        ],
+        "content": "省得她爹说她偷了东西",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000069000:0026:audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2082,
+        "start.ms": 69000
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1355,
+            "start.ms": 0,
+            "text": "半夜跑回来的"
+          }
+        ],
+        "content": "半夜跑回来的",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000071100:0027:audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1355,
+        "start.ms": 71100
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2037,
+            "start.ms": 0,
+            "text": "昨夜我脚上打了泡"
+          }
+        ],
+        "content": "昨夜我脚上打了泡",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000073500:0028:audio:000073500:115409e475094d6582291d4f2492e3ff",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2037,
+        "start.ms": 73500
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1712,
+            "start.ms": 0,
+            "text": "茂才还帮我挑了"
+          }
+        ],
+        "content": "茂才还帮我挑了",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000075555:0029:audio:000073500:115409e475094d6582291d4f2492e3ff",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1712,
+        "start.ms": 75555
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2222,
+            "start.ms": 0,
+            "text": "说好这间给我织带子"
+          }
+        ],
+        "content": "说好这间给我织带子",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000077940:0030:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2222,
+        "start.ms": 77940
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 3412,
+            "start.ms": 0,
+            "text": "如今我娘的花机得拿去抵债"
+          }
+        ],
+        "content": "如今我娘的花机得拿去抵债",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000080180:0031:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3412,
+        "start.ms": 80180
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 3161,
+            "start.ms": 0,
+            "text": "余下的，我去债主家织带子还"
+          }
+        ],
+        "content": "余下的，我去债主家织带子还",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000083610:0032:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3161,
+        "start.ms": 83610
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1271,
+            "start.ms": 0,
+            "text": "织到几时？"
+          }
+        ],
+        "content": "织到几时？",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000087220:0033:audio:000087220:90ca07f150484fecb527d501ab8510e3",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1271,
+        "start.ms": 87220
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2663,
+            "start.ms": 0,
+            "text": "他说，问过我爹就知道了"
+          }
+        ],
+        "content": "他说，问过我爹就知道了",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000089000:0034:audio:000089000:94d7963d0b03435996c7fd28dacc1b72",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2663,
+        "start.ms": 89000
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1912,
+            "start.ms": 0,
+            "text": "明早你要是改了主意"
+          }
+        ],
+        "content": "明早你要是改了主意",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000095300:0035:audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1912,
+        "start.ms": 95300
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1597,
+            "start.ms": 0,
+            "text": "就把鸟嘴拨朝外"
+          }
+        ],
+        "content": "就把鸟嘴拨朝外",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000097230:0036:audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1597,
+        "start.ms": 97230
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 959,
+            "start.ms": 0,
+            "text": "我不改"
+          }
+        ],
+        "content": "我不改",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000099650:0037:audio:000099650:47d4e22f2a334daab941fb8fb6b2f88e",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 959,
+        "start.ms": 99650
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1036,
+            "start.ms": 0,
+            "text": "那二钱银子"
+          }
+        ],
+        "content": "那二钱银子",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000101600:0038:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1036,
+        "start.ms": 101600
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1879,
+            "start.ms": 0,
+            "text": "她在鞋里掖了一整天"
+          }
+        ],
+        "content": "她在鞋里掖了一整天",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000102654:0039:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1879,
+        "start.ms": 102654
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1992,
+            "start.ms": 0,
+            "text": "怪不得走出一脚的泡"
+          }
+        ],
+        "content": "怪不得走出一脚的泡",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000104551:0040:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1992,
+        "start.ms": 104551
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1278,
+            "start.ms": 0,
+            "text": "我娘也教过我"
+          }
+        ],
+        "content": "我娘也教过我",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000107500:0041:audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1278,
+        "start.ms": 107500
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 3119,
+            "start.ms": 0,
+            "text": "新嫁娘身上得有能雇车回来的钱"
+          }
+        ],
+        "content": "新嫁娘身上得有能雇车回来的钱",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000108796:0042:audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3119,
+        "start.ms": 108796
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1830,
+            "start.ms": 0,
+            "text": "偏赶上二月初八"
+          }
+        ],
+        "content": "偏赶上二月初八",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000114200:0043:audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1830,
+        "start.ms": 114200
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1151,
+            "start.ms": 0,
+            "text": "窑神出巡"
+          }
+        ],
+        "content": "窑神出巡",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000116048:0044:audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1151,
+        "start.ms": 116048
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2838,
+            "start.ms": 0,
+            "text": "我答应让南岸焦家多留两天寿屏"
+          }
+        ],
+        "content": "我答应让南岸焦家多留两天寿屏",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000117800:0045:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2838,
+        "start.ms": 117800
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1002,
+            "start.ms": 0,
+            "text": "少收五百文"
+          }
+        ],
+        "content": "少收五百文",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000120656:0046:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1002,
+        "start.ms": 120656
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2339,
+            "start.ms": 0,
+            "text": "才借到他家给儿子坐的轿"
+          }
+        ],
+        "content": "才借到他家给儿子坐的轿",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000121676:0047:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2339,
+        "start.ms": 121676
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1807,
+            "start.ms": 0,
+            "text": "她两只脚不一样大"
+          }
+        ],
+        "content": "她两只脚不一样大",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000127500:0048:audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1807,
+        "start.ms": 127500
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1918,
+            "start.ms": 0,
+            "text": "右边得多放半指宽"
+          }
+        ],
+        "content": "右边得多放半指宽",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000129325:0049:audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1918,
+        "start.ms": 129325
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1802,
+            "start.ms": 0,
+            "text": "这笔买卖，里外里"
+          }
+        ],
+        "content": "这笔买卖，里外里",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000133000:0050:audio:000133000:84411caac3484861992cb6cd81a25c14",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1802,
+        "start.ms": 133000
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1395,
+            "start.ms": 0,
+            "text": "我赔三百文"
+          }
+        ],
+        "content": "我赔三百文",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000134820:0051:audio:000133000:84411caac3484861992cb6cd81a25c14",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1395,
+        "start.ms": 134820
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1775,
+            "start.ms": 0,
+            "text": "我接冯家少奶奶！"
+          }
+        ],
+        "content": "我接冯家少奶奶！",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000140120:0052:audio:000140120:6bb42b04553347d4a30021a13df2e4a3",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1775,
+        "start.ms": 140120
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2759,
+            "start.ms": 0,
+            "text": "巧了，我接温家大姑娘！"
+          }
+        ],
+        "content": "巧了，我接温家大姑娘！",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000142200:0053:audio:000142200:3170668048cb4bc8ab325dd27b8d198e",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2759,
+        "start.ms": 142200
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2161,
+            "start.ms": 0,
+            "text": "左边那顶青的，冯家请的"
+          }
+        ],
+        "content": "左边那顶青的，冯家请的",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000145210:0054:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2161,
+        "start.ms": 145210
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1943,
+            "start.ms": 0,
+            "text": "右边顶着只大公鸡的"
+          }
+        ],
+        "content": "右边顶着只大公鸡的",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000147389:0055:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1943,
+        "start.ms": 147389
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1403,
+            "start.ms": 0,
+            "text": "才是我借来的"
+          }
+        ],
+        "content": "才是我借来的",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000149350:0056:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1403,
+        "start.ms": 149350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2183,
+            "start.ms": 0,
+            "text": "你说，哪个先走？"
+          }
+        ],
+        "content": "你说，哪个先走？",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000150870:0057:audio:000150870:648638d4e3d14193aee5a3987b634099",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2183,
+        "start.ms": 150870
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1926,
+            "start.ms": 0,
+            "text": "两边都问我，哪个先走"
+          }
+        ],
+        "content": "两边都问我，哪个先走",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000153280:0058:audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1926,
+        "start.ms": 153280
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2471,
+            "start.ms": 0,
+            "text": "我得先问问门上那两只鸟"
+          }
+        ],
+        "content": "我得先问问门上那两只鸟",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000155224:0059:audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2471,
+        "start.ms": 155224
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2495,
+            "start.ms": 0,
+            "text": "新娘子，你的嫁妆到期了！"
+          }
+        ],
+        "content": "新娘子，你的嫁妆到期了！",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000158400:0060:audio:000158400:ed0533191d93487eb5b26551fe5decee",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2495,
+        "start.ms": 158400
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1857,
+            "start.ms": 0,
+            "text": "都送些什么好东西"
+          }
+        ],
+        "content": "都送些什么好东西",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000166850:0061:audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1857,
+        "start.ms": 166850
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2540,
+            "start.ms": 0,
+            "text": "连我家囡囡都装不进去了？"
+          }
+        ],
+        "content": "连我家囡囡都装不进去了？",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000168725:0062:audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2540,
+        "start.ms": 168725
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1247,
+            "start.ms": 0,
+            "text": "一会儿还你"
+          }
+        ],
+        "content": "一会儿还你",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000177300:0063:audio:000177300:ad171803b41a48b4a064d17e1504b3f7",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1247,
+        "start.ms": 177300
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1731,
+            "start.ms": 0,
+            "text": "巧云织一条花带"
+          }
+        ],
+        "content": "巧云织一条花带",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000179980:0064:audio:000179980:16b0274372ba4c53ad18186aff822648",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1731,
+        "start.ms": 179980
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2594,
+            "start.ms": 0,
+            "text": "挣十五文。一天能织两条"
+          }
+        ],
+        "content": "挣十五文。一天能织两条",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000181729:0065:audio:000179980:16b0274372ba4c53ad18186aff822648",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2594,
+        "start.ms": 181729
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1462,
+            "start.ms": 0,
+            "text": "你留在铺子里"
+          }
+        ],
+        "content": "你留在铺子里",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000184540:0066:audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1462,
+        "start.ms": 184540
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1303,
+            "start.ms": 0,
+            "text": "机子先给他们"
+          }
+        ],
+        "content": "机子先给他们",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000186020:0067:audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1303,
+        "start.ms": 186020
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2638,
+            "start.ms": 0,
+            "text": "她那只脚，往回挪了半步。得"
+          }
+        ],
+        "content": "她那只脚，往回挪了半步。得",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000188200:0068:audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2638,
+        "start.ms": 188200
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1543,
+            "start.ms": 0,
+            "text": "五百文白搭了"
+          }
+        ],
+        "content": "五百文白搭了",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000190856:0069:audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1543,
+        "start.ms": 190856
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2557,
+            "start.ms": 0,
+            "text": "你说开春临街给她腾间屋"
+          }
+        ],
+        "content": "你说开春临街给她腾间屋",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000193000:0070:audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2557,
+        "start.ms": 193000
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2680,
+            "start.ms": 0,
+            "text": "那会儿你就欠了这二十六两没有？"
+          }
+        ],
+        "content": "那会儿你就欠了这二十六两没有？",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000195575:0071:audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2680,
+        "start.ms": 195575
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2231,
+            "start.ms": 0,
+            "text": "你叫我一个人怎么去见你爹！"
+          }
+        ],
+        "content": "你叫我一个人怎么去见你爹！",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000202400:0072:audio:000202400:63437704e7dd41e3aa0376709ff2bfe8",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2231,
+        "start.ms": 202400
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 3077,
+            "start.ms": 0,
+            "text": "你就说，我一天能挣三十文"
+          }
+        ],
+        "content": "你就说，我一天能挣三十文",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000204890:0073:audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3077,
+        "start.ms": 204890
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 3048,
+            "start.ms": 0,
+            "text": "往后这三十文，我要自己收着"
+          }
+        ],
+        "content": "往后这三十文，我要自己收着",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000207985:0074:audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3048,
+        "start.ms": 207985
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1502,
+            "start.ms": 0,
+            "text": "昨儿那声“祝掌柜”"
+          }
+        ],
+        "content": "昨儿那声“祝掌柜”",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000215250:0075:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1502,
+        "start.ms": 215250
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1502,
+            "start.ms": 0,
+            "text": "我就蹲在她脚边"
+          }
+        ],
+        "content": "我就蹲在她脚边",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000216770:0076:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1502,
+        "start.ms": 216770
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1615,
+            "start.ms": 0,
+            "text": "还当自己听岔了"
+          }
+        ],
+        "content": "还当自己听岔了",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000218290:0077:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1615,
+        "start.ms": 218290
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 2265,
+            "start.ms": 0,
+            "text": "一颗小小的铜销落进水里"
+          }
+        ],
+        "content": "一颗小小的铜销落进水里",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000220600:0078:audio:000220600:04e478de484a45cbaece53eb43260625",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2265,
+        "start.ms": 220600
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1340,
+            "start.ms": 0,
+            "text": "动静都比她大"
+          }
+        ],
+        "content": "动静都比她大",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000222883:0079:audio:000220600:04e478de484a45cbaece53eb43260625",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1340,
+        "start.ms": 222883
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1079,
+            "start.ms": 0,
+            "text": "起轿呀！"
+          }
+        ],
+        "content": "起轿呀！",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000226660:0080:audio:000226660:dd31d6989d164374be062df650214d23",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1079,
+        "start.ms": 226660
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1372,
+            "start.ms": 0,
+            "text": "看我干什么？"
+          }
+        ],
+        "content": "看我干什么？",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000231150:0081:audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1372,
+        "start.ms": 231150
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "alignment": 1,
+        "border_color": "#211D18",
+        "border_width": 0.12,
+        "caption_timeline": [
+          {
+            "end.ms": 1946,
+            "start.ms": 0,
+            "text": "谁掏的钱，听谁的！"
+          }
+        ],
+        "content": "谁掏的钱，听谁的！",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9EC",
+        "font_size": 7.6,
+        "shadow_alpha": 0.68,
+        "shadow_color": "#18140F",
+        "shadow_distance": 2,
+        "text_color": "#FFF9EC"
+      },
+      "id": "caption:000232540:0082:audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+      "layout": {
+        "layer": 1,
+        "position_y": -0.775
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1946,
+        "start.ms": 232540
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "border_color": "#48322B",
+        "border_width": 0.055,
+        "content": "回门那顶轿",
+        "font": "vimo://7202788738680754690",
+        "font_color": "#FFF9ED",
+        "font_size": 13,
+        "shadow_alpha": 0.7,
+        "shadow_color": "#1D1918",
+        "shadow_distance": 2,
+        "text_color": "#FFF9ED"
+      },
+      "id": "text:000016350:77ee671bca5645659e4785a385b8087a",
+      "layout": {
+        "alpha.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 520,
+            "value": 1.0
+          },
+          {
+            "time.ms": 4480,
+            "value": 1.0
+          },
+          {
+            "time.ms": 5050,
+            "value": 0.0
+          }
+        ],
+        "layer": 2,
+        "position_x": -0.63,
+        "position_y": 0.69
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5060,
+        "start.ms": 16350
+      },
+      "type": "TEXT"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4248,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4248,
+        "start.ms": 620
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5472,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000009700:e4201dca70c541eca175d8f754debbb4",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5472,
+        "start.ms": 9700
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3384,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3384,
+        "start.ms": 16500
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4584,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000022000:4414255926c44cb29efd34979cc22835",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4584,
+        "start.ms": 22000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5856,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5856,
+        "start.ms": 27000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6024,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6024,
+        "start.ms": 34050
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1008,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000040850:26ef670a90934367af5d32065f005cdd",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1008,
+        "start.ms": 40850
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1608,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000043000:09af57d07aa24894a6ee35a18495fec1",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1608,
+        "start.ms": 43000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2088,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000046500:7a15f00aabc94e7ca6262942f5452fce",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2088,
+        "start.ms": 46500
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6648,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6648,
+        "start.ms": 50200
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3312,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000058500:bbffdfa4a395430799a189373830b066",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3312,
+        "start.ms": 58500
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6240,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6240,
+        "start.ms": 62300
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3360,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3360,
+        "start.ms": 69000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3672,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000073500:115409e475094d6582291d4f2492e3ff",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3672,
+        "start.ms": 73500
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 8736,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 8736,
+        "start.ms": 77940
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1176,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000087220:90ca07f150484fecb527d501ab8510e3",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1176,
+        "start.ms": 87220
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2568,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000089000:94d7963d0b03435996c7fd28dacc1b72",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2568,
+        "start.ms": 89000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 950,
+        "meta_type": "SOUND",
+        "source": "sid://7005594728662878209",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.37
+      },
+      "id": "audio:000093320:f10ff00d5dad462985cc6cb28433696d",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 950,
+        "start.ms": 93320
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3432,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3432,
+        "start.ms": 95300
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 864,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000099650:47d4e22f2a334daab941fb8fb6b2f88e",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 864,
+        "start.ms": 99650
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4848,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000101600:80eee0bd72624302a56b20a2c191455b",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4848,
+        "start.ms": 101600
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4320,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4320,
+        "start.ms": 107500
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2904,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2904,
+        "start.ms": 114200
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6120,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6120,
+        "start.ms": 117800
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3648,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3648,
+        "start.ms": 127500
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3120,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000133000:84411caac3484861992cb6cd81a25c14",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3120,
+        "start.ms": 133000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1680,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000140120:6bb42b04553347d4a30021a13df2e4a3",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1680,
+        "start.ms": 140120
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2664,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000142200:3170668048cb4bc8ab325dd27b8d198e",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2664,
+        "start.ms": 142200
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5448,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5448,
+        "start.ms": 145210
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2088,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.54
+      },
+      "id": "audio:000150870:648638d4e3d14193aee5a3987b634099",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2088,
+        "start.ms": 150870
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4320,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4320,
+        "start.ms": 153280
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2400,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.96
+      },
+      "id": "audio:000158400:ed0533191d93487eb5b26551fe5decee",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2400,
+        "start.ms": 158400
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4320,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4320,
+        "start.ms": 166850
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1152,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000177300:ad171803b41a48b4a064d17e1504b3f7",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1152,
+        "start.ms": 177300
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4248,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000179980:16b0274372ba4c53ad18186aff822648",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4248,
+        "start.ms": 179980
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2688,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2688,
+        "start.ms": 184540
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4104,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4104,
+        "start.ms": 188200
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5160,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5160,
+        "start.ms": 193000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2136,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000202400:63437704e7dd41e3aa0376709ff2bfe8",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2136,
+        "start.ms": 202400
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6048,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6048,
+        "start.ms": 204890
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 860,
+        "meta_type": "SOUND",
+        "source": "sid://7008941514466265090",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.2
+      },
+      "id": "audio:000211330:c97dd9c7c6f8451e8bc9f257f371b150",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 860,
+        "start.ms": 211330
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 960,
+        "meta_type": "SOUND",
+        "source": "sid://6817379525710596097",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.36
+      },
+      "id": "audio:000213360:e33d1effa12c4273a6412d54ec75c4d9",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 960,
+        "start.ms": 213360
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 4560,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000215250:98562d37edac4249aedbc9627f1078a0",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 4560,
+        "start.ms": 215250
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3528,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000220600:04e478de484a45cbaece53eb43260625",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3528,
+        "start.ms": 220600
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 984,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.96
+      },
+      "id": "audio:000226660:dd31d6989d164374be062df650214d23",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 984,
+        "start.ms": 226660
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3336,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.88
+      },
+      "id": "audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3336,
+        "start.ms": 231150
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1700,
+        "meta_type": "SOUND",
+        "source": "sid://6817443227889567746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.28
+      },
+      "id": "audio:000234950:10ca7664e89b41899553b2c3eab7db56",
+      "layout": {
+        "layer": 3
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1700,
+        "start.ms": 234950
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 15800,
+        "meta_type": "SOUND",
+        "source": "sid://6864834356913899522",
+        "speed": 1,
+        "start.ms": 4000,
+        "volume": 0.05,
+        "volume.keyframes": [
+          {
+            "time.ms": 4000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 4900,
+            "value": 0.05
+          },
+          {
+            "time.ms": 18900,
+            "value": 0.05
+          },
+          {
+            "time.ms": 19800,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000000000:c307874916484125b63e150e7aaf28e6",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 15800,
+        "start.ms": 0
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2700,
+        "meta_type": "SOUND",
+        "source": "sid://6925874437455775746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.11,
+        "volume.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 400,
+            "value": 0.11
+          },
+          {
+            "time.ms": 2300,
+            "value": 0.11
+          },
+          {
+            "time.ms": 2700,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000026200:ad5b262d153f45f79406beab23f6adec",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2700,
+        "start.ms": 26200
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1700,
+        "meta_type": "SOUND",
+        "source": "sid://6817443227889567746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.19
+      },
+      "id": "audio:000030430:e5ddadacb9734578862df9e2ce8c1d3c",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1700,
+        "start.ms": 30430
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1000,
+        "meta_type": "SOUND",
+        "source": "sid://7008941514466265090",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.29
+      },
+      "id": "audio:000039780:01ce6c9f94164f499b7ce656545478c6",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1000,
+        "start.ms": 39780
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1920,
+        "meta_type": "SOUND",
+        "source": "sid://7179681653726382082",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.36
+      },
+      "id": "audio:000071630:3001dc5eddd54d1183598aaf13e71f94",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1920,
+        "start.ms": 71630
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3400,
+        "meta_type": "SOUND",
+        "source": "sid://6925874437455775746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.2,
+        "volume.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 200,
+            "value": 0.2
+          },
+          {
+            "time.ms": 3200,
+            "value": 0.2
+          },
+          {
+            "time.ms": 3400,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000079620:7692409f80a34351a26d321320009a2e",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3400,
+        "start.ms": 79620
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1500,
+        "meta_type": "SOUND",
+        "source": "sid://6817443227889567746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.26
+      },
+      "id": "audio:000094000:2b75d4712a9a4b338c4f224174f4ba0d",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1500,
+        "start.ms": 94000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 950,
+        "meta_type": "SOUND",
+        "source": "sid://6817155807902173185",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.33
+      },
+      "id": "audio:000113700:caeb1cf1b4ce405fa9e283daa89e5a29",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 950,
+        "start.ms": 113700
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 970,
+        "meta_type": "SOUND",
+        "source": "sid://6817155807902173185",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.18
+      },
+      "id": "audio:000114960:20cf913a968f4cf8a9062b2921d15c83",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 970,
+        "start.ms": 114960
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 8450,
+        "meta_type": "SOUND",
+        "source": "sid://7420153075493373964",
+        "speed": 1,
+        "start.ms": 17000,
+        "volume": 0.115,
+        "volume.keyframes": [
+          {
+            "time.ms": 17000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 17800,
+            "value": 0.115
+          },
+          {
+            "time.ms": 24650,
+            "value": 0.115
+          },
+          {
+            "time.ms": 25450,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000116700:18fa7b5ad2cd4d769ad2ad4d9eb6bc5a",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 8450,
+        "start.ms": 116700
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1580,
+        "meta_type": "SOUND",
+        "source": "sid://6817443227889567746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.5
+      },
+      "id": "audio:000139680:f2f34b6b5fed499baf487685b2026d84",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1580,
+        "start.ms": 139680
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 2112,
+        "meta_type": "TTS",
+        "source": "[CLOUD_RESOURCE_REMOVED]",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.54
+      },
+      "id": "audio:000150920:1b6e27ef98ac427e874de729ef2994bf",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 2112,
+        "start.ms": 150920
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 700,
+        "meta_type": "SOUND",
+        "source": "sid://6817379525710596097",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.12
+      },
+      "id": "audio:000177010:2eab2d0a66544e668145f7c74399a0e5",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 700,
+        "start.ms": 177010
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 900,
+        "meta_type": "SOUND",
+        "source": "sid://7314369234891900929",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.23
+      },
+      "id": "audio:000183000:ee07db0acca849d49846c9a24049d8a6",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 900,
+        "start.ms": 183000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 860,
+        "meta_type": "SOUND",
+        "source": "sid://6839360551332612097",
+        "speed": 1,
+        "start.ms": 1000,
+        "volume": 0.14,
+        "volume.keyframes": [
+          {
+            "time.ms": 1000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 1100,
+            "value": 0.14
+          },
+          {
+            "time.ms": 1760,
+            "value": 0.14
+          },
+          {
+            "time.ms": 1860,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000189000:ac6ad450874e49439f97644d37419b75",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 860,
+        "start.ms": 189000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1650,
+        "meta_type": "SOUND",
+        "source": "sid://6817443227889567746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.32
+      },
+      "id": "audio:000213120:35917d77bf7f4edc99aa36da6106bf13",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1650,
+        "start.ms": 213120
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 850,
+        "meta_type": "SOUND",
+        "source": "sid://7008941514466265090",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.21
+      },
+      "id": "audio:000215570:196379a913504d0a982a93359ea83fec",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 850,
+        "start.ms": 215570
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5000,
+        "meta_type": "SOUND",
+        "source": "sid://6839360551332612097",
+        "speed": 1,
+        "start.ms": 1000,
+        "volume": 0.3,
+        "volume.keyframes": [
+          {
+            "time.ms": 1000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 1520,
+            "value": 0.3
+          },
+          {
+            "time.ms": 5480,
+            "value": 0.3
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000235000:db4bdde8f7a241dfa48f4527840f32f7",
+      "layout": {
+        "layer": 4
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5000,
+        "start.ms": 235000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1000,
+        "meta_type": "SOUND",
+        "source": "sid://6817503792515254273",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.8
+      },
+      "id": "audio:000008000:f9e03c41a3e14990b874ea6a58ce2053",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1000,
+        "start.ms": 8000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1100,
+        "meta_type": "SOUND",
+        "source": "sid://7200491869388998658",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.2,
+        "volume.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 100,
+            "value": 0.2
+          },
+          {
+            "time.ms": 1000,
+            "value": 0.2
+          },
+          {
+            "time.ms": 1100,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000009150:7ba377d16f294aca874092e72102b2dd",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1100,
+        "start.ms": 9150
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 11300,
+        "meta_type": "SOUND",
+        "source": "sid://7420153075493373964",
+        "speed": 1,
+        "start.ms": 3000,
+        "volume": 0.091,
+        "volume.keyframes": [
+          {
+            "time.ms": 3000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 4400,
+            "value": 0.091
+          },
+          {
+            "time.ms": 12900,
+            "value": 0.091
+          },
+          {
+            "time.ms": 14300,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000013700:096d98b5e0d64b4a8010c6ea4f2dc0e6",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 11300,
+        "start.ms": 13700
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 18600,
+        "meta_type": "SOUND",
+        "source": "sid://6864834356913899522",
+        "speed": 1,
+        "start.ms": 16000,
+        "volume": 0.036,
+        "volume.keyframes": [
+          {
+            "time.ms": 16000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 17000,
+            "value": 0.036
+          },
+          {
+            "time.ms": 33600,
+            "value": 0.036
+          },
+          {
+            "time.ms": 34600,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000032000:6f192adc01464085a71509c890f007a0",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 18600,
+        "start.ms": 32000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 11000,
+        "meta_type": "SOUND",
+        "source": "sid://6864834356913899522",
+        "speed": 1,
+        "start.ms": 7000,
+        "volume": 0.04,
+        "volume.keyframes": [
+          {
+            "time.ms": 7000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 8000,
+            "value": 0.04
+          },
+          {
+            "time.ms": 17000,
+            "value": 0.04
+          },
+          {
+            "time.ms": 18000,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000094550:3ad6ea476d01442598dfd8692768352b",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 11000,
+        "start.ms": 94550
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 15000,
+        "meta_type": "SOUND",
+        "source": "sid://7042215801964726274",
+        "speed": 1,
+        "start.ms": 3000,
+        "volume": 0.028,
+        "volume.keyframes": [
+          {
+            "time.ms": 3000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.028
+          },
+          {
+            "time.ms": 16000,
+            "value": 0.028
+          },
+          {
+            "time.ms": 18000,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000120000:cbf50b91b4924041bceb3dff08eda607",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 15000,
+        "start.ms": 120000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 12000,
+        "meta_type": "SOUND",
+        "source": "sid://7065603443348244481",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.065,
+        "volume.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 350,
+            "value": 0.065
+          },
+          {
+            "time.ms": 11650,
+            "value": 0.065
+          },
+          {
+            "time.ms": 12000,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000139500:bb1fed6310a343a4b91dfe5efc9ad953",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 12000,
+        "start.ms": 139500
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 880,
+        "meta_type": "SOUND",
+        "source": "sid://7008941514466265090",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.18
+      },
+      "id": "audio:000216400:2526451dda3240eda392c0272ecc0f0c",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 880,
+        "start.ms": 216400
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3740,
+        "meta_type": "SOUND",
+        "source": "sid://6839348515630483457",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.23,
+        "volume.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 400,
+            "value": 0.23
+          },
+          {
+            "time.ms": 3340,
+            "value": 0.23
+          },
+          {
+            "time.ms": 3740,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000236200:a8db6944874e4277a407ddc13429da30",
+      "layout": {
+        "layer": 5
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3740,
+        "start.ms": 236200
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5600,
+        "meta_type": "SOUND",
+        "source": "sid://6839360551332612097",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.14,
+        "volume.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 500,
+            "value": 0.14
+          },
+          {
+            "time.ms": 5100,
+            "value": 0.14
+          },
+          {
+            "time.ms": 5600,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000016400:e96fbd7e29d94a07ae03fe9985ddf7cf",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5600,
+        "start.ms": 16400
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1750,
+        "meta_type": "SOUND",
+        "source": "sid://6817443227889567746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.23
+      },
+      "id": "audio:000022100:6d31ef7a3fa04e538256546159988691",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1750,
+        "start.ms": 22100
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 22300,
+        "meta_type": "SOUND",
+        "source": "sid://7420153075493373964",
+        "speed": 1,
+        "start.ms": 31000,
+        "volume": 0.11,
+        "volume.keyframes": [
+          {
+            "time.ms": 31000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 32400,
+            "value": 0.11
+          },
+          {
+            "time.ms": 51900,
+            "value": 0.11
+          },
+          {
+            "time.ms": 53300,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000049000:341b754b11734d54829cb5907bb7f4c6",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 22300,
+        "start.ms": 49000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 950,
+        "meta_type": "SOUND",
+        "source": "sid://7008941514466265090",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.22
+      },
+      "id": "audio:000102600:1a4946fccc9449a1964f8421d9f990bb",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 950,
+        "start.ms": 102600
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1830,
+        "meta_type": "SOUND",
+        "source": "sid://6817443227889567746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.23
+      },
+      "id": "audio:000122500:c1d50e522ab14585a08734518f9bbdfa",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1830,
+        "start.ms": 122500
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 850,
+        "meta_type": "SOUND",
+        "source": "sid://7314369234891900929",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.17
+      },
+      "id": "audio:000127000:1bf28b8dcc6348ef9d8aa4ad22d5082f",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 850,
+        "start.ms": 127000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6750,
+        "meta_type": "SOUND",
+        "source": "sid://7054959932684929026",
+        "speed": 1,
+        "start.ms": 12000,
+        "volume": 0.08,
+        "volume.keyframes": [
+          {
+            "time.ms": 12000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 12750,
+            "value": 0.08
+          },
+          {
+            "time.ms": 18000,
+            "value": 0.08
+          },
+          {
+            "time.ms": 18750,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000131000:21f6f8a63a42465fb4b160e797766d51",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6750,
+        "start.ms": 131000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 35000,
+        "meta_type": "SOUND",
+        "source": "sid://6864834356913899522",
+        "speed": 1,
+        "start.ms": 1000,
+        "volume": 0.034,
+        "volume.keyframes": [
+          {
+            "time.ms": 1000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 2000,
+            "value": 0.034
+          },
+          {
+            "time.ms": 35000,
+            "value": 0.034
+          },
+          {
+            "time.ms": 36000,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000140000:5696dc7372f840188f720338f4840c8e",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 35000,
+        "start.ms": 140000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 11900,
+        "meta_type": "SOUND",
+        "source": "sid://6864834356913899522",
+        "speed": 1,
+        "start.ms": 19000,
+        "volume": 0.043,
+        "volume.keyframes": [
+          {
+            "time.ms": 19000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 19500,
+            "value": 0.043
+          },
+          {
+            "time.ms": 30400,
+            "value": 0.043
+          },
+          {
+            "time.ms": 30900,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000215600:6b4c9aa481754027b70d22c210a12fa5",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 11900,
+        "start.ms": 215600
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 5360,
+        "meta_type": "SOUND",
+        "source": "sid://7420153075493373964",
+        "speed": 1,
+        "start.ms": 4000,
+        "volume": 0.08,
+        "volume.keyframes": [
+          {
+            "time.ms": 4000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 5000,
+            "value": 0.08
+          },
+          {
+            "time.ms": 8360,
+            "value": 0.08
+          },
+          {
+            "time.ms": 9360,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000234630:f5217ec719a847bbaa8afd5a325c1594",
+      "layout": {
+        "layer": 6
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 5360,
+        "start.ms": 234630
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 17000,
+        "meta_type": "SOUND",
+        "source": "sid://6864834356913899522",
+        "speed": 1,
+        "start.ms": 11000,
+        "volume": 0.063,
+        "volume.keyframes": [
+          {
+            "time.ms": 11000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 12000,
+            "value": 0.063
+          },
+          {
+            "time.ms": 27000,
+            "value": 0.063
+          },
+          {
+            "time.ms": 28000,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000052000:6ed24f13aaa74fd281f6553157e182af",
+      "layout": {
+        "layer": 7
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 17000,
+        "start.ms": 52000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3700,
+        "meta_type": "SOUND",
+        "source": "sid://6839360551332612097",
+        "speed": 1,
+        "start.ms": 3000,
+        "volume": 0.12,
+        "volume.keyframes": [
+          {
+            "time.ms": 3000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 3400,
+            "value": 0.12
+          },
+          {
+            "time.ms": 6300,
+            "value": 0.12
+          },
+          {
+            "time.ms": 6700,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000122850:a3fd39824d43469194184875ba8af440",
+      "layout": {
+        "layer": 7
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3700,
+        "start.ms": 122850
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1940,
+        "meta_type": "SOUND",
+        "source": "sid://6925545366074951681",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.24
+      },
+      "id": "audio:000134350:423d07e348954c23901a76b64faa491d",
+      "layout": {
+        "layer": 7
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1940,
+        "start.ms": 134350
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1900,
+        "meta_type": "SOUND",
+        "source": "sid://6925545366074951681",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.2
+      },
+      "id": "audio:000137520:c7e7641219c545828b325f52e00b2711",
+      "layout": {
+        "layer": 7
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1900,
+        "start.ms": 137520
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1900,
+        "meta_type": "SOUND",
+        "source": "sid://6817443227889567746",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.24
+      },
+      "id": "audio:000152650:f42a9827c3ad4e9b8925725e94b908a3",
+      "layout": {
+        "layer": 7
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1900,
+        "start.ms": 152650
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3400,
+        "meta_type": "SOUND",
+        "source": "sid://6839348515630483457",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.18,
+        "volume.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 400,
+            "value": 0.18
+          },
+          {
+            "time.ms": 3000,
+            "value": 0.18
+          },
+          {
+            "time.ms": 3400,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000160900:23e0db20edd74c7993f77536e2d9c8f4",
+      "layout": {
+        "layer": 7
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3400,
+        "start.ms": 160900
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 900,
+        "meta_type": "SOUND",
+        "source": "sid://7314369234891900929",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.24
+      },
+      "id": "audio:000174560:c246327088534ee5a507866022a722e0",
+      "layout": {
+        "layer": 7
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 900,
+        "start.ms": 174560
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 6900,
+        "meta_type": "SOUND",
+        "source": "sid://7065603443348244481",
+        "speed": 1,
+        "start.ms": 1000,
+        "volume": 0.076,
+        "volume.keyframes": [
+          {
+            "time.ms": 1000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 1230,
+            "value": 0.076
+          },
+          {
+            "time.ms": 7670,
+            "value": 0.076
+          },
+          {
+            "time.ms": 7900,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000220300:a0756598e5324cf2b0fa785e3dfd95c6",
+      "layout": {
+        "layer": 7
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 6900,
+        "start.ms": 220300
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 3300,
+        "meta_type": "SOUND",
+        "source": "sid://6839360551332612097",
+        "speed": 1,
+        "start.ms": 500,
+        "volume": 0.16,
+        "volume.keyframes": [
+          {
+            "time.ms": 500,
+            "value": 0.0
+          },
+          {
+            "time.ms": 700,
+            "value": 0.16
+          },
+          {
+            "time.ms": 3600,
+            "value": 0.16
+          },
+          {
+            "time.ms": 3800,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000164030:10ea38fccce34428956bd1ff85d25ea4",
+      "layout": {
+        "layer": 8
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 3300,
+        "start.ms": 164030
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 29000,
+        "meta_type": "SOUND",
+        "source": "sid://6864834356913899522",
+        "speed": 1,
+        "start.ms": 4000,
+        "volume": 0.029,
+        "volume.keyframes": [
+          {
+            "time.ms": 4000,
+            "value": 0.0
+          },
+          {
+            "time.ms": 6000,
+            "value": 0.029
+          },
+          {
+            "time.ms": 31000,
+            "value": 0.029
+          },
+          {
+            "time.ms": 33000,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000175350:0c935fc8b5cd4a9484a63aac0ffe0b98",
+      "layout": {
+        "layer": 8
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 29000,
+        "start.ms": 175350
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1000,
+        "meta_type": "SOUND",
+        "source": "sid://7314369234891900929",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.45
+      },
+      "id": "audio:000224950:87e02f5be31540af94dac41b2e3279b0",
+      "layout": {
+        "layer": 8
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1000,
+        "start.ms": 224950
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 900,
+        "meta_type": "SOUND",
+        "source": "sid://7008941514466265090",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.35
+      },
+      "id": "audio:000167000:c5dd512fc3cd4f4a89de72c1c4ca5367",
+      "layout": {
+        "layer": 9
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 900,
+        "start.ms": 167000
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1000,
+        "meta_type": "SOUND",
+        "source": "sid://7008941514466265090",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.34
+      },
+      "id": "audio:000200800:9e09c015e25d4dc8a175b2ab914155fd",
+      "layout": {
+        "layer": 9
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1000,
+        "start.ms": 200800
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 1000,
+        "meta_type": "SOUND",
+        "source": "sid://7314369234891900929",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.26
+      },
+      "id": "audio:000202080:650e21fe44d24e769cac68a5390349bd",
+      "layout": {
+        "layer": 9
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 1000,
+        "start.ms": 202080
+      },
+      "type": "AUDIO"
+    },
+    {
+      "attributes": {
+        "duration.ms": 12000,
+        "meta_type": "SOUND",
+        "source": "sid://7065603443348244481",
+        "speed": 1,
+        "start.ms": 0,
+        "volume": 0.05,
+        "volume.keyframes": [
+          {
+            "time.ms": 0,
+            "value": 0.0
+          },
+          {
+            "time.ms": 1000,
+            "value": 0.05
+          },
+          {
+            "time.ms": 11000,
+            "value": 0.05
+          },
+          {
+            "time.ms": 12000,
+            "value": 0.0
+          }
+        ]
+      },
+      "id": "audio:000162000:04346dd74cff48a29fcf951f3fbc5fa8",
+      "layout": {
+        "layer": 10
+      },
+      "parent_id": "draft",
+      "timeline": {
+        "duration.ms": 12000,
+        "start.ms": 162000
+      },
+      "type": "AUDIO"
+    }
+  ],
+  "version": "0.1.0"
+}

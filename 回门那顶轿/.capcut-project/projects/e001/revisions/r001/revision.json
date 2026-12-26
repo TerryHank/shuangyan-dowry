@@ -1,0 +1,15 @@
+{
+  "schema_version": "codeact.revision.v2",
+  "id": "r001",
+  "parent": null,
+  "review_stage": null,
+  "early_revision_reason": null,
+  "review_followups": {},
+  "plan": "p001",
+  "intent_digest": "d51337ec1543c962068ba724121ec59b2d8d62f07602b20741ddf02c3487fab2",
+  "draft_digest": "874dc9acf3be02d9bec8f7036c4499264f124b4e21d7f65a0401ef2d9e12bcf3",
+  "timeline_digest": "a776daa3e31d5492c9cc05fcce8298d4c559fc8382e613a74e4886764425c4a9",
+  "requirements_digest": "480c4f3f17bd1b8e64a6699478843146ead2f1fc272de074a77675a9feaf87eb",
+  "source_manifest_digest": "6b1fcaf395d7573975f91c1c89302009aab7d7c3477ea313d5b9e2f52804a286",
+  "render_target": "sg-codeact"
+}

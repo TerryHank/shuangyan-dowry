@@ -1,0 +1,588 @@
+## Python imports
+```python
+import sys
+sys.path[:0] = ['C:\\Users\\TerryHank\\.codex\\plugins\\cache\\CapCut\\CapCut\\0.4.1\\skills\\video-editing-new\\scripts', 'C:\\Users\\TerryHank\\.codex\\plugins\\cache\\CapCut\\CapCut\\0.4.1\\skills\\capcut-stdraft-builder-v2\\scripts']
+from project import Project
+from media.sources import native_media_record, prepare, receive_denoised_audio, receive_native_media, receive_uploads, register_media
+from media.recognize_speech import prepare_sources, receive_sources
+from media.prepare_media import overview, photo_overview, record_inspection, sample_frames
+from media.media_io import run_python
+from authoring import load_edit_session, save_edit_session
+from editing import EditSession, normalize_cloud_draft, position_from_pixels
+from media.handoff import bind_host, receive_draft
+```
+
+### project:Project.intake
+```python
+intake(cls, directory: Path | str | dict=None, request: dict=None, manifest: Path | dict=None, *, sources: Path | dict | list=None, video_overview: bool=False, asr_language: str=None, asr_session_id: str=None, new_project: bool=False) -> dict
+```
+Create/resume a project under .capcut-project/projects/<slot> and return status; reopen with Project().
+
+### media.sources:receive_uploads
+```python
+receive_uploads(spec_path: Path | dict | list, receipt: dict | str | Path, output: Path, *, media_result: dict | str | Path=None) -> dict
+```
+Bind complete upload batches by source/client ID, attachment ID or exact path.
+
+### media.sources:register_media
+```python
+register_media(manifest: Path, media: dict | str | Path, *, source_id: str, kind: str=None, upload_result: dict | str | Path=None, output: Path=None, media_result: dict | str | Path=None) -> dict
+```
+Register complete received/generated/search media; preserve existing sources/evidence.
+
+### media.sources:receive_native_media
+```python
+receive_native_media(receipt: dict | str | Path, *, source: str=None, kind: str=None, media_result: dict | str | Path=None) -> dict
+```
+Receive complete generation/lookup results by native identity, never array order.
+
+### media.sources:native_media_record
+```python
+native_media_record(item: dict) -> dict
+```
+Normalize native identity and provider facts without downloading media.
+
+### media.sources:receive_denoised_audio
+```python
+receive_denoised_audio(source: dict, receipt: dict, *, role: str='vocal') -> dict
+```
+Bind a completed denoise receipt to its original registered source and selected role.
+
+### project:Project.add_media
+```python
+add_media(self, media: dict, *, source_id: str, kind: str=None, upload_result=None, media_result=None) -> dict
+```
+Register complete native media, audio receiver or local derivative records.
+
+### media.recognize_speech:prepare_sources
+```python
+prepare_sources(manifest=None, *, source_ids, session_id, language, unique_key=None, output=None)
+```
+Prepare source ASR for selected source_ids using the manifest's original VIDs.
+
+### media.recognize_speech:receive_sources
+```python
+receive_sources(call, response)
+```
+Import complete/partial ASR results; return sentences, status and the next query.
+
+### media.sources:prepare
+```python
+prepare(spec_path: Path | dict | list, output: Path) -> None
+```
+Write a rough_cut.media.v1 manifest; return None.
+
+### media.prepare_media:overview
+```python
+overview(manifest: Path, source_id: str, out: Path, interval_ms: int=None, *, start_ms: int=0, end_ms: int=None, every_frame: bool=False, max_frames: int=None, page: int=0, scenes: Path=None, scan_changes: bool=False) -> dict
+```
+Observe sources with cached, sparse PTS windows; refine selected ranges at full precision.
+
+### media.prepare_media:photo_overview
+```python
+photo_overview(manifest: Path, out: Path, *, source_ids: list[str]=None) -> dict
+```
+Return labeled contact sheets for original photos, with source IDs and original paths.
+
+### media.prepare_media:sample_frames
+```python
+sample_frames(manifest: Path, source_id: str, points: list[int | float], out: Path, *, frame_indices: list[int]=None, clock: dict=None) -> dict
+```
+Decode selected presentation frames once and register actual PTS, never seek guesses.
+
+### media.prepare_media:record_inspection
+```python
+record_inspection(manifest: Path, source_id: str, out: Path, report: dict) -> dict
+```
+Mark actual source observations inspected; optional findings preserve useful notes.
+
+### media.media_io:run_python
+```python
+run_python(program: Path, arguments, *, env=None, **options)
+```
+Run task code after library paths, preserving sibling helpers and subprocess errors.
+
+### project:Project.confirm
+```python
+confirm(self, *, mode: str, instruction: str) -> None
+```
+Record the user's choice of the displayed plan, or their explicit request to skip planning.
+
+### project:Project.load_call
+```python
+load_call(self, reference, *, host: HostContext=None)
+```
+Read a project-owned call; pass current trusted host context before native dispatch.
+
+### project:Project.execute
+```python
+execute(self, program: Path | str=None, *, constraints: Path=None, brief: Path=None, base_revision: str=None, checks: Path=None, manifest: Path=None, early_revision_reason: str=None, review_stage: str=None, cloud_baseline: dict | Path | str | bool=None) -> Path
+```
+Publish an edit revision; return its candidate directory.
+
+### authoring:load_edit_session
+```python
+load_edit_session(manifest_path: Path | str=None)
+```
+Open the complete baseline selected by Project.execute for a focused edit.
+
+### authoring:save_edit_session
+```python
+save_edit_session(session, output_path: Path | str, *, inputs: list[str]=None, decision_input: str=None, selection_trace: dict=None) -> dict
+```
+Finish an EditSession (or write an already finished EditTransaction) to output_path.
+
+### editing:EditSession.__init__
+```python
+__init__(self, draft: Draft=None, *, width: int=None, height: int=None, canvas: tuple[int, int] | list[int] | None=None, fps: int | float=None, sources: dict[str, MediaRecord]=None, bindings: dict=None, evidence: dict=None, base_revision: str=None)
+```
+Open an existing draft or create a canvas with width/height; methods mutate only this session.
+
+### editing:EditSession.batch
+```python
+batch(self)
+```
+Apply a group atomically with one structural check; restore the group on any error.
+
+### editing:EditSession.items
+```python
+items(self, *, kind: str=None, owner: str=None, start_ms: int=None, end_ms: int=None, offset: int=0, limit: int=None) -> list[dict]
+```
+List root items with short text, role, owner and project intervals.
+
+### editing:EditSession.append_clip
+```python
+append_clip(self, source: str | MediaRecord, *, source_start_ms: int=0, source_end_ms: int=None, duration_ms: int=None, speed: float=1, volume: float=1, crop: list[float]=None, blur_fill: bool=False) -> str
+```
+Append video/photo after the main track; return its clip ID.
+
+### editing:EditSession.insert_clip
+```python
+insert_clip(self, source: str | MediaRecord, *, at_ms: int, source_start_ms: int=0, source_end_ms: int=None, duration_ms: int=None, speed: float=1, volume: float=1, crop: list[float]=None, blur_fill: bool=False, ripple: Literal['track', 'content']='track') -> str
+```
+Insert on main track at project at_ms, opening space; return its clip ID.
+
+### editing:EditSession.add_overlay
+```python
+add_overlay(self, source: str | MediaRecord, *, start_ms: int, source_start_ms: int=0, source_end_ms: int=None, duration_ms: int=None, speed: float=1, volume: float=0, crop: list[float]=None, layout: Layout=None, owner: str=None, x_bounds: tuple[float, float]=None, y_bounds: tuple[float, float]=None) -> str
+```
+Place video/photo above existing content at project start_ms; return item ID.
+
+### editing:EditSession.add_audio
+```python
+add_audio(self, source: str | MediaRecord, *, start_ms: int, source_start_ms: int=0, source_end_ms: int=None, speed: float=1, volume: float | VolumeMatch=1, layer: int=None, owner: str=None) -> str
+```
+Add registered audio or a video's audio at project start_ms; return item ID.
+
+### editing:EditSession.add_text
+```python
+add_text(self, text: str, *, start_ms: int, duration_ms: int, style: TextStyle=None, text_style: TextStyle=None, layout: Layout=None, owner: str=None, x_bounds: tuple[float, float]=None, y_bounds: tuple[float, float]=None) -> str
+```
+Add plain title or callout text at project start_ms (not subtitles; use add_captions for captions); return item ID.
+
+### editing:EditSession.add_captions
+```python
+add_captions(self, transcript: SourceTranscript | list[dict] | Path | str, *, clip_ids: list[str]=None, language: str='', style: TextStyle=None, text_style: TextStyle=None, layout: Layout=None, segmentation: CaptionSegmentation=None) -> list[str]
+```
+Apply source-mapped or custom phrase-grouped subtitles on a shared subtitle track; return IDs.
+
+### editing:EditSession.smooth_seams
+```python
+smooth_seams(self, *, frames: int=4, fps: float=None) -> list[dict]
+```
+Add subtle fade-in/fade-out on non-continuous adjacent clips to prevent boundary clicks.
+
+### editing:EditSession.finish
+```python
+finish(self) -> EditTransaction
+```
+Validate and export one independent candidate; invalid intermediate drafts cannot be published.
+
+### editing:EditSession.save
+```python
+save(self, output, *, inputs: list[str]=None, decision_input: str=None, selection_trace: dict=None) -> EditTransaction
+```
+Finish this session and write its EditTransaction JSON to output.
+
+### editing:position_from_pixels
+```python
+position_from_pixels(draft: Draft, *, x_px: float, y_px: float) -> Layout
+```
+Convert a point from the canvas top-left pixel system to native normalized placement.
+
+### project:Project.run
+```python
+run(self, requests: Sequence[WorkRequest]=(), *, max_seconds=90, limits=None, prepare_calls=True, review=False, cloud_save: bool | dict=False, inline_calls: bool=False) -> dict
+```
+Register WorkRequest items and advance work; return status, pending_calls and WorkContinuation.
+
+### project:Project.combined_render_call
+```python
+combined_render_call(self, *, host: HostContext=None) -> dict
+```
+Prepare one codeact_render_submit call bundling up to 16 ready preview batches.
+
+### media.handoff:bind_host
+```python
+bind_host(call: dict, host: HostContext) -> dict
+```
+Return dispatch arguments with the current host, overriding stale prepared routing.
+
+### project:Project.review_summary
+```python
+review_summary(self, *, limit=10, offset=0, against=None, visuals=True, revision=None, detail=False, include_difference=True)
+```
+Return revision-bound findings, evidence, inspection pages and correction_todo.
+
+### project:Project.check_result
+```python
+check_result(self, job_id, *, field=None, limit=10, offset=0)
+```
+Read check measurements/findings or a JSON-pointer field; originals stay at result_path.
+
+### project:Project.review
+```python
+review(self, decision: ReviewDecision | list[ReviewDecision], *, evidence_refs: list[str] | None=None, inspected_pages: list[str] | None=None, deliver: bool | None=None, stage: str=None, revision: str=None, complete: bool=False)
+```
+Record ReviewDecision items against a revision; return report and delivery references.
+
+### project:Project.copy_review_video
+```python
+copy_review_video(self, job_id: str, destination: Path) -> dict
+```
+Create a temporary inspection copy at a new destination; job_id comes from ready_evidence.
+
+### project:Project.from_cloud_baseline
+```python
+from_cloud_baseline(cls, directory: Path | str | dict=None, request: dict=None, *, cloud_baseline: dict | Path | str, session_id: str=None, instruction: str=None, new_project: bool=False) -> 'Project'
+```
+Bootstrap a post-edit project directly from a CapCut Web cloud snapshot in one step.
+
+### project:Project.package
+```python
+package(self, output: Path, *, job_id: str=None, notes: Path=None) -> dict
+```
+Package editable draft, original sources and render receipt into the requested ZIP.
+
+### project:Project.delivery_snapshot
+```python
+delivery_snapshot(self, *, session_id=None, base_package_id=None, deliver=False, auto_session: bool=False, include_stdraft: bool=True)
+```
+Prepare the revision's cloud-save snapshot; no native call occurs here.
+
+### project:Project.record_cloud_save
+```python
+record_cloud_save(self, snapshot: dict | Path | str, response: dict, *, deliver: bool | None=None) -> dict
+```
+Bind a push_stdraft_snapshot response to its delivery_snapshot() or retained save_call.
+
+### project:Project.video_card_request
+```python
+video_card_request(self, response=None, *, kind='final', editor=None, editor_unavailable: bool=False, host: HostContext=None)
+```
+Return the reviewed video's call_file for the host adapter or load_call.
+
+### project:Project.begin_video_card
+```python
+begin_video_card(self, reference)
+```
+Bind a new dispatch to an immutable local attempt; polls reuse its call file.
+
+### project:Project.record_video_card
+```python
+record_video_card(self, reference, response)
+```
+Bind the card to its prepared revision; partial mobile delivery retains video without completing editable delivery.
+
+### media.handoff:receive_draft
+```python
+receive_draft(result: dict, directory: Path) -> dict
+```
+Retain a complete cloud baseline with its version; return only identity and file references.
+
+### editing:normalize_cloud_draft
+```python
+normalize_cloud_draft(draft: Draft, prior: dict | None=None) -> Draft
+```
+Normalize a cloud-readback STDraft for Builder v2 editing while keeping pixel-unit safeguards intact.
+
+## Input and return shapes
+
+### editing:Draft
+```python
+class Draft(TypedDict):
+    version: str
+    segments: list[dict]
+```
+
+### editing:EditTransaction
+```python
+class EditTransaction(TypedDict):
+    draft: Draft
+    evidence: dict
+    bindings: dict
+    changes: dict
+```
+
+### editing:MediaRecord
+```python
+class MediaRecord(TypedDict, total=False):
+    source_id: str
+    source: str
+    kind: Literal['video', 'photo', 'audio']
+    duration_ms: int
+    source_version: str
+    has_audio: bool
+    width: int
+    height: int
+    meta_type: str
+```
+
+### editing:Layout
+```python
+class Layout(TypedDict, total=False):
+    position_x: float
+    position_y: float
+    position_x_px: float
+    position_y_px: float
+    scale_x: float
+    scale_y: float
+    rotation: float
+    alpha: float
+    layer: int
+```
+
+### editing:TextStyle
+```python
+class TextStyle(TypedDict, total=False):
+    font: str
+    font_size: float
+    text_color: str
+    text_alpha: float
+    alignment: int
+    border_color: str
+    border_width: float
+    shadow_color: str
+    shadow_alpha: float
+    shadow_angle: float
+    shadow_smoothing: float
+    shadow_distance: float
+    background_color: str
+    background_alpha: float
+    line_max_width: float
+    flower: str
+    global_alpha: float
+    border_alpha: float
+    bold_width: float
+    italic_degree: float
+    underline: bool
+    letter_spacing: float
+    line_spacing: float
+    background_height: float
+    background_width: float
+    background_style: int
+    background_radius_scale: float
+    background_vertical_offset: float
+    background_horizontal_offset: float
+```
+
+### editing:CaptionSegmentation
+```python
+class CaptionSegmentation(TypedDict, total=False):
+    max_chars: int
+    max_duration_ms: int
+    gap_ms: int
+```
+
+### editing:SourceTranscript
+```python
+class SourceTranscript(TypedDict, total=False):
+    schema_version: str
+    sources: dict[str, SourceSpeech]
+    failures: list[dict]
+```
+
+### media.handoff:HostContext
+```python
+class HostContext(TypedDict):
+    platform: Literal['web', 'desktop', 'mobile', 'app', 'unknown']
+    OSName: Literal['unknown', 'android', 'ios', 'mac', 'windows', 'linux']
+```
+
+### editing.audio_edit:VolumeMatch
+```python
+class VolumeMatch(TypedDict):
+    gain_db: float
+    volume: float
+    target_lufs: float
+    peak_limited: bool
+```
+
+### project:WorkRequest
+```python
+MeasureSourceRequest | RenderRequest | PreviewRequest | AudioBoundsRequest | SpeechRequest | EvidenceRequest
+```
+
+### project:ReviewDecision
+```python
+class ReviewDecision(TypedDict, total=False):
+    subject_id: str
+    status: Literal['accepted', 'change_required', 'needs_evidence', 'not_checked']
+    rationale: str
+    evidence_refs: list[str]
+    visual_ranges_ms: list[list[float]]
+    stage: Literal['preview', 'final']
+    related_subject: str
+    revision: str
+    requirements_digest: str
+```
+
+### project:WorkContinuation
+```python
+class WorkContinuation(TypedDict):
+    call_file: str
+    project_directory: str
+    project_id: str
+    revision: str | None
+    plan: str | None
+```
+
+### editing:SourceSpeech
+```python
+class SourceSpeech(TypedDict, total=False):
+    source_version: str
+    utterances: list[SourceUtterance]
+```
+
+### contracts:MeasureSourceRequest
+```python
+@dataclass(kw_only=True)
+class MeasureSourceRequest:
+    source: str | Path
+    kind: Literal['measure_source'] = 'measure_source'
+```
+
+### contracts:RenderRequest
+```python
+@dataclass(kw_only=True)
+class RenderRequest(RevisionRequest):
+    fps: int | None = None
+    review_domains: list[Literal['picture', 'audio']] = field(default_factory=lambda: ['picture', 'audio'])
+    reference_mix: str | Path | None = None
+    preview_times_ms: list[int] | None = None
+    frame_times_ms: list[float] | None = None
+    kind: Literal['render'] = 'render'
+```
+
+### contracts:PreviewRequest
+```python
+@dataclass(kw_only=True)
+class PreviewRequest(RevisionRequest):
+    times_ms: list[int]
+    kind: Literal['preview'] = 'preview'
+```
+
+### contracts:AudioBoundsRequest
+```python
+@dataclass(kw_only=True)
+class AudioBoundsRequest(RevisionRequest):
+    kind: Literal['audio_bounds'] = 'audio_bounds'
+```
+
+### contracts:SpeechRequest
+```python
+@dataclass(kw_only=True)
+class SpeechRequest(RevisionRequest):
+    language: str
+    session_id: str | None = None
+    source_transcript: str | Path | None = None
+    kind: Literal['speech'] = 'speech'
+```
+
+### contracts:EvidenceRequest
+```python
+@dataclass(kw_only=True)
+class EvidenceRequest(RevisionRequest):
+    representation: Literal['frames', 'contact_sheet', 'audio_excerpt', 'video_excerpt']
+    target_job: str | None = None
+    parameters: EvidenceParameters | dict = field(default_factory=dict)
+    question: str = ''
+    reason: str = ''
+    kind: Literal['evidence'] = 'evidence'
+```
+
+### editing:SourceUtterance
+```python
+class SourceUtterance(TypedDict, total=False):
+    text: str
+    start_time: int
+    end_time: int
+    words: list[dict]
+    id: str
+```
+
+### contracts:RevisionRequest
+```python
+@dataclass(kw_only=True)
+class RevisionRequest:
+    replaces: str | dict = ''
+```
+
+### contracts:EvidenceParameters
+```python
+FrameParameters | SheetParameters | ExcerptParameters
+```
+
+### contracts:EVIDENCE_CONTRACTS
+```python
+EVIDENCE_CONTRACTS = {'frames': {'parameters': ('indices', 'times_ms', 'width'),
+            'selection': 'Select exactly one of nonnegative indices or project times_ms; width is '
+                         'pixels.'},
+ 'contact_sheet': {'parameters': ('indices', 'times_ms', 'width', 'page_size', 'max_size', 'crop'),
+                   'selection': 'Rendered video uses indices/times; cloud preview uses existing '
+                                'frames.\n'
+                                '\n'
+                                '    crop is [left, top, width, height] normalized to the image; '
+                                'page_size and\n'
+                                '    max_size control the contact sheet. Omitted fields use the '
+                                'operation defaults.\n'
+                                '    '},
+ 'audio_excerpt': {'parameters': ('start_ms', 'end_ms', 'width'),
+                   'selection': 'Positive project interval start_ms < end_ms; width is pixels.'},
+ 'video_excerpt': {'parameters': ('start_ms', 'end_ms', 'width'),
+                   'selection': 'Positive project interval start_ms < end_ms; width is pixels.'}}
+```
+
+### project:QueuedWork
+```python
+class QueuedWork(TypedDict):
+    request_id: str
+    jobs: list[str]
+```
+
+### contracts:FrameParameters
+```python
+@dataclass(kw_only=True)
+class FrameParameters:
+    indices: list[int] = field(default_factory=list)
+    times_ms: list[float] = field(default_factory=list)
+    width: int = 960
+```
+
+### contracts:SheetParameters
+```python
+@dataclass(kw_only=True)
+class SheetParameters(FrameParameters):
+    page_size: int = 12
+    max_size: int = 1600
+    crop: list[float] | None = None
+```
+
+### contracts:ExcerptParameters
+```python
+@dataclass(kw_only=True)
+class ExcerptParameters:
+    start_ms: float
+    end_ms: float
+    width: int = 960
+```

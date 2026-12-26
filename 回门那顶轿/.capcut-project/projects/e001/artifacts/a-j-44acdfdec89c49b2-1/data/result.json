@@ -1,0 +1,35 @@
+{
+  "schema_version": "codeact.check.v2",
+  "operation": "audio.measure",
+  "target": "5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78",
+  "execution": "complete",
+  "applicability": "applicable",
+  "coverage": {},
+  "facts": {
+    "applicability": "applicable",
+    "video_sha256": "5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78",
+    "sample_rate": 48000,
+    "audio_origin_ms": 0.0,
+    "decoded_samples": 11520070,
+    "peak_measurement_channels": 2,
+    "loudness": {
+      "integrated_lufs": -19.9,
+      "true_peak_dbfs": -3.6,
+      "range_lu": 8.1,
+      "start_ms": 0,
+      "duration_ms": null
+    },
+    "audio_identity": {
+      "pcm_sha256": "6284160f35c8b64af215e451029ccf5f51c8c46688cdb008ef955bfa0fb16d22",
+      "sample_rate": 48000,
+      "channels": 2,
+      "samples": 11520070,
+      "origin_ms": 0.0
+    },
+    "clipping_windows": [],
+    "pcm": "mono.f32",
+    "window_ms": 10
+  },
+  "findings": [],
+  "limitations": []
+}

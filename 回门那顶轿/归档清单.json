@@ -1,0 +1,2966 @@
+{
+  "included_source_files": [
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-125000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-148000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-176000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-17875000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-210000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-228000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-237000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-2500000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-32500000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-44500000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-83500000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-112583333.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-124625000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-129083333.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-141375000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-147791667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-156083333.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-170166667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-17833333.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-178375000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-195875000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-208291667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-215291667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-227041667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-232583333.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-237500000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-2583333.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-36166667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-64166667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-7250000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-91291667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-94916667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-111000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-129375000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-149000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-169000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-176000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-18000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-198000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-210000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-214000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-2166667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-227083333.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-233000000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-237791667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-34500000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-49166667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-64500000.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-7291667.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-75583333.jpg",
+    ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-89291667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-067b60d7373d4941-3/data/preview-0.png",
+    ".capcut-project/projects/e001/artifacts/a-j-067b60d7373d4941-3/data/preview-1.png",
+    ".capcut-project/projects/e001/artifacts/a-j-067b60d7373d4941-3/data/preview-2.png",
+    ".capcut-project/projects/e001/artifacts/a-j-067b60d7373d4941-3/data/preview-3.png",
+    ".capcut-project/projects/e001/artifacts/a-j-067b60d7373d4941-3/data/preview-4.png",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-111000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-129375000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-149000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-169000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-176000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-18000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-198000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-210000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-214000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-2166667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-227083333.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-233000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-237791667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-34500000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-49166667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-64500000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-7291667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-75583333.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/frames/pts-89291667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-4049784c6f324427-12/data/preview-0.png",
+    ".capcut-project/projects/e001/artifacts/a-j-4049784c6f324427-12/data/preview-1.png",
+    ".capcut-project/projects/e001/artifacts/a-j-4049784c6f324427-12/data/preview-2.png",
+    ".capcut-project/projects/e001/artifacts/a-j-4049784c6f324427-12/data/preview-3.png",
+    ".capcut-project/projects/e001/artifacts/a-j-4049784c6f324427-12/data/preview-4.png",
+    ".capcut-project/projects/e001/artifacts/a-j-44acdfdec89c49b2-1/data/mono.f32",
+    ".capcut-project/projects/e001/artifacts/a-j-44acdfdec89c49b2-1/data/result.json",
+    ".capcut-project/projects/e001/artifacts/a-j-4c30b0cd81c340c5-7/data/preview-0.png",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-112583333.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-124625000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-129083333.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-141375000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-147791667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-156083333.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-170166667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-17833333.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-178375000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-195875000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-208291667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-215291667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-227041667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-232583333.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-237500000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-2583333.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-36166667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-64166667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-7250000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-91291667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/frames/pts-94916667.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-56dc508e80d440d4-5/data/preview-0.png",
+    ".capcut-project/projects/e001/artifacts/a-j-56dc508e80d440d4-5/data/preview-1.png",
+    ".capcut-project/projects/e001/artifacts/a-j-56dc508e80d440d4-5/data/preview-2.png",
+    ".capcut-project/projects/e001/artifacts/a-j-56dc508e80d440d4-5/data/preview-3.png",
+    ".capcut-project/projects/e001/artifacts/a-j-56dc508e80d440d4-5/data/preview-4.png",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-125000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-148000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-176000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-17875000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-210000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-228000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-237000000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-2500000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-32500000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-44500000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/frames/pts-83500000.jpg",
+    ".capcut-project/projects/e001/artifacts/a-j-806f117e52fb44a0-1/data/mono.f32",
+    ".capcut-project/projects/e001/artifacts/a-j-806f117e52fb44a0-1/data/result.json",
+    ".capcut-project/projects/e001/artifacts/a-j-e75f3f07f59048cf-1/data/mono.f32",
+    ".capcut-project/projects/e001/artifacts/a-j-e75f3f07f59048cf-1/data/result.json",
+    ".capcut-project/projects/e001/reviews/r001/inspection/p001/page-001.jpg",
+    ".capcut-project/projects/e001/reviews/r001/inspection/p002/page-001.jpg",
+    ".capcut-project/projects/e001/reviews/r001/inspection/p003/page-001.jpg",
+    ".capcut-project/projects/e001/reviews/r001/latest-review.json",
+    ".capcut-project/projects/e001/reviews/r002/inspection/p001/page-001.jpg",
+    ".capcut-project/projects/e001/reviews/r002/inspection/p002/page-001.jpg",
+    ".capcut-project/projects/e001/reviews/r002/inspection/p002/page-002.jpg",
+    ".capcut-project/projects/e001/reviews/r002/latest-review.json",
+    ".capcut-project/projects/e001/reviews/r003/inspection/p001/page-001.jpg",
+    ".capcut-project/projects/e001/reviews/r003/inspection/p001/page-002.jpg",
+    ".capcut-project/projects/e001/reviews/r003/latest-review.json",
+    ".capcut-project/projects/e001/revisions/r001/candidate.stdraft.json",
+    ".capcut-project/projects/e001/revisions/r001/changes.json",
+    ".capcut-project/projects/e001/revisions/r001/edit.py",
+    ".capcut-project/projects/e001/revisions/r001/intent.json",
+    ".capcut-project/projects/e001/revisions/r001/revision.json",
+    ".capcut-project/projects/e001/revisions/r001/timeline.json",
+    ".capcut-project/projects/e001/revisions/r002/candidate.stdraft.json",
+    ".capcut-project/projects/e001/revisions/r002/changes.json",
+    ".capcut-project/projects/e001/revisions/r002/edit.py",
+    ".capcut-project/projects/e001/revisions/r002/intent.json",
+    ".capcut-project/projects/e001/revisions/r002/revision.json",
+    ".capcut-project/projects/e001/revisions/r002/timeline.json",
+    ".capcut-project/projects/e001/revisions/r003/candidate.stdraft.json",
+    ".capcut-project/projects/e001/revisions/r003/changes.json",
+    ".capcut-project/projects/e001/revisions/r003/edit.py",
+    ".capcut-project/projects/e001/revisions/r003/intent.json",
+    ".capcut-project/projects/e001/revisions/r003/revision.json",
+    ".capcut-project/projects/e001/revisions/r003/timeline.json",
+    ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/page-001.jpg",
+    ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/page-002.jpg",
+    ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/page-003.jpg",
+    ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/page-004.jpg",
+    "《回门那顶轿》48镜图片脚本.docx",
+    "《新娘子，你的嫁妆到期了》之《回门那顶轿》· 四分钟概念片剧本.docx",
+    "写实修订/《回门那顶轿》48镜图片脚本.docx",
+    "写实修订/分镜工作/board.py",
+    "写实修订/分镜工作/proof/p1.png",
+    "写实修订/分镜工作/proof/p10.png",
+    "写实修订/分镜工作/proof/p11.png",
+    "写实修订/分镜工作/proof/p12.png",
+    "写实修订/分镜工作/proof/p13.png",
+    "写实修订/分镜工作/proof/p14.png",
+    "写实修订/分镜工作/proof/p15.png",
+    "写实修订/分镜工作/proof/p16.png",
+    "写实修订/分镜工作/proof/p17.png",
+    "写实修订/分镜工作/proof/p18.png",
+    "写实修订/分镜工作/proof/p2.png",
+    "写实修订/分镜工作/proof/p3.png",
+    "写实修订/分镜工作/proof/p4.png",
+    "写实修订/分镜工作/proof/p5.png",
+    "写实修订/分镜工作/proof/p6.png",
+    "写实修订/分镜工作/proof/p7.png",
+    "写实修订/分镜工作/proof/p8.png",
+    "写实修订/分镜工作/proof/p9.png",
+    "写实修订/分镜工作/proof/preview.pdf",
+    "写实修订/分镜工作/reader.html",
+    "写实修订/分镜工作/shots.json",
+    "写实修订/分镜工作/verify.cjs",
+    "写实修订/分镜工作/分镜.json",
+    "写实修订/分镜工作/分镜素材/使用说明.txt",
+    "写实修订/分镜工作/分镜素材/单镜/01.png",
+    "写实修订/分镜工作/分镜素材/单镜/02.png",
+    "写实修订/分镜工作/分镜素材/单镜/03.png",
+    "写实修订/分镜工作/分镜素材/单镜/04.png",
+    "写实修订/分镜工作/分镜素材/单镜/05.png",
+    "写实修订/分镜工作/分镜素材/单镜/06.png",
+    "写实修订/分镜工作/分镜素材/单镜/07.png",
+    "写实修订/分镜工作/分镜素材/单镜/08.png",
+    "写实修订/分镜工作/分镜素材/单镜/09.png",
+    "写实修订/分镜工作/分镜素材/单镜/10.png",
+    "写实修订/分镜工作/分镜素材/单镜/11.png",
+    "写实修订/分镜工作/分镜素材/单镜/12.png",
+    "写实修订/分镜工作/分镜素材/单镜/13.png",
+    "写实修订/分镜工作/分镜素材/单镜/14.png",
+    "写实修订/分镜工作/分镜素材/单镜/15.png",
+    "写实修订/分镜工作/分镜素材/单镜/16.png",
+    "写实修订/分镜工作/分镜素材/单镜/17.png",
+    "写实修订/分镜工作/分镜素材/单镜/18.png",
+    "写实修订/分镜工作/分镜素材/单镜/19.png",
+    "写实修订/分镜工作/分镜素材/单镜/20.png",
+    "写实修订/分镜工作/分镜素材/单镜/21.png",
+    "写实修订/分镜工作/分镜素材/单镜/22.png",
+    "写实修订/分镜工作/分镜素材/单镜/23.png",
+    "写实修订/分镜工作/分镜素材/单镜/24.png",
+    "写实修订/分镜工作/分镜素材/单镜/25.png",
+    "写实修订/分镜工作/分镜素材/单镜/26.png",
+    "写实修订/分镜工作/分镜素材/单镜/27.png",
+    "写实修订/分镜工作/分镜素材/单镜/28.png",
+    "写实修订/分镜工作/分镜素材/单镜/29.png",
+    "写实修订/分镜工作/分镜素材/单镜/30.png",
+    "写实修订/分镜工作/分镜素材/单镜/31.png",
+    "写实修订/分镜工作/分镜素材/单镜/32.png",
+    "写实修订/分镜工作/分镜素材/单镜/33.png",
+    "写实修订/分镜工作/分镜素材/单镜/34.png",
+    "写实修订/分镜工作/分镜素材/单镜/35.png",
+    "写实修订/分镜工作/分镜素材/单镜/36.png",
+    "写实修订/分镜工作/分镜素材/单镜/37.png",
+    "写实修订/分镜工作/分镜素材/单镜/38.png",
+    "写实修订/分镜工作/分镜素材/单镜/39.png",
+    "写实修订/分镜工作/分镜素材/单镜/40.png",
+    "写实修订/分镜工作/分镜素材/单镜/41.png",
+    "写实修订/分镜工作/分镜素材/单镜/42.png",
+    "写实修订/分镜工作/分镜素材/单镜/43.png",
+    "写实修订/分镜工作/分镜素材/单镜/44.png",
+    "写实修订/分镜工作/分镜素材/单镜/45.png",
+    "写实修订/分镜工作/分镜素材/单镜/46.png",
+    "写实修订/分镜工作/分镜素材/单镜/47.png",
+    "写实修订/分镜工作/分镜素材/单镜/48.png",
+    "写实修订/分镜工作/分镜素材/图片脚本/01.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/02.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/03.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/04.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/05.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/06.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/07.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/08.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/09.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/10.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/11.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/12.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/13.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/14.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/15.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/16.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/17.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/18.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/19.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/20.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/21.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/22.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/23.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/24.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/25.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/26.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/27.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/28.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/29.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/30.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/31.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/32.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/33.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/34.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/35.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/36.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/37.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/38.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/39.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/40.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/41.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/42.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/43.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/44.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/45.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/46.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/47.txt",
+    "写实修订/分镜工作/分镜素材/图片脚本/48.txt",
+    "写实修订/分镜工作/分镜素材/定妆/A祝春好.png",
+    "写实修订/分镜工作/分镜素材/定妆/B温巧云.png",
+    "写实修订/分镜工作/分镜素材/定妆/C洪婆婆.png",
+    "写实修订/分镜工作/分镜素材/定妆/D冯茂才.png",
+    "写实修订/分镜工作/分镜素材/定妆/四人定妆.png",
+    "写实修订/分镜工作/分镜素材/镜头总表.csv",
+    "写实修订/分镜工作/实景校正.png",
+    "写实修订/制作进度.md",
+    "写实修订/回门那顶轿_48镜图片与提示词.zip",
+    "写实修订/回门那顶轿_中文字幕.srt",
+    "写实修订/回门那顶轿_分镜台.html",
+    "写实修订/成片抽帧_1.jpg",
+    "写实修订/成片抽帧_2.jpg",
+    "分镜工作/api.txt",
+    "分镜工作/audit0.jpg",
+    "分镜工作/audit1.jpg",
+    "分镜工作/audit2.jpg",
+    "分镜工作/audit3.jpg",
+    "分镜工作/board.py",
+    "分镜工作/check1.jpg",
+    "分镜工作/check2.jpg",
+    "分镜工作/contact1.jpg",
+    "分镜工作/cut.json",
+    "分镜工作/document.jpg",
+    "分镜工作/edit.py",
+    "分镜工作/edit_real.py",
+    "分镜工作/fxlist.json",
+    "分镜工作/fxmake.py",
+    "分镜工作/intake.py",
+    "分镜工作/measure.py",
+    "分镜工作/plan.txt",
+    "分镜工作/proofA/p1.png",
+    "分镜工作/proofA/p10.png",
+    "分镜工作/proofA/p11.png",
+    "分镜工作/proofA/p12.png",
+    "分镜工作/proofA/p13.png",
+    "分镜工作/proofA/p14.png",
+    "分镜工作/proofA/p15.png",
+    "分镜工作/proofA/p16.png",
+    "分镜工作/proofA/p17.png",
+    "分镜工作/proofA/p18.png",
+    "分镜工作/proofA/p2.png",
+    "分镜工作/proofA/p3.png",
+    "分镜工作/proofA/p4.png",
+    "分镜工作/proofA/p5.png",
+    "分镜工作/proofA/p6.png",
+    "分镜工作/proofA/p7.png",
+    "分镜工作/proofA/p8.png",
+    "分镜工作/proofA/p9.png",
+    "分镜工作/proofA/preview.pdf",
+    "分镜工作/proofA/t1.png",
+    "分镜工作/proofA/t10.png",
+    "分镜工作/proofA/t11.png",
+    "分镜工作/proofA/t12.png",
+    "分镜工作/proofA/t13.png",
+    "分镜工作/proofA/t14.png",
+    "分镜工作/proofA/t15.png",
+    "分镜工作/proofA/t16.png",
+    "分镜工作/proofA/t17.png",
+    "分镜工作/proofA/t18.png",
+    "分镜工作/proofA/t2.png",
+    "分镜工作/proofA/t3.png",
+    "分镜工作/proofA/t4.png",
+    "分镜工作/proofA/t5.png",
+    "分镜工作/proofA/t6.png",
+    "分镜工作/proofA/t7.png",
+    "分镜工作/proofA/t8.png",
+    "分镜工作/proofA/t9.png",
+    "分镜工作/r3c1.jpg",
+    "分镜工作/r3c2.jpg",
+    "分镜工作/reader.html",
+    "分镜工作/receive_voice.py",
+    "分镜工作/shots.json",
+    "分镜工作/track.py",
+    "分镜工作/track2.py",
+    "分镜工作/verify.cjs",
+    "分镜工作/vis1.jpg",
+    "分镜工作/vis2.jpg",
+    "分镜工作/vis3.jpg",
+    "分镜工作/vis4.jpg",
+    "分镜工作/vis5.jpg",
+    "分镜工作/vis6.jpg",
+    "分镜工作/vis7.jpg",
+    "分镜工作/vis8.jpg",
+    "分镜工作/voices.py",
+    "分镜工作/分镜.json",
+    "分镜工作/分镜素材/使用说明.txt",
+    "分镜工作/分镜素材/单镜/01.png",
+    "分镜工作/分镜素材/单镜/02.png",
+    "分镜工作/分镜素材/单镜/03.png",
+    "分镜工作/分镜素材/单镜/04.png",
+    "分镜工作/分镜素材/单镜/05.png",
+    "分镜工作/分镜素材/单镜/06.png",
+    "分镜工作/分镜素材/单镜/07.png",
+    "分镜工作/分镜素材/单镜/08.png",
+    "分镜工作/分镜素材/单镜/09.png",
+    "分镜工作/分镜素材/单镜/10.png",
+    "分镜工作/分镜素材/单镜/11.png",
+    "分镜工作/分镜素材/单镜/12.png",
+    "分镜工作/分镜素材/单镜/13.png",
+    "分镜工作/分镜素材/单镜/14.png",
+    "分镜工作/分镜素材/单镜/15.png",
+    "分镜工作/分镜素材/单镜/16.png",
+    "分镜工作/分镜素材/单镜/17.png",
+    "分镜工作/分镜素材/单镜/18.png",
+    "分镜工作/分镜素材/单镜/19.png",
+    "分镜工作/分镜素材/单镜/20.png",
+    "分镜工作/分镜素材/单镜/21.png",
+    "分镜工作/分镜素材/单镜/22.png",
+    "分镜工作/分镜素材/单镜/23.png",
+    "分镜工作/分镜素材/单镜/24.png",
+    "分镜工作/分镜素材/单镜/25.png",
+    "分镜工作/分镜素材/单镜/26.png",
+    "分镜工作/分镜素材/单镜/27.png",
+    "分镜工作/分镜素材/单镜/28.png",
+    "分镜工作/分镜素材/单镜/29.png",
+    "分镜工作/分镜素材/单镜/30.png",
+    "分镜工作/分镜素材/单镜/31.png",
+    "分镜工作/分镜素材/单镜/32.png",
+    "分镜工作/分镜素材/单镜/33.png",
+    "分镜工作/分镜素材/单镜/34.png",
+    "分镜工作/分镜素材/单镜/35.png",
+    "分镜工作/分镜素材/单镜/36.png",
+    "分镜工作/分镜素材/单镜/37.png",
+    "分镜工作/分镜素材/单镜/38.png",
+    "分镜工作/分镜素材/单镜/39.png",
+    "分镜工作/分镜素材/单镜/40.png",
+    "分镜工作/分镜素材/单镜/41.png",
+    "分镜工作/分镜素材/单镜/42.png",
+    "分镜工作/分镜素材/单镜/43.png",
+    "分镜工作/分镜素材/单镜/44.png",
+    "分镜工作/分镜素材/单镜/45.png",
+    "分镜工作/分镜素材/单镜/46.png",
+    "分镜工作/分镜素材/单镜/47.png",
+    "分镜工作/分镜素材/单镜/48.png",
+    "分镜工作/分镜素材/图片脚本/01.txt",
+    "分镜工作/分镜素材/图片脚本/02.txt",
+    "分镜工作/分镜素材/图片脚本/03.txt",
+    "分镜工作/分镜素材/图片脚本/04.txt",
+    "分镜工作/分镜素材/图片脚本/05.txt",
+    "分镜工作/分镜素材/图片脚本/06.txt",
+    "分镜工作/分镜素材/图片脚本/07.txt",
+    "分镜工作/分镜素材/图片脚本/08.txt",
+    "分镜工作/分镜素材/图片脚本/09.txt",
+    "分镜工作/分镜素材/图片脚本/10.txt",
+    "分镜工作/分镜素材/图片脚本/11.txt",
+    "分镜工作/分镜素材/图片脚本/12.txt",
+    "分镜工作/分镜素材/图片脚本/13.txt",
+    "分镜工作/分镜素材/图片脚本/14.txt",
+    "分镜工作/分镜素材/图片脚本/15.txt",
+    "分镜工作/分镜素材/图片脚本/16.txt",
+    "分镜工作/分镜素材/图片脚本/17.txt",
+    "分镜工作/分镜素材/图片脚本/18.txt",
+    "分镜工作/分镜素材/图片脚本/19.txt",
+    "分镜工作/分镜素材/图片脚本/20.txt",
+    "分镜工作/分镜素材/图片脚本/21.txt",
+    "分镜工作/分镜素材/图片脚本/22.txt",
+    "分镜工作/分镜素材/图片脚本/23.txt",
+    "分镜工作/分镜素材/图片脚本/24.txt",
+    "分镜工作/分镜素材/图片脚本/25.txt",
+    "分镜工作/分镜素材/图片脚本/26.txt",
+    "分镜工作/分镜素材/图片脚本/27.txt",
+    "分镜工作/分镜素材/图片脚本/28.txt",
+    "分镜工作/分镜素材/图片脚本/29.txt",
+    "分镜工作/分镜素材/图片脚本/30.txt",
+    "分镜工作/分镜素材/图片脚本/31.txt",
+    "分镜工作/分镜素材/图片脚本/32.txt",
+    "分镜工作/分镜素材/图片脚本/33.txt",
+    "分镜工作/分镜素材/图片脚本/34.txt",
+    "分镜工作/分镜素材/图片脚本/35.txt",
+    "分镜工作/分镜素材/图片脚本/36.txt",
+    "分镜工作/分镜素材/图片脚本/37.txt",
+    "分镜工作/分镜素材/图片脚本/38.txt",
+    "分镜工作/分镜素材/图片脚本/39.txt",
+    "分镜工作/分镜素材/图片脚本/40.txt",
+    "分镜工作/分镜素材/图片脚本/41.txt",
+    "分镜工作/分镜素材/图片脚本/42.txt",
+    "分镜工作/分镜素材/图片脚本/43.txt",
+    "分镜工作/分镜素材/图片脚本/44.txt",
+    "分镜工作/分镜素材/图片脚本/45.txt",
+    "分镜工作/分镜素材/图片脚本/46.txt",
+    "分镜工作/分镜素材/图片脚本/47.txt",
+    "分镜工作/分镜素材/图片脚本/48.txt",
+    "分镜工作/分镜素材/定妆/A祝春好.png",
+    "分镜工作/分镜素材/定妆/B温巧云.png",
+    "分镜工作/分镜素材/定妆/C洪婆婆.png",
+    "分镜工作/分镜素材/定妆/D冯茂才.png",
+    "分镜工作/分镜素材/定妆/四人定妆.png",
+    "分镜工作/分镜素材/镜头总表.csv",
+    "分镜工作/取出独立镜头.ps1",
+    "分镜工作/图稿/00.png",
+    "分镜工作/图稿/01.png",
+    "分镜工作/图稿/02.png",
+    "分镜工作/图稿/03.png",
+    "分镜工作/图稿/04.png",
+    "分镜工作/图稿/05.png",
+    "分镜工作/图稿/06.png",
+    "分镜工作/图稿/07.png",
+    "分镜工作/图稿/08.png",
+    "分镜工作/声音.json",
+    "分镜工作/校听0.mp3",
+    "分镜工作/校听122.mp3",
+    "分镜工作/校听123.mp3",
+    "分镜工作/校听126.mp3",
+    "分镜工作/校听139.4.mp3",
+    "分镜工作/校听139.mp3",
+    "分镜工作/校听14.mp3",
+    "分镜工作/校听190.mp3",
+    "分镜工作/校听192.mp3",
+    "分镜工作/校听225.mp3",
+    "分镜工作/校听59.mp3",
+    "分镜工作/校听73.mp3",
+    "回门那顶轿_48镜图片与提示词.zip",
+    "回门那顶轿_中文字幕.srt",
+    "回门那顶轿_分镜台.html",
+    "校样/artifact.md",
+    "校样/check.py",
+    "校样/close-proof.ps1",
+    "校样/draft1/p1.png",
+    "校样/draft1/p2.png",
+    "校样/draft1/p3.png",
+    "校样/draft1/p4.png",
+    "校样/draft1/p5.png",
+    "校样/draft1/p6.png",
+    "校样/draft1/preview.pdf",
+    "校样/film.json",
+    "校样/final/p1.png",
+    "校样/final/p2.png",
+    "校样/final/p3.png",
+    "校样/final/p4.png",
+    "校样/final/p5.png",
+    "校样/final/p6.png",
+    "校样/final/preview.pdf",
+    "校样/final-headings.txt",
+    "校样/final-images.txt",
+    "校样/final-sections.txt",
+    "校样/proof.ps1",
+    "校样/reference-headings.txt",
+    "校样/reference-images.txt",
+    "校样/reference-sections.txt",
+    "校样/reference.docx",
+    "校样/render.ps1",
+    "校样/template/p1.png",
+    "校样/template/p2.png",
+    "校样/template/p3.png",
+    "校样/template/p4.png",
+    "校样/template/p5.png",
+    "校样/template/p6.png",
+    "校样/template/preview.pdf"
+  ],
+  "excluded_source_files": [
+    {
+      "path": ".capcut-project/active.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-067b60d7373d4941-3.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-099edf5ec84f4032-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-09daff1451464b31-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-138ea741e43b486a-14.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-2712a59677a04002-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-33193a4ecbb44789-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-395c92678b844a5b-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-3f15d2f3323e4a2c-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-4049784c6f324427-12.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-406b59e016954d78-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-41500d14b8c1486c-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-419671524324481b-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-44acdfdec89c49b2-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-47311c10d10f4890-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-4807358ca9d3416d-20.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-4c30b0cd81c340c5-7.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-56d1ba83d3a343d3-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-56dc508e80d440d4-5.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-690601bbad1d4f75-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-6d8f06789a3140e7-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-775eb2148b6c4565-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-806f117e52fb44a0-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-bda600ebe9a44ac0-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-cb0ceb25443545ba-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-d71a6dfcd5a641f4-19.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-e75f3f07f59048cf-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-f29bd65578b447d9-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/artifact-verification/a-j-fadb8dd91e9242b0-1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-125000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-148000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-176000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-17875000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-210000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-228000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-237000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-2500000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-32500000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-44500000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/5799abebd55c1ee51a5d5f8ae42926ec90fd9a13638315087071cc30ab287b78/width-960/pts-83500000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-112583333.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-124625000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-129083333.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-141375000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-147791667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-156083333.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-170166667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-17833333.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-178375000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-195875000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-208291667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-215291667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-227041667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-232583333.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-237500000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-2583333.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-36166667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-64166667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-7250000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-91291667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/811144cad4abab7bdcccfb598b093b499be9a84b288b47556c39133355dd0c2c/width-960/pts-94916667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-111000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-129375000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-149000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-169000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-176000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-18000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-198000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-210000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-214000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-2166667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-227083333.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-233000000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-237791667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-34500000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-49166667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-64500000.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-7291667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-75583333.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/frames/9758db9047562e444b69ebdd089cef3279d0d86d450b6f5bb811c387e3319027/width-960/pts-89291667.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/r11.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/r21.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/r25.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/r26.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s01.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s02.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s03.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s04.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s05.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s06.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s07.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s08.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s09.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s10.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s11.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s12.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s13.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s14.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s15.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s16.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s17.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s18.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s19.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s20.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s21.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s22.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s23.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s24.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s25.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s26.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s27.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s28.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s29.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s30.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s31.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s32.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s33.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s34.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s35.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s36.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s37.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s38.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s39.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s40.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s41.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s42.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s43.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s44.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s45.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s46.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s47.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.cache/media-facts/s48.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.jobs.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.runner.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/.state.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-067b60d7373d4941-3/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-067b60d7373d4941-3/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-099edf5ec84f4032-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-099edf5ec84f4032-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-099edf5ec84f4032-1/data/video.mp4.download.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-099edf5ec84f4032-1/retirement.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-09daff1451464b31-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-09daff1451464b31-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-138ea741e43b486a-14/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-138ea741e43b486a-14/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-2712a59677a04002-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-2712a59677a04002-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-2712a59677a04002-1/data/video.mp4.download.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-2712a59677a04002-1/retirement.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-33193a4ecbb44789-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-33193a4ecbb44789-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-395c92678b844a5b-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-395c92678b844a5b-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-3f15d2f3323e4a2c-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-4049784c6f324427-12/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-4049784c6f324427-12/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-406b59e016954d78-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-406b59e016954d78-1/data/frame-clock.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-406b59e016954d78-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-41500d14b8c1486c-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-41500d14b8c1486c-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-419671524324481b-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-419671524324481b-1/data/frame-clock.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-419671524324481b-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-44acdfdec89c49b2-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-44acdfdec89c49b2-1/data/envelope.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-44acdfdec89c49b2-1/data/measurement.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-47311c10d10f4890-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-47311c10d10f4890-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-4807358ca9d3416d-20/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-4807358ca9d3416d-20/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-4c30b0cd81c340c5-7/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-4c30b0cd81c340c5-7/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-56d1ba83d3a343d3-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-56dc508e80d440d4-5/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-56dc508e80d440d4-5/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-690601bbad1d4f75-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-690601bbad1d4f75-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-6d8f06789a3140e7-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-775eb2148b6c4565-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-775eb2148b6c4565-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-775eb2148b6c4565-1/data/video.mp4.download.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-775eb2148b6c4565-1/retirement.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-806f117e52fb44a0-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-806f117e52fb44a0-1/data/envelope.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-806f117e52fb44a0-1/data/measurement.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-bda600ebe9a44ac0-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-bda600ebe9a44ac0-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-cb0ceb25443545ba-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-cb0ceb25443545ba-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-d71a6dfcd5a641f4-19/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-d71a6dfcd5a641f4-19/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-e75f3f07f59048cf-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-e75f3f07f59048cf-1/data/envelope.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-e75f3f07f59048cf-1/data/measurement.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-f29bd65578b447d9-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-f29bd65578b447d9-1/data/frame-clock.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-f29bd65578b447d9-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-fadb8dd91e9242b0-1/artifact.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/artifacts/a-j-fadb8dd91e9242b0-1/data/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/calls/p001-r001-work.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/calls/p001-r002-work.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/calls/p001-r003-work.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r001/.cloud-save.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r001/baselines/package-7723723725148783110/baseline.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r001/cloud-save-0e7a902c-7b0c-4249-bab9-0ea985b6d969--call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r001/cloud-save-0e7a902c-7b0c-4249-bab9-0ea985b6d969--snapshot.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r001/cloud-stdraft.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r001/cloud_draft.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r002/cloud-save-0e7a902c-7b0c-4249-bab9-0ea985b6d969-7723723725148783110-call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r002/cloud-save-0e7a902c-7b0c-4249-bab9-0ea985b6d969-7723723725148783110-snapshot.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r002/cloud-stdraft.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r003/cloud-save-0e7a902c-7b0c-4249-bab9-0ea985b6d969-7723723725148783110-call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r003/cloud-save-0e7a902c-7b0c-4249-bab9-0ea985b6d969-7723723725148783110-snapshot.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r003/cloud-stdraft.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r003/final-card-attempt.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r003/final-video-prepare-call-3fcce24785484fada0b28d2fe5521cb6.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r003/final-video-prepare-call-b681687c0f0d437a997c1eaae0b21ec3.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r003/final-video-prepare-call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/deliveries/r003/final.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-067b60d7373d4941/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-067b60d7373d4941/calls/p001-r001-codeact_preview_frames_query.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-067b60d7373d4941/calls/p001-r001-codeact_preview_frames_submit.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-067b60d7373d4941/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-099edf5ec84f4032/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-099edf5ec84f4032/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-09daff1451464b31/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-09daff1451464b31/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-09daff1451464b31/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-09daff1451464b31/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-09daff1451464b31/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-138ea741e43b486a/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-138ea741e43b486a/calls/p001-r001-codeact_render_query.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-138ea741e43b486a/calls/p001-r001-codeact_render_submit.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-138ea741e43b486a/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-2712a59677a04002/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-2712a59677a04002/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-33193a4ecbb44789/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-33193a4ecbb44789/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-33193a4ecbb44789/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-33193a4ecbb44789/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-33193a4ecbb44789/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-395c92678b844a5b/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-395c92678b844a5b/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-395c92678b844a5b/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-395c92678b844a5b/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-395c92678b844a5b/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-3f15d2f3323e4a2c/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-3f15d2f3323e4a2c/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-3f15d2f3323e4a2c/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-3f15d2f3323e4a2c/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-3f15d2f3323e4a2c/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4049784c6f324427/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4049784c6f324427/calls/p001-r001-codeact_preview_frames_query.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4049784c6f324427/calls/p001-r001-codeact_preview_frames_submit.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4049784c6f324427/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-406b59e016954d78/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-406b59e016954d78/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-406b59e016954d78/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-406b59e016954d78/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-406b59e016954d78/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-41500d14b8c1486c/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-41500d14b8c1486c/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-41500d14b8c1486c/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-41500d14b8c1486c/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-41500d14b8c1486c/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-419671524324481b/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-419671524324481b/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-419671524324481b/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-419671524324481b/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-419671524324481b/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-44acdfdec89c49b2/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-44acdfdec89c49b2/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-44acdfdec89c49b2/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-44acdfdec89c49b2/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-44acdfdec89c49b2/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-47311c10d10f4890/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-47311c10d10f4890/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-47311c10d10f4890/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-47311c10d10f4890/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-47311c10d10f4890/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4807358ca9d3416d/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4807358ca9d3416d/calls/p001-r003-codeact_render_query.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4807358ca9d3416d/calls/p001-r003-codeact_render_submit.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4807358ca9d3416d/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4c30b0cd81c340c5/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4c30b0cd81c340c5/calls/p001-r001-codeact_preview_frames_query.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4c30b0cd81c340c5/calls/p001-r001-codeact_preview_frames_submit.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-4c30b0cd81c340c5/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56d1ba83d3a343d3/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56d1ba83d3a343d3/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56d1ba83d3a343d3/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56d1ba83d3a343d3/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56d1ba83d3a343d3/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56dc508e80d440d4/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56dc508e80d440d4/calls/p001-r002-codeact_preview_frames_query.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56dc508e80d440d4/calls/p001-r002-codeact_preview_frames_submit.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-56dc508e80d440d4/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-690601bbad1d4f75/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-690601bbad1d4f75/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-690601bbad1d4f75/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-690601bbad1d4f75/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-690601bbad1d4f75/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-6d8f06789a3140e7/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-6d8f06789a3140e7/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-6d8f06789a3140e7/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-6d8f06789a3140e7/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-6d8f06789a3140e7/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-775eb2148b6c4565/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-775eb2148b6c4565/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-806f117e52fb44a0/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-806f117e52fb44a0/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-806f117e52fb44a0/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-806f117e52fb44a0/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-806f117e52fb44a0/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-bda600ebe9a44ac0/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-bda600ebe9a44ac0/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-bda600ebe9a44ac0/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-bda600ebe9a44ac0/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-bda600ebe9a44ac0/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-cb0ceb25443545ba/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-cb0ceb25443545ba/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-cb0ceb25443545ba/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-cb0ceb25443545ba/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-cb0ceb25443545ba/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-d71a6dfcd5a641f4/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-d71a6dfcd5a641f4/calls/p001-r002-codeact_render_query.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-d71a6dfcd5a641f4/calls/p001-r002-codeact_render_submit.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-d71a6dfcd5a641f4/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-e75f3f07f59048cf/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-e75f3f07f59048cf/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-e75f3f07f59048cf/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-e75f3f07f59048cf/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-e75f3f07f59048cf/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-f29bd65578b447d9/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-f29bd65578b447d9/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-f29bd65578b447d9/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-f29bd65578b447d9/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-f29bd65578b447d9/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-fadb8dd91e9242b0/.receipt.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-fadb8dd91e9242b0/attempts/a0001/.worker.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-fadb8dd91e9242b0/attempts/a0001/completion.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-fadb8dd91e9242b0/attempts/a0001/input.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/jobs/j-fadb8dd91e9242b0/job.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/manifest.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-04fc6e493c5d.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-04fc6e493c5d.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-04fc6e493c5d.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-072f4856be4d.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-072f4856be4d.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-072f4856be4d.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-0afe1a3cfaa6.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-0afe1a3cfaa6.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-0afe1a3cfaa6.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-156459141d31.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-156459141d31.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-156459141d31.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-224c4286f694.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-224c4286f694.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-224c4286f694.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-2640ac66f6b8.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-2640ac66f6b8.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-2640ac66f6b8.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-2a46a7835653.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-2a46a7835653.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-2a46a7835653.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3115baa30a9b.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3115baa30a9b.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3115baa30a9b.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-36febdd9e448.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-36febdd9e448.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-36febdd9e448.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3cc8fbd688da.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3cc8fbd688da.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3cc8fbd688da.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3ef1754a9c2f.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3ef1754a9c2f.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-3ef1754a9c2f.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-427bf1f0b7f5.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-427bf1f0b7f5.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-427bf1f0b7f5.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-44428a578664.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-44428a578664.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-44428a578664.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-4e2ae8872363.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-4e2ae8872363.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-4e2ae8872363.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-5a0417aec16f.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-5a0417aec16f.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-5a0417aec16f.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-5f2dfbfcb5cf.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-5f2dfbfcb5cf.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-5f2dfbfcb5cf.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-615b8c929690.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-615b8c929690.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-615b8c929690.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-62d4726c7ed9.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-62d4726c7ed9.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-62d4726c7ed9.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6464476eb1d9.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6464476eb1d9.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6464476eb1d9.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6593f0754164.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6593f0754164.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6593f0754164.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6959a8f587c1.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6959a8f587c1.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6959a8f587c1.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6fdf2f1889f5.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6fdf2f1889f5.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-6fdf2f1889f5.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-725dff575bdd.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-725dff575bdd.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-725dff575bdd.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-815d084280fb.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-815d084280fb.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-815d084280fb.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-856628d5f53a.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-856628d5f53a.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-856628d5f53a.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-89ab0d3df9ff.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-89ab0d3df9ff.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-89ab0d3df9ff.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-8dadce8ca181.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-8dadce8ca181.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-8dadce8ca181.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-91b521445445.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-91b521445445.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-91b521445445.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-9da90da02d18.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-9da90da02d18.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-9da90da02d18.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-9e838ce8a25e.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-9e838ce8a25e.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-9e838ce8a25e.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-a3fea9abebca.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-a3fea9abebca.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-a3fea9abebca.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-a4ea2d756f67.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-a4ea2d756f67.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-a4ea2d756f67.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-b731ee4bebfd.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-b731ee4bebfd.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-b731ee4bebfd.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-b9d5ed770906.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-b9d5ed770906.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-b9d5ed770906.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ba5591f80a48.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ba5591f80a48.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ba5591f80a48.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-c3a6d8ca0c97.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-c3a6d8ca0c97.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-c3a6d8ca0c97.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-c5397be7b26b.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-c5397be7b26b.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-c5397be7b26b.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-d2920c643a82.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-d2920c643a82.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-d2920c643a82.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-e16bb6b2121f.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-e16bb6b2121f.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-e16bb6b2121f.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-e7c5a9b6e87f.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-e7c5a9b6e87f.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-e7c5a9b6e87f.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ee3c6191bb74.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ee3c6191bb74.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ee3c6191bb74.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-eed3ba4fe7c3.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-eed3ba4fe7c3.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-eed3ba4fe7c3.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ef41e66b2360.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ef41e66b2360.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-ef41e66b2360.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f17f7eeaa9c7.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f17f7eeaa9c7.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f17f7eeaa9c7.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f1909a9cf51a.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f1909a9cf51a.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f1909a9cf51a.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f6cb24dc6806.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f6cb24dc6806.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-f6cb24dc6806.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-fd39b990e860.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-fd39b990e860.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-fd39b990e860.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-fd67446c4899.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-fd67446c4899.json.capcut_tts_query.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/capcut_tts_submit-fd67446c4899.json.capcut_tts_submit.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-16a619bf7515.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-16a619bf7515.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-3ef7aec0e2d2.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-3ef7aec0e2d2.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-4d7102528b08.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-4d7102528b08.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-61ff761abde9.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-61ff761abde9.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-635e5a7280a2.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-635e5a7280a2.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-6c5c7b98349b.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-6c5c7b98349b.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-71c7618173c2.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-71c7618173c2.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-7708d4047182.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-7708d4047182.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-82a840460711.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-82a840460711.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-93c27832b172.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-93c27832b172.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-aa31139aa9ae.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-aa31139aa9ae.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-ab6f5b4760cb.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-ab6f5b4760cb.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-ba4670fb0501.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-ba4670fb0501.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-c07d3726fc17.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-c07d3726fc17.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-c83b93ede297.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-c83b93ede297.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-d7e0f3abd2a0.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-d7e0f3abd2a0.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-e2043f080351.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-f76f47f91abf.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-f76f47f91abf.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-fb8626771f50.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/materials/search_capcut_material-fb8626771f50.json.search_capcut_material.call.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/plans/p001/confirmation.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/plans/p001/plan.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/plans/p001/plan.md",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/project.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/request.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/request_updates.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/requests/q-0813c82f1448439cb0763279cabca9c6.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/requests/q-59deb39c83ed4ea3b1c2c479c370e1f2.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/requests/q-7da8beb0aec04156ba817f0d11c1e012.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/decisions/d000001-0815e28f.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/decisions/d000002-8c37f454.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/decisions/d000003-32daac97.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/decisions/d000004-1ae13839.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/decisions/d000005-4789a91a.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/decisions/d000006-49f7c68e.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/.compose.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p001/inspection.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p001/page-001.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p001/sheets.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p002/inspection.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p002/page-001.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p002/sheets.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p003/inspection.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p003/page-001.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/p003/sheets.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r001/inspection/pages.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/decisions/d000001-d744b522.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/decisions/d000002-f933fe8f.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/decisions/d000003-c9b49974.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/decisions/d000004-dd6a1912.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/decisions/d000005-bb4bdd7f.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/decisions/d000006-ad31a2be.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/decisions/d000007-310b905e.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/decisions/d000008-64de8eb3.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/.compose.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/p001/inspection.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/p001/page-001.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/p001/sheets.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/p002/inspection.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/p002/page-001.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/p002/page-002.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/p002/sheets.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r002/inspection/pages.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r003/decisions/d000001-08b75bf2.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r003/inspection/.compose.lock",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r003/inspection/p001/inspection.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r003/inspection/p001/page-001.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r003/inspection/p001/page-002.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r003/inspection/p001/sheets.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/reviews/r003/inspection/pages.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/revisions/r002/baseline.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/revisions/r003/baseline.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/scripts/edit.py",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/page-001.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/page-002.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/page-003.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/page-004.html",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/sources/photo-overview/photos-3e1de5fe40b3/sheets.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/sources/photo-overview/photos.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": ".capcut-project/projects/e001/sources.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "~$娘子，你的嫁妆到期了》之《回门那顶轿》· 四分钟概念片剧本.docx",
+      "reason": "Word temporary lock"
+    },
+    {
+      "path": "写实修订/存档校验.sha256",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/batch-inspect.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/batch1/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/batch2/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/batch3/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/fxrefs.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/jobs.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/jobs2.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/real_upload/result.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/takes2.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/voice_data.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "分镜工作/voices_v2.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "校样/final-styles.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    },
+    {
+      "path": "校样/reference-styles.json",
+      "reason": "Provider response, task cache, lock or local-only recovery metadata"
+    }
+  ],
+  "sanitized_text_files": [
+    ".capcut-project/projects/e001/revisions/r001/candidate.stdraft.json",
+    ".capcut-project/projects/e001/revisions/r001/edit.py",
+    ".capcut-project/projects/e001/revisions/r001/timeline.json",
+    ".capcut-project/projects/e001/revisions/r002/candidate.stdraft.json",
+    ".capcut-project/projects/e001/revisions/r002/edit.py",
+    ".capcut-project/projects/e001/revisions/r002/timeline.json",
+    ".capcut-project/projects/e001/revisions/r003/candidate.stdraft.json",
+    ".capcut-project/projects/e001/revisions/r003/timeline.json",
+    "分镜工作/edit.py",
+    "校样/artifact.md",
+    "校样/check.py"
+  ],
+  "local_source_changed": false
+}

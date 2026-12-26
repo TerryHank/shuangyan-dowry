@@ -1,0 +1,2616 @@
+{
+  "base_revision": "r001",
+  "input_draft_digest": "dbebde80c0122eef025361908e1a4cb2562c0e3543f0028b8ccd3cdd1673ddcf",
+  "operations": [
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000000620:0000:audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000002869:0001:audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000009700:0002:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000011785:0003:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000014390:0004:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "text:000016350:77ee671bca5645659e4785a385b8087a",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000016500:0005:audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000017854:0006:audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000022000:0007:audio:000022000:4414255926c44cb29efd34979cc22835",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000024292:0008:audio:000022000:4414255926c44cb29efd34979cc22835",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000027000:0009:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000028802:0010:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000030604:0011:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000034050:0012:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000035920:0013:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000037374:0014:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000040850:0015:audio:000040850:26ef670a90934367af5d32065f005cdd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000043000:0016:audio:000043000:09af57d07aa24894a6ee35a18495fec1",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000046500:0017:audio:000046500:7a15f00aabc94e7ca6262942f5452fce",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000050200:0018:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000052574:0019:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000053287:0020:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000055898:0021:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000058500:0022:audio:000058500:bbffdfa4a395430799a189373830b066",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000060156:0023:audio:000058500:bbffdfa4a395430799a189373830b066",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000062300:0024:audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000064974:0025:audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000069000:0026:audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000071100:0027:audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000073500:0028:audio:000073500:115409e475094d6582291d4f2492e3ff",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000075555:0029:audio:000073500:115409e475094d6582291d4f2492e3ff",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000077940:0030:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000080180:0031:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000083610:0032:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000087220:0033:audio:000087220:90ca07f150484fecb527d501ab8510e3",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000089000:0034:audio:000089000:94d7963d0b03435996c7fd28dacc1b72",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000095300:0035:audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000097230:0036:audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000099650:0037:audio:000099650:47d4e22f2a334daab941fb8fb6b2f88e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000101600:0038:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000102654:0039:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000104551:0040:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000107500:0041:audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000108796:0042:audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000114200:0043:audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000116048:0044:audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000117800:0045:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000120656:0046:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000121676:0047:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000127500:0048:audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000129325:0049:audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000133000:0050:audio:000133000:84411caac3484861992cb6cd81a25c14",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000134820:0051:audio:000133000:84411caac3484861992cb6cd81a25c14",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000140120:0052:audio:000140120:6bb42b04553347d4a30021a13df2e4a3",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000142200:0053:audio:000142200:3170668048cb4bc8ab325dd27b8d198e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000145210:0054:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000147389:0055:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000149350:0056:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000150870:0057:audio:000150870:648638d4e3d14193aee5a3987b634099",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000153280:0058:audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000155224:0059:audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000158400:0060:audio:000158400:ed0533191d93487eb5b26551fe5decee",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000166850:0061:audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000168725:0062:audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000177300:0063:audio:000177300:ad171803b41a48b4a064d17e1504b3f7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000179980:0064:audio:000179980:16b0274372ba4c53ad18186aff822648",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000181729:0065:audio:000179980:16b0274372ba4c53ad18186aff822648",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000184540:0066:audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000186020:0067:audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000188200:0068:audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000190856:0069:audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000193000:0070:audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000195575:0071:audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000202400:0072:audio:000202400:63437704e7dd41e3aa0376709ff2bfe8",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000204890:0073:audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000207985:0074:audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000215250:0075:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000216770:0076:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000218290:0077:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000220600:0078:audio:000220600:04e478de484a45cbaece53eb43260625",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000222883:0079:audio:000220600:04e478de484a45cbaece53eb43260625",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000226660:0080:audio:000226660:dd31d6989d164374be062df650214d23",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000231150:0081:audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "caption:000232540:0082:audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000000000:c307874916484125b63e150e7aaf28e6",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000008000:f9e03c41a3e14990b874ea6a58ce2053",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000009150:7ba377d16f294aca874092e72102b2dd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000009700:e4201dca70c541eca175d8f754debbb4",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000013700:096d98b5e0d64b4a8010c6ea4f2dc0e6",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000016400:e96fbd7e29d94a07ae03fe9985ddf7cf",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000022000:4414255926c44cb29efd34979cc22835",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000022100:6d31ef7a3fa04e538256546159988691",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000026200:ad5b262d153f45f79406beab23f6adec",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000030430:e5ddadacb9734578862df9e2ce8c1d3c",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000032000:6f192adc01464085a71509c890f007a0",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000039780:01ce6c9f94164f499b7ce656545478c6",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000040850:26ef670a90934367af5d32065f005cdd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000043000:09af57d07aa24894a6ee35a18495fec1",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000046500:7a15f00aabc94e7ca6262942f5452fce",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000049000:341b754b11734d54829cb5907bb7f4c6",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000052000:6ed24f13aaa74fd281f6553157e182af",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000058500:bbffdfa4a395430799a189373830b066",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000071630:3001dc5eddd54d1183598aaf13e71f94",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000073500:115409e475094d6582291d4f2492e3ff",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000079620:7692409f80a34351a26d321320009a2e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000087220:90ca07f150484fecb527d501ab8510e3",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000089000:94d7963d0b03435996c7fd28dacc1b72",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000093320:f10ff00d5dad462985cc6cb28433696d",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000094000:2b75d4712a9a4b338c4f224174f4ba0d",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000094550:3ad6ea476d01442598dfd8692768352b",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000099650:47d4e22f2a334daab941fb8fb6b2f88e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000101600:80eee0bd72624302a56b20a2c191455b",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000102600:1a4946fccc9449a1964f8421d9f990bb",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000113700:caeb1cf1b4ce405fa9e283daa89e5a29",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000114960:20cf913a968f4cf8a9062b2921d15c83",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000116700:18fa7b5ad2cd4d769ad2ad4d9eb6bc5a",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000120000:cbf50b91b4924041bceb3dff08eda607",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000122500:c1d50e522ab14585a08734518f9bbdfa",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000122850:a3fd39824d43469194184875ba8af440",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000127000:1bf28b8dcc6348ef9d8aa4ad22d5082f",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000131000:21f6f8a63a42465fb4b160e797766d51",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000133000:84411caac3484861992cb6cd81a25c14",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000134350:423d07e348954c23901a76b64faa491d",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000137520:c7e7641219c545828b325f52e00b2711",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000139500:bb1fed6310a343a4b91dfe5efc9ad953",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000139680:f2f34b6b5fed499baf487685b2026d84",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000140000:5696dc7372f840188f720338f4840c8e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000140120:6bb42b04553347d4a30021a13df2e4a3",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000142200:3170668048cb4bc8ab325dd27b8d198e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000150870:648638d4e3d14193aee5a3987b634099",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000150920:1b6e27ef98ac427e874de729ef2994bf",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000152650:f42a9827c3ad4e9b8925725e94b908a3",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000158400:ed0533191d93487eb5b26551fe5decee",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000160900:23e0db20edd74c7993f77536e2d9c8f4",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000162000:04346dd74cff48a29fcf951f3fbc5fa8",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000164030:10ea38fccce34428956bd1ff85d25ea4",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000167000:c5dd512fc3cd4f4a89de72c1c4ca5367",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000174560:c246327088534ee5a507866022a722e0",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000175350:0c935fc8b5cd4a9484a63aac0ffe0b98",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000177010:2eab2d0a66544e668145f7c74399a0e5",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000177300:ad171803b41a48b4a064d17e1504b3f7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000179980:16b0274372ba4c53ad18186aff822648",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000183000:ee07db0acca849d49846c9a24049d8a6",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000189000:ac6ad450874e49439f97644d37419b75",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000200800:9e09c015e25d4dc8a175b2ab914155fd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000202080:650e21fe44d24e769cac68a5390349bd",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000202400:63437704e7dd41e3aa0376709ff2bfe8",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000211330:c97dd9c7c6f8451e8bc9f257f371b150",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000213120:35917d77bf7f4edc99aa36da6106bf13",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000213360:e33d1effa12c4273a6412d54ec75c4d9",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000215250:98562d37edac4249aedbc9627f1078a0",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000215570:196379a913504d0a982a93359ea83fec",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000215600:6b4c9aa481754027b70d22c210a12fa5",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000216400:2526451dda3240eda392c0272ecc0f0c",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000220300:a0756598e5324cf2b0fa785e3dfd95c6",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000220600:04e478de484a45cbaece53eb43260625",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000224950:87e02f5be31540af94dac41b2e3279b0",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000226660:dd31d6989d164374be062df650214d23",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000234630:f5217ec719a847bbaa8afd5a325c1594",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000234950:10ca7664e89b41899553b2c3eab7db56",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000235000:db4bdde8f7a241dfa48f4527840f32f7",
+      "ripple": "none"
+    },
+    {
+      "operation": "remove_item",
+      "item_id": "audio:000236200:a8db6944874e4277a407ddc13429da30",
+      "ripple": "none"
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000225000:d84b7394caf74e3d800a0fbc645743d9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000225000:d84b7394caf74e3d800a0fbc645743d9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000225000:d84b7394caf74e3d800a0fbc645743d9"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000000620:95b05b0960294b1ab64d04b3eb91459d"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000000620:95b05b0960294b1ab64d04b3eb91459d"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000009700:642a953a35c94a688f75498436ab62f7"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000009700:642a953a35c94a688f75498436ab62f7"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000016500:33d3d5bed0ef49a6a390c50a26bfe102"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000016500:33d3d5bed0ef49a6a390c50a26bfe102"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000022000:73548e0abd84495b9b852a599cdca2f8"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000022000:73548e0abd84495b9b852a599cdca2f8"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000027000:f854e71df155439bb02b18a341644a96"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000027000:f854e71df155439bb02b18a341644a96"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000034050:2f7104192b18404294205388922ee566"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000034050:2f7104192b18404294205388922ee566"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000040850:0c4d55db5cc646d9a5e95c0377577212"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000040850:0c4d55db5cc646d9a5e95c0377577212"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000043000:2b8400eae5bb4cbda487f4b3c5f459d5"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000043000:2b8400eae5bb4cbda487f4b3c5f459d5"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000046500:3ac9705c190644df92641656b7db2a35"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000046500:3ac9705c190644df92641656b7db2a35"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000050200:6d8772940153476ba1b1f4b9dd797dd3"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000050200:6d8772940153476ba1b1f4b9dd797dd3"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000058500:217c0c146fa748c988ea62d0deaf0dac"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000058500:217c0c146fa748c988ea62d0deaf0dac"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000062300:b1307def6cf442f49d8827863b2f489d"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000062300:b1307def6cf442f49d8827863b2f489d"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000069000:8be850b2ee1b42518bd0c8fec038e91f"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000069000:8be850b2ee1b42518bd0c8fec038e91f"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000073500:39caf47eb5dd4783a85d8a9d89b48b50"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000073500:39caf47eb5dd4783a85d8a9d89b48b50"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000077940:932f3d3a3f064c92905e0adea5e29bfc"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000077940:932f3d3a3f064c92905e0adea5e29bfc"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000087220:31d2f00a325f4f94ac4e9821cdac7c79"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000087220:31d2f00a325f4f94ac4e9821cdac7c79"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000089000:b0e5b2ba865c47fda9d2ae5effb78913"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000089000:b0e5b2ba865c47fda9d2ae5effb78913"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000095300:9019430486a64d5aa1e35ca4fbc010e5"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000095300:9019430486a64d5aa1e35ca4fbc010e5"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000099650:aa623de87b2d4e7588d92bf0d7d63e51"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000099650:aa623de87b2d4e7588d92bf0d7d63e51"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000101600:055ac0ec6cdd4fa3b041615c465825b3"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000101600:055ac0ec6cdd4fa3b041615c465825b3"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000107500:ba4565281e6f4d8b81b8da2259cc767d"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000107500:ba4565281e6f4d8b81b8da2259cc767d"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000114200:4c47fbb08482493c97b068597c8c52af"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000114200:4c47fbb08482493c97b068597c8c52af"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000117800:30535af6be1445cfa3d9e0891f1f0308"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000117800:30535af6be1445cfa3d9e0891f1f0308"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000127050:b675dbb250fb40e0a6e4c49c0a526848"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000127050:b675dbb250fb40e0a6e4c49c0a526848"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000133000:d5c2d9c173864a42a3265c4eb76bfcad"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000133000:d5c2d9c173864a42a3265c4eb76bfcad"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000140120:1c822d90d119451cb423bef7f95c2be1"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000140120:1c822d90d119451cb423bef7f95c2be1"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000142200:6b46a6d292f84cc6bb391b71ceed7481"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000142200:6b46a6d292f84cc6bb391b71ceed7481"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000145210:8afa4390345b46ff86e643e27abd3b3a"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000145210:8afa4390345b46ff86e643e27abd3b3a"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000150870:fe8222e7eeaa445ea59b302939586669"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000150870:fe8222e7eeaa445ea59b302939586669"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000150920:9aaf69526ecb4cc4a5754a7588e15c89"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000150920:9aaf69526ecb4cc4a5754a7588e15c89"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000153280:e8b941930df94633b3a958c65c0c65a9"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000153280:e8b941930df94633b3a958c65c0c65a9"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000158400:b730dadd77724a40a35bcc113de54ecc"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000158400:b730dadd77724a40a35bcc113de54ecc"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000166850:82f0201f21b04308a6e818c558023fda"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000166850:82f0201f21b04308a6e818c558023fda"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000177300:0ea285edad194444b855758f2ff76008"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000177300:0ea285edad194444b855758f2ff76008"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000179980:ffaeedf650ee475b82e94e749986bf81"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000179980:ffaeedf650ee475b82e94e749986bf81"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000184540:5c70a124da3543729ab361e2ce3e51ce"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000184540:5c70a124da3543729ab361e2ce3e51ce"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000188200:edf732a171f048e6bf0e99953aa54f56"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000188200:edf732a171f048e6bf0e99953aa54f56"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000193000:ddbee42cc64247df9a4d3d61dcec6859"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000193000:ddbee42cc64247df9a4d3d61dcec6859"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000202400:958daee128534d5991189ae1c731b782"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000202400:958daee128534d5991189ae1c731b782"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000204890:3d49634ab1c54a7a9bd0600f88a3f264"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000204890:3d49634ab1c54a7a9bd0600f88a3f264"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000215250:66340b2e76f245fbae72ad7b03fa0aed"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000215250:66340b2e76f245fbae72ad7b03fa0aed"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000220600:440421c41bba42789b90867c13f34980"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000220600:440421c41bba42789b90867c13f34980"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000226660:50dd8f4beb7140ce873898f8c59fd573"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000226660:50dd8f4beb7140ce873898f8c59fd573"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000231150:bc5e3d3e64b14ce18877504cdd5450cd"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000231150:bc5e3d3e64b14ce18877504cdd5450cd"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000000000:3f148fca0ee2434ab8acdf338a60352b"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000000000:3f148fca0ee2434ab8acdf338a60352b"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000013700:7280f93158484f498a890e78aeb36034"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000013700:7280f93158484f498a890e78aeb36034"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000016400:e47bcf73c2dc49eeb7458a25230d1d75"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000016400:e47bcf73c2dc49eeb7458a25230d1d75"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000022100:6552d05a42414399afd0663995764cce"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000022100:6552d05a42414399afd0663995764cce"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000026200:d2877ec04e624e9ebc3793d2391849b0"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000026200:d2877ec04e624e9ebc3793d2391849b0"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000030430:0d44d4a1f503432282893186bfa3afff"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000030430:0d44d4a1f503432282893186bfa3afff"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000008000:e8b20ad767db4fd1897c21d5acfac7ed"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000008000:e8b20ad767db4fd1897c21d5acfac7ed"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000009150:4130a623697d4dd4be7542fe023d36a0"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000009150:4130a623697d4dd4be7542fe023d36a0"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000039780:419151ac878f487ea0be91080becb5ea"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000039780:419151ac878f487ea0be91080becb5ea"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000032000:e694ae10c9ca4727804f325b40368d0e"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000032000:e694ae10c9ca4727804f325b40368d0e"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000049000:7d63beb12e034668b6bef0cb29f48c5b"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000049000:7d63beb12e034668b6bef0cb29f48c5b"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000052000:fd21f66d5ad7474abed445ac6cd0ca3f"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000052000:fd21f66d5ad7474abed445ac6cd0ca3f"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000071630:4f604c95b9e1469eafdc9cf3e998fcf7"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000071630:4f604c95b9e1469eafdc9cf3e998fcf7"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000079620:e8ebec7182404793bd157cd7e480f256"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000079620:e8ebec7182404793bd157cd7e480f256"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000093320:e03159c2487d49309550611d3ae5f4eb"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000093320:e03159c2487d49309550611d3ae5f4eb"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000094000:33085c52df2c4da58b012e7ef4894640"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000094000:33085c52df2c4da58b012e7ef4894640"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000094550:ee3338e3b86d4a79afedd8d0b7b228fc"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000094550:ee3338e3b86d4a79afedd8d0b7b228fc"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000102600:966dbab4e1ae4e9dab00fbcbf92865df"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000102600:966dbab4e1ae4e9dab00fbcbf92865df"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000113700:d5f0674dff8e41448a7fa3001ab40305"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000113700:d5f0674dff8e41448a7fa3001ab40305"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000114960:4d355d25a54b46e58ea586527e88f866"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000114960:4d355d25a54b46e58ea586527e88f866"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000116700:5bf4b94eb1884686bd4d5321c8d92cbb"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000116700:5bf4b94eb1884686bd4d5321c8d92cbb"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000120000:0a025f85a6d942f5868851c3fb19c645"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000120000:0a025f85a6d942f5868851c3fb19c645"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000122500:649b6ae26b954cc293e62d20ec47826f"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000122500:649b6ae26b954cc293e62d20ec47826f"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000122850:51dda7d7659d42c7a05ee92653c26a60"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000122850:51dda7d7659d42c7a05ee92653c26a60"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000127000:cc2102753ced47a9838bd1df3b3b0827"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000127000:cc2102753ced47a9838bd1df3b3b0827"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000131000:e92e6fc908f94708a94979fa1f5ccd86"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000131000:e92e6fc908f94708a94979fa1f5ccd86"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000134350:83e2a57e480c400b9741f672cb8b2998"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000134350:83e2a57e480c400b9741f672cb8b2998"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000137520:6931d6baf2ad4eeba35f32bd5f9daeba"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000137520:6931d6baf2ad4eeba35f32bd5f9daeba"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000139680:e930b4c049e64dcf9258b3269c74ad4e"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000139680:e930b4c049e64dcf9258b3269c74ad4e"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000139500:9f895cc2f23e4cc6b04d3f9f8ce708a7"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000139500:9f895cc2f23e4cc6b04d3f9f8ce708a7"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000140000:de6ebbc1899d4c07a3856b6ad842b46c"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000140000:de6ebbc1899d4c07a3856b6ad842b46c"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000153080:5fc06d35849149968e8d88939ed71a4e"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000153080:5fc06d35849149968e8d88939ed71a4e"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000160900:98f2f228415742d1a507e39ba7b9aa07"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000160900:98f2f228415742d1a507e39ba7b9aa07"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000164030:73bdbe14c79c4b88a7c04b99c0eed6fe"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000164030:73bdbe14c79c4b88a7c04b99c0eed6fe"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000167000:55cabbf8108a494c90109345bac03b74"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000167000:55cabbf8108a494c90109345bac03b74"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000162000:d5bf155728214df594752fd78debb97f"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000162000:d5bf155728214df594752fd78debb97f"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000174560:bb1bf197c6ac4050b5d1c89fdfaa314d"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000174560:bb1bf197c6ac4050b5d1c89fdfaa314d"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000177010:14103c2783ff4f718aee65143f2daa0e"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000177010:14103c2783ff4f718aee65143f2daa0e"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000183000:eedbf906a2d846e885eeeae0900fa05e"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000183000:eedbf906a2d846e885eeeae0900fa05e"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000189000:4eec7242949d4dfcb9a98c216c2c6075"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000189000:4eec7242949d4dfcb9a98c216c2c6075"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000175350:8e4240328a3644c5861e7a998820157b"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000175350:8e4240328a3644c5861e7a998820157b"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000200800:61b31996f4e747f2aa0eac90729682fa"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000200800:61b31996f4e747f2aa0eac90729682fa"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000202080:40575b498c3343cca8c44bd7deba0dd3"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000202080:40575b498c3343cca8c44bd7deba0dd3"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000211330:af95f49cb7644b4da1a5b9d8995c4385"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000211330:af95f49cb7644b4da1a5b9d8995c4385"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000213360:e87a28eae64245b1b599ea36e213de84"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000213360:e87a28eae64245b1b599ea36e213de84"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000213120:2ce2e21124f9405783bc4c9cc6dc4ea5"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000213120:2ce2e21124f9405783bc4c9cc6dc4ea5"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000215570:2c9bc1a42b7f420193348cedd8b64733"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000215570:2c9bc1a42b7f420193348cedd8b64733"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000216400:6a8432d02db44f7c83210eda2a2d2df5"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000216400:6a8432d02db44f7c83210eda2a2d2df5"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000215600:0674e2ce3d954684968f74d2e1933a98"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000215600:0674e2ce3d954684968f74d2e1933a98"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000220300:5a34487485e845c985e3be422aaf23cb"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000220300:5a34487485e845c985e3be422aaf23cb"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000224950:80b5da9a57754c45975301c4e61b6a83"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000224950:80b5da9a57754c45975301c4e61b6a83"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000234950:76d0aa38d2aa461987cd3fcc05d9e820"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000234950:76d0aa38d2aa461987cd3fcc05d9e820"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000235000:d210360e7f00497593431e478487dc83"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000235000:d210360e7f00497593431e478487dc83"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000236200:93cb72df01ff46e78e47867ecf6d7828"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000236200:93cb72df01ff46e78e47867ecf6d7828"
+      ]
+    },
+    {
+      "operation": "add_audio",
+      "items": [
+        "audio:000234630:57ea6c191fd44747a458725f6c74e7f4"
+      ]
+    },
+    {
+      "operation": "set_keyframes",
+      "items": [
+        "audio:000234630:57ea6c191fd44747a458725f6c74e7f4"
+      ]
+    },
+    {
+      "operation": "add_text",
+      "items": [
+        "text:000016350:319486873c34424581f5cdc981ca36ae"
+      ]
+    },
+    {
+      "operation": "set_layout",
+      "items": [
+        "text:000016350:319486873c34424581f5cdc981ca36ae"
+      ]
+    }
+  ],
+  "time_maps": [],
+  "affected_occurrences": [
+    "audio:000000000:3f148fca0ee2434ab8acdf338a60352b",
+    "audio:000000000:c307874916484125b63e150e7aaf28e6",
+    "audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+    "audio:000000620:95b05b0960294b1ab64d04b3eb91459d",
+    "audio:000008000:e8b20ad767db4fd1897c21d5acfac7ed",
+    "audio:000008000:f9e03c41a3e14990b874ea6a58ce2053",
+    "audio:000009150:4130a623697d4dd4be7542fe023d36a0",
+    "audio:000009150:7ba377d16f294aca874092e72102b2dd",
+    "audio:000009700:642a953a35c94a688f75498436ab62f7",
+    "audio:000009700:e4201dca70c541eca175d8f754debbb4",
+    "audio:000013700:096d98b5e0d64b4a8010c6ea4f2dc0e6",
+    "audio:000013700:7280f93158484f498a890e78aeb36034",
+    "audio:000016400:e47bcf73c2dc49eeb7458a25230d1d75",
+    "audio:000016400:e96fbd7e29d94a07ae03fe9985ddf7cf",
+    "audio:000016500:33d3d5bed0ef49a6a390c50a26bfe102",
+    "audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+    "audio:000022000:4414255926c44cb29efd34979cc22835",
+    "audio:000022000:73548e0abd84495b9b852a599cdca2f8",
+    "audio:000022100:6552d05a42414399afd0663995764cce",
+    "audio:000022100:6d31ef7a3fa04e538256546159988691",
+    "audio:000026200:ad5b262d153f45f79406beab23f6adec",
+    "audio:000026200:d2877ec04e624e9ebc3793d2391849b0",
+    "audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+    "audio:000027000:f854e71df155439bb02b18a341644a96",
+    "audio:000030430:0d44d4a1f503432282893186bfa3afff",
+    "audio:000030430:e5ddadacb9734578862df9e2ce8c1d3c",
+    "audio:000032000:6f192adc01464085a71509c890f007a0",
+    "audio:000032000:e694ae10c9ca4727804f325b40368d0e",
+    "audio:000034050:2f7104192b18404294205388922ee566",
+    "audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+    "audio:000039780:01ce6c9f94164f499b7ce656545478c6",
+    "audio:000039780:419151ac878f487ea0be91080becb5ea",
+    "audio:000040850:0c4d55db5cc646d9a5e95c0377577212",
+    "audio:000040850:26ef670a90934367af5d32065f005cdd",
+    "audio:000043000:09af57d07aa24894a6ee35a18495fec1",
+    "audio:000043000:2b8400eae5bb4cbda487f4b3c5f459d5",
+    "audio:000046500:3ac9705c190644df92641656b7db2a35",
+    "audio:000046500:7a15f00aabc94e7ca6262942f5452fce",
+    "audio:000049000:341b754b11734d54829cb5907bb7f4c6",
+    "audio:000049000:7d63beb12e034668b6bef0cb29f48c5b",
+    "audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+    "audio:000050200:6d8772940153476ba1b1f4b9dd797dd3",
+    "audio:000052000:6ed24f13aaa74fd281f6553157e182af",
+    "audio:000052000:fd21f66d5ad7474abed445ac6cd0ca3f",
+    "audio:000058500:217c0c146fa748c988ea62d0deaf0dac",
+    "audio:000058500:bbffdfa4a395430799a189373830b066",
+    "audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+    "audio:000062300:b1307def6cf442f49d8827863b2f489d",
+    "audio:000069000:8be850b2ee1b42518bd0c8fec038e91f",
+    "audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+    "audio:000071630:3001dc5eddd54d1183598aaf13e71f94",
+    "audio:000071630:4f604c95b9e1469eafdc9cf3e998fcf7",
+    "audio:000073500:115409e475094d6582291d4f2492e3ff",
+    "audio:000073500:39caf47eb5dd4783a85d8a9d89b48b50",
+    "audio:000077940:932f3d3a3f064c92905e0adea5e29bfc",
+    "audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+    "audio:000079620:7692409f80a34351a26d321320009a2e",
+    "audio:000079620:e8ebec7182404793bd157cd7e480f256",
+    "audio:000087220:31d2f00a325f4f94ac4e9821cdac7c79",
+    "audio:000087220:90ca07f150484fecb527d501ab8510e3",
+    "audio:000089000:94d7963d0b03435996c7fd28dacc1b72",
+    "audio:000089000:b0e5b2ba865c47fda9d2ae5effb78913",
+    "audio:000093320:e03159c2487d49309550611d3ae5f4eb",
+    "audio:000093320:f10ff00d5dad462985cc6cb28433696d",
+    "audio:000094000:2b75d4712a9a4b338c4f224174f4ba0d",
+    "audio:000094000:33085c52df2c4da58b012e7ef4894640",
+    "audio:000094550:3ad6ea476d01442598dfd8692768352b",
+    "audio:000094550:ee3338e3b86d4a79afedd8d0b7b228fc",
+    "audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+    "audio:000095300:9019430486a64d5aa1e35ca4fbc010e5",
+    "audio:000099650:47d4e22f2a334daab941fb8fb6b2f88e",
+    "audio:000099650:aa623de87b2d4e7588d92bf0d7d63e51",
+    "audio:000101600:055ac0ec6cdd4fa3b041615c465825b3",
+    "audio:000101600:80eee0bd72624302a56b20a2c191455b",
+    "audio:000102600:1a4946fccc9449a1964f8421d9f990bb",
+    "audio:000102600:966dbab4e1ae4e9dab00fbcbf92865df",
+    "audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+    "audio:000107500:ba4565281e6f4d8b81b8da2259cc767d",
+    "audio:000113700:caeb1cf1b4ce405fa9e283daa89e5a29",
+    "audio:000113700:d5f0674dff8e41448a7fa3001ab40305",
+    "audio:000114200:4c47fbb08482493c97b068597c8c52af",
+    "audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+    "audio:000114960:20cf913a968f4cf8a9062b2921d15c83",
+    "audio:000114960:4d355d25a54b46e58ea586527e88f866",
+    "audio:000116700:18fa7b5ad2cd4d769ad2ad4d9eb6bc5a",
+    "audio:000116700:5bf4b94eb1884686bd4d5321c8d92cbb",
+    "audio:000117800:30535af6be1445cfa3d9e0891f1f0308",
+    "audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+    "audio:000120000:0a025f85a6d942f5868851c3fb19c645",
+    "audio:000120000:cbf50b91b4924041bceb3dff08eda607",
+    "audio:000122500:649b6ae26b954cc293e62d20ec47826f",
+    "audio:000122500:c1d50e522ab14585a08734518f9bbdfa",
+    "audio:000122850:51dda7d7659d42c7a05ee92653c26a60",
+    "audio:000122850:a3fd39824d43469194184875ba8af440",
+    "audio:000127000:1bf28b8dcc6348ef9d8aa4ad22d5082f",
+    "audio:000127000:cc2102753ced47a9838bd1df3b3b0827",
+    "audio:000127050:b675dbb250fb40e0a6e4c49c0a526848",
+    "audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+    "audio:000131000:21f6f8a63a42465fb4b160e797766d51",
+    "audio:000131000:e92e6fc908f94708a94979fa1f5ccd86",
+    "audio:000133000:84411caac3484861992cb6cd81a25c14",
+    "audio:000133000:d5c2d9c173864a42a3265c4eb76bfcad",
+    "audio:000134350:423d07e348954c23901a76b64faa491d",
+    "audio:000134350:83e2a57e480c400b9741f672cb8b2998",
+    "audio:000137520:6931d6baf2ad4eeba35f32bd5f9daeba",
+    "audio:000137520:c7e7641219c545828b325f52e00b2711",
+    "audio:000139500:9f895cc2f23e4cc6b04d3f9f8ce708a7",
+    "audio:000139500:bb1fed6310a343a4b91dfe5efc9ad953",
+    "audio:000139680:e930b4c049e64dcf9258b3269c74ad4e",
+    "audio:000139680:f2f34b6b5fed499baf487685b2026d84",
+    "audio:000140000:5696dc7372f840188f720338f4840c8e",
+    "audio:000140000:de6ebbc1899d4c07a3856b6ad842b46c",
+    "audio:000140120:1c822d90d119451cb423bef7f95c2be1",
+    "audio:000140120:6bb42b04553347d4a30021a13df2e4a3",
+    "audio:000142200:3170668048cb4bc8ab325dd27b8d198e",
+    "audio:000142200:6b46a6d292f84cc6bb391b71ceed7481",
+    "audio:000145210:8afa4390345b46ff86e643e27abd3b3a",
+    "audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+    "audio:000150870:648638d4e3d14193aee5a3987b634099",
+    "audio:000150870:fe8222e7eeaa445ea59b302939586669",
+    "audio:000150920:1b6e27ef98ac427e874de729ef2994bf",
+    "audio:000150920:9aaf69526ecb4cc4a5754a7588e15c89",
+    "audio:000152650:f42a9827c3ad4e9b8925725e94b908a3",
+    "audio:000153080:5fc06d35849149968e8d88939ed71a4e",
+    "audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+    "audio:000153280:e8b941930df94633b3a958c65c0c65a9",
+    "audio:000158400:b730dadd77724a40a35bcc113de54ecc",
+    "audio:000158400:ed0533191d93487eb5b26551fe5decee",
+    "audio:000160900:23e0db20edd74c7993f77536e2d9c8f4",
+    "audio:000160900:98f2f228415742d1a507e39ba7b9aa07",
+    "audio:000162000:04346dd74cff48a29fcf951f3fbc5fa8",
+    "audio:000162000:d5bf155728214df594752fd78debb97f",
+    "audio:000164030:10ea38fccce34428956bd1ff85d25ea4",
+    "audio:000164030:73bdbe14c79c4b88a7c04b99c0eed6fe",
+    "audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+    "audio:000166850:82f0201f21b04308a6e818c558023fda",
+    "audio:000167000:55cabbf8108a494c90109345bac03b74",
+    "audio:000167000:c5dd512fc3cd4f4a89de72c1c4ca5367",
+    "audio:000174560:bb1bf197c6ac4050b5d1c89fdfaa314d",
+    "audio:000174560:c246327088534ee5a507866022a722e0",
+    "audio:000175350:0c935fc8b5cd4a9484a63aac0ffe0b98",
+    "audio:000175350:8e4240328a3644c5861e7a998820157b",
+    "audio:000177010:14103c2783ff4f718aee65143f2daa0e",
+    "audio:000177010:2eab2d0a66544e668145f7c74399a0e5",
+    "audio:000177300:0ea285edad194444b855758f2ff76008",
+    "audio:000177300:ad171803b41a48b4a064d17e1504b3f7",
+    "audio:000179980:16b0274372ba4c53ad18186aff822648",
+    "audio:000179980:ffaeedf650ee475b82e94e749986bf81",
+    "audio:000183000:ee07db0acca849d49846c9a24049d8a6",
+    "audio:000183000:eedbf906a2d846e885eeeae0900fa05e",
+    "audio:000184540:5c70a124da3543729ab361e2ce3e51ce",
+    "audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+    "audio:000188200:edf732a171f048e6bf0e99953aa54f56",
+    "audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+    "audio:000189000:4eec7242949d4dfcb9a98c216c2c6075",
+    "audio:000189000:ac6ad450874e49439f97644d37419b75",
+    "audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+    "audio:000193000:ddbee42cc64247df9a4d3d61dcec6859",
+    "audio:000200800:61b31996f4e747f2aa0eac90729682fa",
+    "audio:000200800:9e09c015e25d4dc8a175b2ab914155fd",
+    "audio:000202080:40575b498c3343cca8c44bd7deba0dd3",
+    "audio:000202080:650e21fe44d24e769cac68a5390349bd",
+    "audio:000202400:63437704e7dd41e3aa0376709ff2bfe8",
+    "audio:000202400:958daee128534d5991189ae1c731b782",
+    "audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+    "audio:000204890:3d49634ab1c54a7a9bd0600f88a3f264",
+    "audio:000211330:af95f49cb7644b4da1a5b9d8995c4385",
+    "audio:000211330:c97dd9c7c6f8451e8bc9f257f371b150",
+    "audio:000213120:2ce2e21124f9405783bc4c9cc6dc4ea5",
+    "audio:000213120:35917d77bf7f4edc99aa36da6106bf13",
+    "audio:000213360:e33d1effa12c4273a6412d54ec75c4d9",
+    "audio:000213360:e87a28eae64245b1b599ea36e213de84",
+    "audio:000215250:66340b2e76f245fbae72ad7b03fa0aed",
+    "audio:000215250:98562d37edac4249aedbc9627f1078a0",
+    "audio:000215570:196379a913504d0a982a93359ea83fec",
+    "audio:000215570:2c9bc1a42b7f420193348cedd8b64733",
+    "audio:000215600:0674e2ce3d954684968f74d2e1933a98",
+    "audio:000215600:6b4c9aa481754027b70d22c210a12fa5",
+    "audio:000216400:2526451dda3240eda392c0272ecc0f0c",
+    "audio:000216400:6a8432d02db44f7c83210eda2a2d2df5",
+    "audio:000220300:5a34487485e845c985e3be422aaf23cb",
+    "audio:000220300:a0756598e5324cf2b0fa785e3dfd95c6",
+    "audio:000220600:04e478de484a45cbaece53eb43260625",
+    "audio:000220600:440421c41bba42789b90867c13f34980",
+    "audio:000224950:80b5da9a57754c45975301c4e61b6a83",
+    "audio:000224950:87e02f5be31540af94dac41b2e3279b0",
+    "audio:000226660:50dd8f4beb7140ce873898f8c59fd573",
+    "audio:000226660:dd31d6989d164374be062df650214d23",
+    "audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+    "audio:000231150:bc5e3d3e64b14ce18877504cdd5450cd",
+    "audio:000234630:57ea6c191fd44747a458725f6c74e7f4",
+    "audio:000234630:f5217ec719a847bbaa8afd5a325c1594",
+    "audio:000234950:10ca7664e89b41899553b2c3eab7db56",
+    "audio:000234950:76d0aa38d2aa461987cd3fcc05d9e820",
+    "audio:000235000:d210360e7f00497593431e478487dc83",
+    "audio:000235000:db4bdde8f7a241dfa48f4527840f32f7",
+    "audio:000236200:93cb72df01ff46e78e47867ecf6d7828",
+    "audio:000236200:a8db6944874e4277a407ddc13429da30",
+    "caption:000000620:0000:audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+    "caption:000000620:0000:audio:000000620:825e1d1204994e0eaf180a9e652a0000_patch_0",
+    "caption:000000620:0000:audio:000000620:95b05b0960294b1ab64d04b3eb91459d",
+    "caption:000002032:0001:audio:000000620:95b05b0960294b1ab64d04b3eb91459d",
+    "caption:000002869:0001:audio:000000620:825e1d1204994e0eaf180a9e652a0000",
+    "caption:000002869:0001:audio:000000620:825e1d1204994e0eaf180a9e652a0000_patch_0",
+    "caption:000009700:0002:audio:000009700:642a953a35c94a688f75498436ab62f7",
+    "caption:000009700:0002:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+    "caption:000009700:0002:audio:000009700:e4201dca70c541eca175d8f754debbb4_patch_0",
+    "caption:000011785:0003:audio:000009700:642a953a35c94a688f75498436ab62f7",
+    "caption:000011785:0003:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+    "caption:000011785:0003:audio:000009700:e4201dca70c541eca175d8f754debbb4_patch_0",
+    "caption:000014390:0004:audio:000009700:642a953a35c94a688f75498436ab62f7",
+    "caption:000014390:0004:audio:000009700:e4201dca70c541eca175d8f754debbb4",
+    "caption:000014390:0004:audio:000009700:e4201dca70c541eca175d8f754debbb4_patch_0",
+    "caption:000016500:0005:audio:000016500:33d3d5bed0ef49a6a390c50a26bfe102",
+    "caption:000016500:0005:audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+    "caption:000016500:0005:audio:000016500:3ac578cdfd3a46938ab01791d1a8c869_patch_0",
+    "caption:000017854:0006:audio:000016500:33d3d5bed0ef49a6a390c50a26bfe102",
+    "caption:000017854:0006:audio:000016500:3ac578cdfd3a46938ab01791d1a8c869",
+    "caption:000017854:0006:audio:000016500:3ac578cdfd3a46938ab01791d1a8c869_patch_0",
+    "caption:000022000:0007:audio:000022000:4414255926c44cb29efd34979cc22835",
+    "caption:000022000:0007:audio:000022000:4414255926c44cb29efd34979cc22835_patch_0",
+    "caption:000022000:0007:audio:000022000:73548e0abd84495b9b852a599cdca2f8",
+    "caption:000024292:0008:audio:000022000:4414255926c44cb29efd34979cc22835",
+    "caption:000024292:0008:audio:000022000:4414255926c44cb29efd34979cc22835_patch_0",
+    "caption:000024292:0008:audio:000022000:73548e0abd84495b9b852a599cdca2f8",
+    "caption:000027000:0009:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+    "caption:000027000:0009:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2_patch_0",
+    "caption:000027000:0009:audio:000027000:f854e71df155439bb02b18a341644a96",
+    "caption:000028802:0010:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+    "caption:000028802:0010:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2_patch_0",
+    "caption:000028802:0010:audio:000027000:f854e71df155439bb02b18a341644a96",
+    "caption:000030604:0011:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2",
+    "caption:000030604:0011:audio:000027000:67b3c97fcc0f4161bd83034c55acfcb2_patch_0",
+    "caption:000030604:0011:audio:000027000:f854e71df155439bb02b18a341644a96",
+    "caption:000034050:0012:audio:000034050:2f7104192b18404294205388922ee566",
+    "caption:000034050:0012:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+    "caption:000034050:0012:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9_patch_0",
+    "caption:000035920:0013:audio:000034050:2f7104192b18404294205388922ee566",
+    "caption:000035920:0013:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+    "caption:000035920:0013:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9_patch_0",
+    "caption:000037374:0014:audio:000034050:2f7104192b18404294205388922ee566",
+    "caption:000037374:0014:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9",
+    "caption:000037374:0014:audio:000034050:c295a2629bb94bd69a771b2f38a91cf9_patch_0",
+    "caption:000040850:0015:audio:000040850:0c4d55db5cc646d9a5e95c0377577212",
+    "caption:000040850:0015:audio:000040850:26ef670a90934367af5d32065f005cdd",
+    "caption:000040850:0015:audio:000040850:26ef670a90934367af5d32065f005cdd_patch_0",
+    "caption:000043000:0016:audio:000043000:09af57d07aa24894a6ee35a18495fec1",
+    "caption:000043000:0016:audio:000043000:09af57d07aa24894a6ee35a18495fec1_patch_0",
+    "caption:000043000:0016:audio:000043000:2b8400eae5bb4cbda487f4b3c5f459d5",
+    "caption:000046500:0017:audio:000046500:3ac9705c190644df92641656b7db2a35",
+    "caption:000046500:0017:audio:000046500:7a15f00aabc94e7ca6262942f5452fce",
+    "caption:000046500:0017:audio:000046500:7a15f00aabc94e7ca6262942f5452fce_patch_0",
+    "caption:000050200:0018:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+    "caption:000050200:0018:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7_patch_0",
+    "caption:000050200:0018:audio:000050200:6d8772940153476ba1b1f4b9dd797dd3",
+    "caption:000052574:0019:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+    "caption:000052574:0019:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7_patch_0",
+    "caption:000052574:0019:audio:000050200:6d8772940153476ba1b1f4b9dd797dd3",
+    "caption:000053287:0020:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+    "caption:000053287:0020:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7_patch_0",
+    "caption:000053287:0020:audio:000050200:6d8772940153476ba1b1f4b9dd797dd3",
+    "caption:000055898:0021:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7",
+    "caption:000055898:0021:audio:000050200:25d3f331ec60455b9d6ac39e72e461c7_patch_0",
+    "caption:000055898:0021:audio:000050200:6d8772940153476ba1b1f4b9dd797dd3",
+    "caption:000058500:0022:audio:000058500:217c0c146fa748c988ea62d0deaf0dac",
+    "caption:000058500:0022:audio:000058500:bbffdfa4a395430799a189373830b066",
+    "caption:000058500:0022:audio:000058500:bbffdfa4a395430799a189373830b066_patch_0",
+    "caption:000060156:0023:audio:000058500:217c0c146fa748c988ea62d0deaf0dac",
+    "caption:000060156:0023:audio:000058500:bbffdfa4a395430799a189373830b066",
+    "caption:000060156:0023:audio:000058500:bbffdfa4a395430799a189373830b066_patch_0",
+    "caption:000062300:0024:audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+    "caption:000062300:0024:audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c_patch_0",
+    "caption:000062300:0024:audio:000062300:b1307def6cf442f49d8827863b2f489d",
+    "caption:000064974:0025:audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c",
+    "caption:000064974:0025:audio:000062300:a0b90ac82e5a42989dcea7f6a0f8c81c_patch_0",
+    "caption:000064974:0025:audio:000062300:b1307def6cf442f49d8827863b2f489d",
+    "caption:000069000:0026:audio:000069000:8be850b2ee1b42518bd0c8fec038e91f",
+    "caption:000069000:0026:audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+    "caption:000069000:0026:audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed_patch_0",
+    "caption:000071100:0027:audio:000069000:8be850b2ee1b42518bd0c8fec038e91f",
+    "caption:000071100:0027:audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed",
+    "caption:000071100:0027:audio:000069000:ae4b1ad66d6e4e57b290a896e76188ed_patch_0",
+    "caption:000073500:0028:audio:000073500:115409e475094d6582291d4f2492e3ff",
+    "caption:000073500:0028:audio:000073500:115409e475094d6582291d4f2492e3ff_patch_0",
+    "caption:000073500:0028:audio:000073500:39caf47eb5dd4783a85d8a9d89b48b50",
+    "caption:000075555:0029:audio:000073500:115409e475094d6582291d4f2492e3ff",
+    "caption:000075555:0029:audio:000073500:115409e475094d6582291d4f2492e3ff_patch_0",
+    "caption:000075555:0029:audio:000073500:39caf47eb5dd4783a85d8a9d89b48b50",
+    "caption:000077940:0030:audio:000077940:932f3d3a3f064c92905e0adea5e29bfc",
+    "caption:000077940:0030:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+    "caption:000077940:0030:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc_patch_0",
+    "caption:000080180:0031:audio:000077940:932f3d3a3f064c92905e0adea5e29bfc",
+    "caption:000080180:0031:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+    "caption:000080180:0031:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc_patch_0",
+    "caption:000083610:0032:audio:000077940:932f3d3a3f064c92905e0adea5e29bfc",
+    "caption:000083610:0032:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc",
+    "caption:000083610:0032:audio:000077940:97e36a56e2ba4589bda7c4530fbf3efc_patch_0",
+    "caption:000087220:0033:audio:000087220:31d2f00a325f4f94ac4e9821cdac7c79",
+    "caption:000087220:0033:audio:000087220:90ca07f150484fecb527d501ab8510e3",
+    "caption:000087220:0033:audio:000087220:90ca07f150484fecb527d501ab8510e3_patch_0",
+    "caption:000089000:0034:audio:000089000:94d7963d0b03435996c7fd28dacc1b72",
+    "caption:000089000:0034:audio:000089000:94d7963d0b03435996c7fd28dacc1b72_patch_0",
+    "caption:000089000:0034:audio:000089000:b0e5b2ba865c47fda9d2ae5effb78913",
+    "caption:000095300:0035:audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+    "caption:000095300:0035:audio:000095300:6603bfa2573e4926a381f50ad72ab355_patch_0",
+    "caption:000095300:0035:audio:000095300:9019430486a64d5aa1e35ca4fbc010e5",
+    "caption:000097230:0036:audio:000095300:6603bfa2573e4926a381f50ad72ab355",
+    "caption:000097230:0036:audio:000095300:6603bfa2573e4926a381f50ad72ab355_patch_0",
+    "caption:000097230:0036:audio:000095300:9019430486a64d5aa1e35ca4fbc010e5",
+    "caption:000099650:0037:audio:000099650:47d4e22f2a334daab941fb8fb6b2f88e",
+    "caption:000099650:0037:audio:000099650:47d4e22f2a334daab941fb8fb6b2f88e_patch_0",
+    "caption:000099650:0037:audio:000099650:aa623de87b2d4e7588d92bf0d7d63e51",
+    "caption:000101600:0038:audio:000101600:055ac0ec6cdd4fa3b041615c465825b3",
+    "caption:000101600:0038:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+    "caption:000101600:0038:audio:000101600:80eee0bd72624302a56b20a2c191455b_patch_0",
+    "caption:000102654:0039:audio:000101600:055ac0ec6cdd4fa3b041615c465825b3",
+    "caption:000102654:0039:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+    "caption:000102654:0039:audio:000101600:80eee0bd72624302a56b20a2c191455b_patch_0",
+    "caption:000104551:0040:audio:000101600:055ac0ec6cdd4fa3b041615c465825b3",
+    "caption:000104551:0040:audio:000101600:80eee0bd72624302a56b20a2c191455b",
+    "caption:000104551:0040:audio:000101600:80eee0bd72624302a56b20a2c191455b_patch_0",
+    "caption:000107500:0041:audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+    "caption:000107500:0041:audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e_patch_0",
+    "caption:000107500:0041:audio:000107500:ba4565281e6f4d8b81b8da2259cc767d",
+    "caption:000108796:0042:audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e",
+    "caption:000108796:0042:audio:000107500:1de9cc3fe4ad400a9c717ff3ead95e2e_patch_0",
+    "caption:000108796:0042:audio:000107500:ba4565281e6f4d8b81b8da2259cc767d",
+    "caption:000114200:0043:audio:000114200:4c47fbb08482493c97b068597c8c52af",
+    "caption:000114200:0043:audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+    "caption:000114200:0043:audio:000114200:579527d7c2654f02a49abb3a8d82fc39_patch_0",
+    "caption:000116048:0044:audio:000114200:4c47fbb08482493c97b068597c8c52af",
+    "caption:000116048:0044:audio:000114200:579527d7c2654f02a49abb3a8d82fc39",
+    "caption:000116048:0044:audio:000114200:579527d7c2654f02a49abb3a8d82fc39_patch_0",
+    "caption:000117800:0045:audio:000117800:30535af6be1445cfa3d9e0891f1f0308",
+    "caption:000117800:0045:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+    "caption:000117800:0045:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd_patch_0",
+    "caption:000120656:0046:audio:000117800:30535af6be1445cfa3d9e0891f1f0308",
+    "caption:000120656:0046:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+    "caption:000120656:0046:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd_patch_0",
+    "caption:000121676:0047:audio:000117800:30535af6be1445cfa3d9e0891f1f0308",
+    "caption:000121676:0047:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd",
+    "caption:000121676:0047:audio:000117800:a5b4cec1c2af4867a3ed2258632be6bd_patch_0",
+    "caption:000127050:0048:audio:000127050:b675dbb250fb40e0a6e4c49c0a526848",
+    "caption:000127500:0048:audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+    "caption:000127500:0048:audio:000127500:e04605af87b340d08a4c4c6a48bde27c_patch_0",
+    "caption:000129325:0049:audio:000127500:e04605af87b340d08a4c4c6a48bde27c",
+    "caption:000129325:0049:audio:000127500:e04605af87b340d08a4c4c6a48bde27c_patch_0",
+    "caption:000129520:0049:audio:000127050:b675dbb250fb40e0a6e4c49c0a526848",
+    "caption:000133000:0050:audio:000133000:84411caac3484861992cb6cd81a25c14",
+    "caption:000133000:0050:audio:000133000:84411caac3484861992cb6cd81a25c14_patch_0",
+    "caption:000133000:0050:audio:000133000:d5c2d9c173864a42a3265c4eb76bfcad",
+    "caption:000134820:0051:audio:000133000:84411caac3484861992cb6cd81a25c14",
+    "caption:000134820:0051:audio:000133000:84411caac3484861992cb6cd81a25c14_patch_0",
+    "caption:000134820:0051:audio:000133000:d5c2d9c173864a42a3265c4eb76bfcad",
+    "caption:000140120:0052:audio:000140120:1c822d90d119451cb423bef7f95c2be1",
+    "caption:000140120:0052:audio:000140120:6bb42b04553347d4a30021a13df2e4a3",
+    "caption:000140120:0052:audio:000140120:6bb42b04553347d4a30021a13df2e4a3_patch_0",
+    "caption:000142200:0053:audio:000142200:3170668048cb4bc8ab325dd27b8d198e",
+    "caption:000142200:0053:audio:000142200:3170668048cb4bc8ab325dd27b8d198e_patch_0",
+    "caption:000142200:0053:audio:000142200:6b46a6d292f84cc6bb391b71ceed7481",
+    "caption:000145210:0054:audio:000145210:8afa4390345b46ff86e643e27abd3b3a",
+    "caption:000145210:0054:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+    "caption:000145210:0054:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f_patch_0",
+    "caption:000147389:0055:audio:000145210:8afa4390345b46ff86e643e27abd3b3a",
+    "caption:000147389:0055:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+    "caption:000147389:0055:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f_patch_0",
+    "caption:000149350:0056:audio:000145210:8afa4390345b46ff86e643e27abd3b3a",
+    "caption:000149350:0056:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f",
+    "caption:000149350:0056:audio:000145210:8e0dc33a6d5d4183aed45446dc29c22f_patch_0",
+    "caption:000150870:0057:audio:000150870:648638d4e3d14193aee5a3987b634099",
+    "caption:000150870:0057:audio:000150870:648638d4e3d14193aee5a3987b634099_patch_0",
+    "caption:000150870:0057:audio:000150870:fe8222e7eeaa445ea59b302939586669",
+    "caption:000153280:0058:audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+    "caption:000153280:0058:audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e_patch_0",
+    "caption:000153280:0058:audio:000153280:e8b941930df94633b3a958c65c0c65a9",
+    "caption:000155224:0059:audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e",
+    "caption:000155224:0059:audio:000153280:5e295c3a59fd4464ba567e2ddae8ef9e_patch_0",
+    "caption:000155224:0059:audio:000153280:e8b941930df94633b3a958c65c0c65a9",
+    "caption:000158400:0060:audio:000158400:b730dadd77724a40a35bcc113de54ecc",
+    "caption:000158400:0060:audio:000158400:ed0533191d93487eb5b26551fe5decee",
+    "caption:000158400:0060:audio:000158400:ed0533191d93487eb5b26551fe5decee_patch_0",
+    "caption:000166850:0061:audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+    "caption:000166850:0061:audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48_patch_0",
+    "caption:000166850:0061:audio:000166850:82f0201f21b04308a6e818c558023fda",
+    "caption:000168725:0062:audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48",
+    "caption:000168725:0062:audio:000166850:508aaaa3f6d54aa2b1dcc2c102712e48_patch_0",
+    "caption:000169400:0062:audio:000166850:82f0201f21b04308a6e818c558023fda",
+    "caption:000177300:0063:audio:000177300:0ea285edad194444b855758f2ff76008",
+    "caption:000177300:0063:audio:000177300:ad171803b41a48b4a064d17e1504b3f7",
+    "caption:000177300:0063:audio:000177300:ad171803b41a48b4a064d17e1504b3f7_patch_0",
+    "caption:000179980:0064:audio:000179980:16b0274372ba4c53ad18186aff822648",
+    "caption:000179980:0064:audio:000179980:16b0274372ba4c53ad18186aff822648_patch_0",
+    "caption:000179980:0064:audio:000179980:ffaeedf650ee475b82e94e749986bf81",
+    "caption:000181729:0065:audio:000179980:16b0274372ba4c53ad18186aff822648",
+    "caption:000181729:0065:audio:000179980:16b0274372ba4c53ad18186aff822648_patch_0",
+    "caption:000181729:0065:audio:000179980:ffaeedf650ee475b82e94e749986bf81",
+    "caption:000184540:0066:audio:000184540:5c70a124da3543729ab361e2ce3e51ce",
+    "caption:000184540:0066:audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+    "caption:000184540:0066:audio:000184540:be8c30fa6c67462abd1bd40d35f97986_patch_0",
+    "caption:000186020:0067:audio:000184540:5c70a124da3543729ab361e2ce3e51ce",
+    "caption:000186020:0067:audio:000184540:be8c30fa6c67462abd1bd40d35f97986",
+    "caption:000186020:0067:audio:000184540:be8c30fa6c67462abd1bd40d35f97986_patch_0",
+    "caption:000188200:0068:audio:000188200:edf732a171f048e6bf0e99953aa54f56",
+    "caption:000188200:0068:audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+    "caption:000188200:0068:audio:000188200:f024bda085fb4d5b86b36b3124157b14_patch_0",
+    "caption:000190856:0069:audio:000188200:edf732a171f048e6bf0e99953aa54f56",
+    "caption:000190856:0069:audio:000188200:f024bda085fb4d5b86b36b3124157b14",
+    "caption:000190856:0069:audio:000188200:f024bda085fb4d5b86b36b3124157b14_patch_0",
+    "caption:000193000:0070:audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+    "caption:000193000:0070:audio:000193000:2fed90cc1e27483eae82e22a52fe50a8_patch_0",
+    "caption:000193000:0070:audio:000193000:ddbee42cc64247df9a4d3d61dcec6859",
+    "caption:000195575:0071:audio:000193000:2fed90cc1e27483eae82e22a52fe50a8",
+    "caption:000195575:0071:audio:000193000:2fed90cc1e27483eae82e22a52fe50a8_patch_0",
+    "caption:000196060:0071:audio:000193000:ddbee42cc64247df9a4d3d61dcec6859",
+    "caption:000202400:0072:audio:000202400:63437704e7dd41e3aa0376709ff2bfe8",
+    "caption:000202400:0072:audio:000202400:63437704e7dd41e3aa0376709ff2bfe8_patch_0",
+    "caption:000202400:0072:audio:000202400:958daee128534d5991189ae1c731b782",
+    "caption:000204890:0073:audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+    "caption:000204890:0073:audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7_patch_0",
+    "caption:000204890:0073:audio:000204890:3d49634ab1c54a7a9bd0600f88a3f264",
+    "caption:000207985:0074:audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7",
+    "caption:000207985:0074:audio:000204890:2e7d49b2f4fa4ab785b7484bef014de7_patch_0",
+    "caption:000207985:0074:audio:000204890:3d49634ab1c54a7a9bd0600f88a3f264",
+    "caption:000215250:0075:audio:000215250:66340b2e76f245fbae72ad7b03fa0aed",
+    "caption:000215250:0075:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+    "caption:000215250:0075:audio:000215250:98562d37edac4249aedbc9627f1078a0_patch_0",
+    "caption:000216770:0076:audio:000215250:66340b2e76f245fbae72ad7b03fa0aed",
+    "caption:000216770:0076:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+    "caption:000216770:0076:audio:000215250:98562d37edac4249aedbc9627f1078a0_patch_0",
+    "caption:000218290:0077:audio:000215250:66340b2e76f245fbae72ad7b03fa0aed",
+    "caption:000218290:0077:audio:000215250:98562d37edac4249aedbc9627f1078a0",
+    "caption:000218290:0077:audio:000215250:98562d37edac4249aedbc9627f1078a0_patch_0",
+    "caption:000220600:0078:audio:000220600:04e478de484a45cbaece53eb43260625",
+    "caption:000220600:0078:audio:000220600:04e478de484a45cbaece53eb43260625_patch_0",
+    "caption:000220600:0078:audio:000220600:440421c41bba42789b90867c13f34980",
+    "caption:000222883:0079:audio:000220600:04e478de484a45cbaece53eb43260625",
+    "caption:000222883:0079:audio:000220600:04e478de484a45cbaece53eb43260625_patch_0",
+    "caption:000222883:0079:audio:000220600:440421c41bba42789b90867c13f34980",
+    "caption:000226660:0080:audio:000226660:50dd8f4beb7140ce873898f8c59fd573",
+    "caption:000226660:0080:audio:000226660:dd31d6989d164374be062df650214d23",
+    "caption:000226660:0080:audio:000226660:dd31d6989d164374be062df650214d23_patch_0",
+    "caption:000231150:0081:audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+    "caption:000231150:0081:audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46_patch_0",
+    "caption:000231150:0081:audio:000231150:bc5e3d3e64b14ce18877504cdd5450cd",
+    "caption:000232540:0082:audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46",
+    "caption:000232540:0082:audio:000231150:3f0bea2b2f0347ddbcf6bd2b731a9c46_patch_0",
+    "caption:000232540:0082:audio:000231150:bc5e3d3e64b14ce18877504cdd5450cd",
+    "text:000016350:319486873c34424581f5cdc981ca36ae",
+    "text:000016350:77ee671bca5645659e4785a385b8087a",
+    "text:000016350:77ee671bca5645659e4785a385b8087a_patch_0",
+    "video:000225000:d84b7394caf74e3d800a0fbc645743d9",
+    "video:000235000:11c64cdff5014fa3ba9afc4b9f0e529d"
+  ],
+  "invalidated_occurrences": [],
+  "warnings": [
+    "SOURCE_RANGE_UNVERIFIED: source length is unavailable; requested audio range was not checked against the real media."
+  ]
+}

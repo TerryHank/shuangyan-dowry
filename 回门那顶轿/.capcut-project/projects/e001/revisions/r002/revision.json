@@ -1,0 +1,289 @@
+{
+  "schema_version": "codeact.revision.v2",
+  "id": "r002",
+  "parent": "r001",
+  "review_stage": "final",
+  "early_revision_reason": null,
+  "review_followups": {
+    "followup:r001:requirement:voice": {
+      "text": "约17.9秒的片名太靠左，内移并适当缩小。开场明儿发音含混，洪婆婆听上去过于年轻，另选较沉稳声线。",
+      "origin_revision": "r001",
+      "origin_subject": "requirement:voice",
+      "origin_ranges": [],
+      "source_stage": "final",
+      "repair_revision": "r002"
+    },
+    "followup:r001:job:j-33193a4ecbb44789": {
+      "text": "桥下流水声和收尾水声偏强。减量，给两位轿头合声末端和短拟音加收尾。",
+      "origin_revision": "r001",
+      "origin_subject": "job:j-33193a4ecbb44789",
+      "origin_ranges": [
+        {
+          "basis": "rendered_pts",
+          "start_ms": 14850.0,
+          "end_ms": 14950.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 13650,
+          "end_ms": 13750
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 28850,
+          "end_ms": 28950
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 28450.0,
+          "end_ms": 28550.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 32080,
+          "end_ms": 32180
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 44558,
+          "end_ms": 44658
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 50350.0,
+          "end_ms": 50450.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 71580,
+          "end_ms": 71680
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 73500,
+          "end_ms": 73600
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 73450,
+          "end_ms": 73550
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 82970,
+          "end_ms": 83070
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 93270,
+          "end_ms": 93370
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 113650,
+          "end_ms": 113750
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 125100,
+          "end_ms": 125200
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 121950.0,
+          "end_ms": 122050.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 132950.0,
+          "end_ms": 133050.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 126500,
+          "end_ms": 126600
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 131098,
+          "end_ms": 131198
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 136070,
+          "end_ms": 136170
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 136240,
+          "end_ms": 136340
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 137470,
+          "end_ms": 137570
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 139450,
+          "end_ms": 139550
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 151450,
+          "end_ms": 151550
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 139950,
+          "end_ms": 140050
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 152908,
+          "end_ms": 153008
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 152982,
+          "end_ms": 153082
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 161250.0,
+          "end_ms": 161350.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 162950.0,
+          "end_ms": 163050.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 163980,
+          "end_ms": 164080
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 167080.0,
+          "end_ms": 167180.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 174510,
+          "end_ms": 174610
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 175410,
+          "end_ms": 175510
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 177300.0,
+          "end_ms": 177400.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 176960,
+          "end_ms": 177060
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 188950,
+          "end_ms": 189050
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 189810,
+          "end_ms": 189910
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 192950,
+          "end_ms": 193050
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 198110,
+          "end_ms": 198210
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 202030,
+          "end_ms": 202130
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 203030,
+          "end_ms": 203130
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 211280,
+          "end_ms": 211380
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 213070,
+          "end_ms": 213170
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 214720,
+          "end_ms": 214820
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 216370,
+          "end_ms": 216470
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 227450,
+          "end_ms": 227550
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 216350,
+          "end_ms": 216450
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 234580,
+          "end_ms": 234680
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 239940,
+          "end_ms": 240000
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 239430.0,
+          "end_ms": 239530.0
+        },
+        {
+          "basis": "rendered_pts",
+          "start_ms": 239890,
+          "end_ms": 239990
+        }
+      ],
+      "source_stage": "final",
+      "repair_revision": "r002"
+    }
+  },
+  "plan": "p001",
+  "intent_digest": "d51337ec1543c962068ba724121ec59b2d8d62f07602b20741ddf02c3487fab2",
+  "draft_digest": "5fe752ca3f7e27fa82aff226eb2bcf737d560e5b73b648fa0eb8bb3165277d18",
+  "timeline_digest": "70bd1050f32eac9f389c4701d5cde24f98c3b1943e0f98aafac602d15b4bdea7",
+  "requirements_digest": "480c4f3f17bd1b8e64a6699478843146ead2f1fc272de074a77675a9feaf87eb",
+  "source_manifest_digest": "d0503c63f7790a42059266a1e4e81adac9fa9ebbd608a7a92486b77ea8acaf4a",
+  "render_target": "sg-codeact",
+  "cloud_base": {
+    "session_id": "0e7a902c-7b0c-4249-bab9-0ea985b6d969",
+    "package_id": "7723723725148783110",
+    "draft_digest": "dbebde80c0122eef025361908e1a4cb2562c0e3543f0028b8ccd3cdd1673ddcf",
+    "baseline_path": "baseline.json"
+  }
+}

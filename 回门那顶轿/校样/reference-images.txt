@@ -1,0 +1,21 @@
+IMAGE KINDS
+- inline: 17
+
+ROWS (part | kind | size | target)
+- word/document.xml | inline | 2.78 x 1.18 | media/slot.png
+- word/document.xml | inline | 2.81 x 1.20 | media/slot.png
+- word/document.xml | inline | 2.81 x 1.20 | media/slot.png
+- word/document.xml | inline | 2.81 x 1.20 | media/slot.png
+- word/document.xml | inline | 2.81 x 1.20 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
+- word/document.xml | inline | 2.74 x 1.17 | media/slot.png
